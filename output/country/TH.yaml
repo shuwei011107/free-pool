@@ -8,6 +8,16 @@ proxies:
 - alterId: 0
   cipher: auto
   name: 🇹🇭 泰国-机房-02
+  network: ws
+  port: 53612
+  server: 8.213.215.69
+  type: vmess
+  uuid: 7128f6c8-785b-4b6e-ea19-c54334e36341
+  ws-opts:
+    path: /111
+- alterId: 0
+  cipher: auto
+  name: 🇹🇭 泰国-机房-03
   port: 11371
   server: 158.173.247.130
   servername: xmfhlpy.com
@@ -21,7 +31,7 @@ proxies:
     method: GET
     path:
     - /QQqun-737805443
-  name: 🇹🇭 泰国-机房-03
+  name: 🇹🇭 泰国-机房-04
   network: http
   port: 52080
   server: 8.213.215.69
@@ -29,16 +39,6 @@ proxies:
   type: vmess
   uuid: a56910fb-587b-42fb-99bd-0f506b89b607
   x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: 🇹🇭 泰国-机房-04
-  network: ws
-  port: 53612
-  server: 8.213.215.69
-  type: vmess
-  uuid: 7128f6c8-785b-4b6e-ea19-c54334e36341
-  ws-opts:
-    path: /111
 - name: 🇹🇭 泰国-机房-05
   network: ws
   port: 80

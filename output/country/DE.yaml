@@ -1,23 +1,36 @@
 proxies:
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪 德国-机房-01-移动
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 15.237.40.53
+  type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: 🇩🇪 德意志联邦共和国-机房-01
+  name: 🇩🇪 德意志联邦共和国-机房-02
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.176.204.18
   type: ss
-- name: 🇩🇪 德国-机房-02
+- name: 🇩🇪 德国-机房-03
   server: 151.242.31.171
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国-机房-04
+  port: 49313
+  server: 159.195.207.238
+  tls: false
+  type: vless
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
 - cipher: chacha20-ietf-poly1305
-  name: 🇩🇪 德国-机房-03
+  name: 🇩🇪 德国-机房-05
   password: NcAXc0UZI6yQJE1p8QmOv8
   port: 8388
   server: 57.129.113.16
   type: ss
-- name: 🇩🇪 德国-机房-04
+- name: 🇩🇪 德国-机房-06
   server: 64.204.147.150
   port: 11371
   type: vmess
@@ -27,7 +40,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇩🇪 德国-机房-05
+- name: 🇩🇪 德国-机房-07
   server: 178.208.186.6
   port: 11371
   type: vmess
@@ -37,14 +50,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇩🇪 德国-机房-06
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  port: 443
-  server: 217.60.94.247
-  sni: dc1.evilnet.lat
-  tls: false
-  type: hysteria2
-- name: 🇩🇪 德国-机房-07
+- name: 🇩🇪 德国-机房-08
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: 31.58.118.183
@@ -52,47 +58,23 @@ proxies:
   sni: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: 🇩🇪 德国-机房-08
+- name: 🇩🇪 德国-机房-09
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  port: 443
+  server: 217.60.94.247
+  sni: dc1.evilnet.lat
+  tls: false
+  type: hysteria2
+- name: 🇩🇪 德国-机房-10
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: 🇩🇪 德国-机房-09
-  obfs: salamander
-  obfs-password: qtcRpbf5MPDoZwa2cjpDv5c3
-  password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
-  port: 443
-  server: hhhhh.apruxdomain.lol
-  skip-cert-verify: true
-  sni: hhhhh.apruxdomain.lol
-  tls: false
-  type: hysteria2
-- name: 🇩🇪 德国-机房-10
-  port: 49313
-  server: 159.195.207.238
-  tls: false
-  type: vless
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-- name: 🇩🇪 德国-机房-11
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪 德国-机房-12-移动
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  port: 443
-  server: 15.237.40.53
-  type: ss
-  udp: true
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🇩🇪 德国-机房-13
+  name: 🇩🇪 德国-机房-11
   network: grpc
   port: 443
   server: 179.254.166.3
@@ -100,18 +82,10 @@ proxies:
   tls: true
   type: vless
   uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
-- name: 🇩🇪 德国-机房-14
-  password: 0xJ5rAQVkpnQxcwec26DWh
-  port: 443
-  server: 188.225.39.176
-  skip-cert-verify: true
-  sni: www.godotengine.org
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🇩🇪 德国-机房-15
+  name: 🇩🇪 德国-机房-12
   network: grpc
   port: 443
   server: 179.254.166.7
@@ -122,7 +96,7 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🇩🇪 德国-机房-16
+  name: 🇩🇪 德国-机房-13
   network: grpc
   port: 443
   server: 179.254.166.6
@@ -130,10 +104,28 @@ proxies:
   tls: true
   type: vless
   uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
+- name: 🇩🇪 德国-机房-14
+  password: 0xJ5rAQVkpnQxcwec26DWh
+  port: 443
+  server: 188.225.39.176
+  skip-cert-verify: true
+  sni: www.godotengine.org
+  tls: false
+  type: hysteria2
+- name: 🇩🇪 德国-机房-15
+  obfs: salamander
+  obfs-password: qtcRpbf5MPDoZwa2cjpDv5c3
+  password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
+  port: 443
+  server: hhhhh.apruxdomain.lol
+  skip-cert-verify: true
+  sni: hhhhh.apruxdomain.lol
+  tls: false
+  type: hysteria2
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🇩🇪 德国-机房-17
+  name: 🇩🇪 德国-机房-16
   network: grpc
   port: 443
   server: 179.254.166.8
@@ -141,3 +133,11 @@ proxies:
   tls: true
   type: vless
   uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
+- name: 🇩🇪 德国-机房-17
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true

@@ -1,35 +1,59 @@
 proxies:
 - cipher: aes-256-gcm
   name: 🇯🇵 日本-机房-01
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 163.8.44.9
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇯🇵 日本-机房-02
-  password: '123456'
-  port: 6666
-  server: 8.216.7.10
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇯🇵 日本-机房-03
   password: '123456'
   port: 5555
   server: 8.216.17.52
   type: ss
 - cipher: aes-256-gcm
+  name: 🇯🇵 日本-机房-02
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 163.8.44.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-机房-03
+  password: '123456'
+  port: 6666
+  server: 8.216.7.10
+  type: ss
+- cipher: aes-256-gcm
   name: 🇯🇵 日本-机房-04
   password: '123456'
   port: 5555
-  server: 8.216.9.154
+  server: 8.209.249.190
   type: ss
 - cipher: aes-256-gcm
   name: 🇯🇵 日本-机房-05
   password: '123456'
   port: 5555
-  server: 8.216.14.94
+  server: 8.211.130.59
   type: ss
-- name: 🇯🇵 日本-机房-06
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-机房-06
+  password: '123456'
+  port: 5555
+  server: 8.216.6.19
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-机房-07
+  password: '123456'
+  port: 5555
+  server: 47.74.17.125
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-机房-08?
+  password: '123456'
+  port: 5555
+  server: 8.216.9.151
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-机房-09
+  password: '123456'
+  port: 5555
+  server: 8.216.9.154
+  type: ss
+- name: 🇯🇵 日本-机房-10
   server: 116.206.92.180
   type: vmess
   country: 🇨🇳CN
@@ -43,46 +67,22 @@ proxies:
   skip-cert-verify: true
   delay: 514
 - cipher: aes-256-gcm
-  name: 🇯🇵 日本-机房-07
-  password: '123456'
-  port: 5555
-  server: 8.209.249.190
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇯🇵 日本-机房-08
-  password: '123456'
-  port: 5555
-  server: 8.216.15.30
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇯🇵 日本-机房-09?
-  password: '123456'
-  port: 5555
-  server: 8.216.9.151
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇯🇵 日本-机房-10
-  password: '123456'
-  port: 5555
-  server: 47.74.18.249
-  type: ss
-- cipher: aes-256-gcm
   name: 🇯🇵 日本-机房-11
   password: '123456'
   port: 5555
-  server: 8.216.6.19
+  server: 8.216.14.94
   type: ss
 - cipher: aes-256-gcm
   name: 🇯🇵 日本-机房-12
   password: '123456'
   port: 5555
-  server: 8.216.14.14
+  server: 47.74.18.249
   type: ss
 - cipher: aes-256-gcm
   name: 🇯🇵 日本-机房-13
   password: '123456'
   port: 5555
-  server: 47.74.17.125
+  server: 8.216.14.14
   type: ss
 - cipher: aes-256-gcm
   name: 🇯🇵 日本-机房-14?
@@ -94,5 +94,5 @@ proxies:
   name: 🇯🇵 日本-机房-15
   password: '123456'
   port: 5555
-  server: 8.211.130.59
+  server: 8.216.15.30
   type: ss
