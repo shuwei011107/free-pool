@@ -45,9 +45,36 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
-- client-fingerprint: chrome
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: 🇸🇪 瑞典-机房-06
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
+    short-id: 174f04d72624a174
+  server: 109.66.98.59
+  servername: e9cc2et.se-p1.hopnode.icu
+  tls: true
+  type: vless
+  uuid: 6f5d3854-6509-4f10-8518-5df553058f2c
+  x-toolall-mihomo: true
+- client-fingerprint: chrome
+  name: 🇸🇪 瑞典-机房-07
+  network: ws
+  port: 443
+  server: 104.21.84.217
+  servername: ws.holograms.media
+  tls: true
+  type: vless
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  ws-opts:
+    headers:
+      Host: ws.holograms.media
+    path: /ws
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇸🇪 瑞典-机房-08
   network: tcp
   port: 443
   reality-opts:

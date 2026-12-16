@@ -1,6 +1,12 @@
 proxies:
 - cipher: aes-256-gcm
   name: 🇭🇰 香港-机房-01
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+  port: 10612
+  server: 47.242.116.137
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇭🇰 香港-机房-02
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.44.9

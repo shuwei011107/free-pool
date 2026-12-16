@@ -282,14 +282,24 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   delay: 883
-- cipher: aes-256-gcm
+- alterId: 0
+  cipher: auto
   name: 🇨🇦 加拿大-机房-23
+  port: 1270
+  server: 178.93.212.170
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇨🇦 加拿大-机房-24
   password: zDNVedRFPQexG9v
   port: 445
   server: 51.222.141.125
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇦 加拿大-机房-24
+  name: 🇨🇦 加拿大-机房-25
   password: cdBIDV42DCwnfIN
   port: 8118
   server: 51.79.85.185

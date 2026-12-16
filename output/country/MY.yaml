@@ -1,0 +1,7 @@
+proxies:
+- cipher: aes-256-gcm
+  name: 🇲🇾 马来西亚-机房-01
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 152.233.3.33
+  type: ss

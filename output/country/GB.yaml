@@ -33,33 +33,45 @@ proxies:
   name: 🇬🇧 英国-机房-06
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 38.114.120.191
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇬🇧 英国-机房-07
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.190.64
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇬🇧 英国-机房-08
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 38.114.120.221
   type: ss
 - cipher: aes-128-gcm
-  name: 🇬🇧 英国-机房-07?
+  name: 🇬🇧 英国-机房-09?
   password: shadowsocks
   port: 443
   server: 141.98.101.178
   type: ss
 - cipher: aes-128-gcm
-  name: 🇬🇧 英国-机房-08
+  name: 🇬🇧 英国-机房-10
   password: shadowsocks
   port: 443
   server: 141.98.101.182
   type: ss
 - cipher: aes-128-gcm
-  name: 🇬🇧 英国-机房-09
+  name: 🇬🇧 英国-机房-11
   password: shadowsocks
   port: 443
   server: 141.98.101.179
   type: ss
 - cipher: aes-128-gcm
-  name: 🇬🇧 英国-机房-10
+  name: 🇬🇧 英国-机房-12
   password: shadowsocks
   port: 443
   server: 141.98.101.181
   type: ss
-- name: 🇬🇧 英国-机房-11
+- name: 🇬🇧 英国-机房-13
   server: 176.126.194.7
   port: 52014
   type: vless
@@ -72,7 +84,17 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
-- name: 🇬🇧 英国-机房-12
+- alterId: 0
+  cipher: auto
+  name: 🇬🇧 英国-机房-14
+  port: 1270
+  server: 38.114.120.212
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇬🇧 英国-机房-15
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.163
@@ -80,7 +102,7 @@ proxies:
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: 🇬🇧 英国-机房-13
+- name: 🇬🇧 英国-机房-16
   server: 158.173.134.208
   port: 1270
   type: vmess
@@ -90,13 +112,26 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇬🇧 英国-机房-17
+  type: vmess
+  network: ws
+  server: 57.128.164.21
+  port: 80
+  uuid: d94c0c3e-94cc-4177-ae6d-9a2ead84cd97
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: https.http.www.net.com.ramseyv2.ir.
+    path: /d3d3LmlyYW5ob3N0LmNvbQ==
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧 英国-机房-14
+  name: 🇬🇧 英国-机房-18
   password: n87cM0Lv7Y3T
   port: 443
   server: 66.163.117.245
   type: ss
-- name: 🇬🇧 英国-机房-15
+- name: 🇬🇧 英国-机房-19
   network: ws
   port: 443
   server: 194.147.173.117
@@ -107,7 +142,7 @@ proxies:
   ws-opts:
     path: /cdn-cgi/ws
 - cipher: aes-256-gcm
-  name: 🇬🇧 英国-机房-16
+  name: 🇬🇧 英国-机房-20
   password: RexnBgU7EV5ADxG
   port: 7001
   server: 94.156.250.148

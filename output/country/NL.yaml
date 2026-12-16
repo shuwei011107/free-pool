@@ -79,17 +79,39 @@ proxies:
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: 🇳🇱 荷兰-机房-14
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 8080
+  server: 82.38.31.49
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱 荷兰-机房-15
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.216
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇳🇱 荷兰-机房-15
+  name: 🇳🇱 荷兰-机房-16
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.178
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇳🇱 荷兰-机房-17
+  port: 1270
+  server: 89.222.112.196
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱 荷兰-机房-18
   password: CJmTCCx7Ltud
   port: 443
   server: 108.181.122.170
   type: ss
-- name: 🇳🇱 荷兰-机房-16
+- name: 🇳🇱 荷兰-机房-19
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
@@ -97,7 +119,7 @@ proxies:
   tls: false
   type: hysteria2
 - client-fingerprint: firefox
-  name: 🇳🇱 荷兰-机房-17
+  name: 🇳🇱 荷兰-机房-20
   network: tcp
   packet-encoding: xudp
   port: 443
@@ -111,7 +133,7 @@ proxies:
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   x-toolall-mihomo: true
 - client-fingerprint: firefox
-  name: 🇳🇱 荷兰-机房-18
+  name: 🇳🇱 荷兰-机房-21
   port: 443
   reality-opts:
     public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
@@ -125,7 +147,7 @@ proxies:
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: 5b79e8a94241
-  name: 🇳🇱 荷兰-机房-19
+  name: 🇳🇱 荷兰-机房-22
   network: grpc
   packet-encoding: xudp
   port: 443
@@ -139,7 +161,21 @@ proxies:
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   x-toolall-mihomo: true
 - client-fingerprint: firefox
-  name: 🇳🇱 荷兰-机房-20
+  flow: ''
+  name: 🇳🇱 荷兰-机房-23
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
+    short-id: fa70d1e471ada5da
+  server: 79.182.72.116
+  servername: 4cbbbbt.nl28.hopnode.icu
+  tls: true
+  type: vless
+  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
+  x-toolall-mihomo: true
+- client-fingerprint: firefox
+  name: 🇳🇱 荷兰-机房-24
   network: tcp
   packet-encoding: xudp
   port: 443
@@ -153,7 +189,7 @@ proxies:
   uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
   x-toolall-mihomo: true
 - client-fingerprint: firefox
-  name: 🇳🇱 荷兰-机房-21
+  name: 🇳🇱 荷兰-机房-25
   port: 443
   reality-opts:
     public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
@@ -166,7 +202,7 @@ proxies:
   uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
   x-toolall-mihomo: true
 - client-fingerprint: chrome
-  name: 🇳🇱 荷兰-机房-22
+  name: 🇳🇱 荷兰-机房-26
   port: 443
   reality-opts:
     public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
@@ -181,7 +217,7 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 929bd1552ca3
-  name: 🇳🇱 荷兰-机房-23
+  name: 🇳🇱 荷兰-机房-27
   network: grpc
   packet-encoding: xudp
   port: 443
@@ -195,7 +231,7 @@ proxies:
   uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
   x-toolall-mihomo: true
 - client-fingerprint: safari
-  name: 🇳🇱 荷兰-机房-24
+  name: 🇳🇱 荷兰-机房-28
   port: 443
   reality-opts:
     public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
@@ -210,7 +246,7 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 204adda7e3da
-  name: 🇳🇱 荷兰-机房-25
+  name: 🇳🇱 荷兰-机房-29
   network: grpc
   packet-encoding: xudp
   port: 443
@@ -224,7 +260,7 @@ proxies:
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   x-toolall-mihomo: true
 - client-fingerprint: firefox
-  name: 🇳🇱 荷兰-机房-26
+  name: 🇳🇱 荷兰-机房-30
   network: tcp
   port: 443
   reality-opts:
@@ -237,7 +273,7 @@ proxies:
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   x-toolall-mihomo: true
 - client-fingerprint: chrome
-  name: 🇳🇱 荷兰-机房-27
+  name: 🇳🇱 荷兰-机房-31
   network: tcp
   port: 443
   reality-opts:
@@ -252,7 +288,7 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 929bd1552ca3
-  name: 🇳🇱 荷兰-机房-28
+  name: 🇳🇱 荷兰-机房-32
   network: grpc
   port: 443
   reality-opts:
@@ -264,3 +300,9 @@ proxies:
   type: vless
   uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
   x-toolall-mihomo: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱 荷兰-机房-33
+  password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
+  port: 51628
+  server: 156.67.120.205
+  type: ss
