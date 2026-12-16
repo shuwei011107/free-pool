@@ -21,7 +21,7 @@ jobs:
         run: |
           set -euo pipefail
           curl -fsS -m 60 -A 'clash.meta' -D h.txt -o sub.yaml "$SUB_URL"
-          n=$(grep -cE '^\s*- \{?name:|^\s*- name:' sub.yaml || true)
+          n=$(grep -cE '^\s*- *\{? *name:' sub.yaml || true)
           echo "nodes approx: $n"
           [ "$n" -ge 3 ] || { echo "too few nodes, skip"; exit 1; }
           python3 - <<'PY'
