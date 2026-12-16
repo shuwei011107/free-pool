@@ -1,0 +1,17 @@
+proxies:
+- cipher: aes-256-gcm
+  name: 🇪🇬 埃及-机房-01
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.83.235.9
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇪🇬 埃及-机房-02
+  port: 1270
+  server: 87.83.235.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
