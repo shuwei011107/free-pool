@@ -1,0 +1,36 @@
+name: dingdang-relay
+# 每 6 小时把叮当订阅拉下来写进私密 gist，供跑在 Cloudflare 上的 MiSub 拉取（叮当拒绝 CF 来源，403）
+on:
+  schedule:
+    - cron: "41 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: dingdang
+  cancel-in-progress: false
+jobs:
+  relay:
+    runs-on: ubuntu-latest
+    steps:
+      - name: fetch and push to gist
+        env:
+          SUB_URL: ${{ secrets.DINGDANG_URL }}
+          GIST_TOKEN: ${{ secrets.GIST_TOKEN }}
+          GIST_ID: ${{ secrets.DINGDANG_GIST_ID }}
+        run: |
+          set -euo pipefail
+          curl -fsS -m 60 -A 'clash.meta' -D h.txt -o sub.yaml "$SUB_URL"
+          n=$(grep -cE '^\s*- \{?name:|^\s*- name:' sub.yaml || true)
+          echo "nodes approx: $n"
+          [ "$n" -ge 3 ] || { echo "too few nodes, skip"; exit 1; }
+          python3 - <<'PY'
+          import json
+          c = open('sub.yaml', encoding='utf-8').read()
+          json.dump({"files": {"dingdang.yaml": {"content": c}}}, open('body.json', 'w'))
+          PY
+          code=$(curl -sS -o resp.json -w '%{http_code}' -X PATCH \
+            -H "Authorization: token $GIST_TOKEN" -H 'Accept: application/vnd.github+json' \
+            "https://api.github.com/gists/$GIST_ID" --data @body.json)
+          echo "gist http $code"
+          [ "$code" = 200 ]
