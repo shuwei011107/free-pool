@@ -1,0 +1,75 @@
+name: free-pool
+
+on:
+  schedule:
+    - cron: '0 18 * * *'    # 每日拉取：UTC 18:00 = 北京 02:00
+    - cron: '17 * * * *'    # 每小时检查（避开整点高峰，GitHub 整点最容易延迟/丢任务）
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'daily = 拉源并入；hourly = 测活剔除；both = 先 daily 再 hourly'
+        type: choice
+        options: [both, daily, hourly]
+        default: both
+
+permissions:
+  contents: write    # 提交 output/ 和 state.json
+  actions: write     # 调 enable 接口续命，防 60 天无活动停 schedule
+
+concurrency:
+  group: free-pool   # 两个 schedule 撞车时排队，不会同时写
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install deps + mihomo (官方 release, linux-amd64-compatible)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          pip install -q pyyaml
+          TAG=$(gh api repos/MetaCubeX/mihomo/releases/latest --jq .tag_name)
+          curl -fsSL -o mihomo.gz "https://github.com/MetaCubeX/mihomo/releases/download/${TAG}/mihomo-linux-amd64-compatible-${TAG}.gz"
+          gunzip -f mihomo.gz && chmod +x mihomo && ./mihomo -v
+
+      - name: Pick mode
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then M="${{ inputs.mode }}"
+          elif [ "${{ github.event.schedule }}" = "0 18 * * *" ]; then M=daily
+          else M=hourly; fi
+          echo "mode=$M" >> "$GITHUB_OUTPUT"; echo "mode=$M"
+
+      - name: Daily
+        if: steps.mode.outputs.mode == 'daily' || steps.mode.outputs.mode == 'both'
+        run: MIHOMO=./mihomo python freepool.py daily
+
+      - name: Hourly
+        if: steps.mode.outputs.mode == 'hourly' || steps.mode.outputs.mode == 'both'
+        run: MIHOMO=./mihomo python freepool.py hourly
+
+      - name: Commit
+        run: |
+          rm -f mihomo
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A output state.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -q -m "pool: ${{ steps.mode.outputs.mode }} $(date -u '+%F %H:%M') UTC"
+          for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && exit 0; sleep 5; done
+          exit 1
+
+      - name: Keepalive (重置 60 天无活动计时)
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/pool.yml/enable"

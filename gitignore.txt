@@ -1,0 +1,4 @@
+mihomo
+mihomo.gz
+__pycache__/
+*.tmp
