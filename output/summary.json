@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-17 11:01:52 UTC",
- "total": 366,
+ "updated": "2026-12-17 17:14:56 UTC",
+ "total": 362,
  "home": 9,
- "dc": 357,
+ "dc": 353,
  "stable": 0,
  "stable_home": 0,
  "exit_unknown": 5,
  "countries": {
   "US": {
    "name": "美国",
-   "total": 110,
+   "total": 106,
    "home": 1,
-   "dc": 109
+   "dc": 105
   },
   "NL": {
    "name": "荷兰",
@@ -103,14 +103,14 @@
    "home": 0,
    "dc": 3
   },
-  "HK": {
-   "name": "香港",
+  "TR": {
+   "name": "土耳其",
    "total": 3,
    "home": 1,
    "dc": 2
   },
-  "TR": {
-   "name": "土耳其",
+  "HK": {
+   "name": "香港",
    "total": 3,
    "home": 1,
    "dc": 2
@@ -157,12 +157,6 @@
    "home": 1,
    "dc": 1
   },
-  "CN": {
-   "name": "中国",
-   "total": 2,
-   "home": 0,
-   "dc": 2
-  },
   "KR": {
    "name": "韩国",
    "total": 2,
@@ -171,6 +165,12 @@
   },
   "AE": {
    "name": "阿联酋",
+   "total": 2,
+   "home": 0,
+   "dc": 2
+  },
+  "CN": {
+   "name": "中国",
    "total": 2,
    "home": 0,
    "dc": 2
@@ -187,26 +187,20 @@
    "home": 0,
    "dc": 1
   },
-  "CO": {
-   "name": "哥伦比亚",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
   "CZ": {
    "name": "捷克",
    "total": 1,
    "home": 0,
    "dc": 1
   },
-  "HR": {
-   "name": "克罗地亚",
+  "TM": {
+   "name": "土库曼斯坦",
    "total": 1,
    "home": 0,
    "dc": 1
   },
-  "TM": {
-   "name": "土库曼斯坦",
+  "HR": {
+   "name": "克罗地亚",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -223,12 +217,6 @@
    "home": 0,
    "dc": 1
   },
-  "AU": {
-   "name": "澳大利亚",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
   "UA": {
    "name": "乌克兰",
    "total": 1,
@@ -241,8 +229,20 @@
    "home": 0,
    "dc": 1
   },
+  "CO": {
+   "name": "哥伦比亚",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
   "IS": {
    "name": "冰岛",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "AU": {
+   "name": "澳大利亚",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -265,6 +265,12 @@
    "home": 1,
    "dc": 0
   },
+  "IN": {
+   "name": "印度",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
   "NZ": {
    "name": "新西兰",
    "total": 1,
@@ -283,12 +289,6 @@
    "home": 0,
    "dc": 1
   },
-  "IN": {
-   "name": "印度",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
   "FI": {
    "name": "芬兰",
    "total": 1,
@@ -297,7 +297,7 @@
   }
  },
  "last_daily": "2026-12-16 23:46:12 UTC",
- "last_hourly": "2026-12-17 11:01:52 UTC",
+ "last_hourly": "2026-12-17 17:14:55 UTC",
  "stable_rule": {
   "min_hours": 48,
   "checks": 48,

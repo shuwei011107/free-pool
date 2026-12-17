@@ -1,8 +1,23 @@
 proxies:
-- client-fingerprint: firefox
+- client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: fbff9296e4c2
   name: 🇱🇾 利比亚-机房-01
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
+    short-id: 5bdc33e6167b1475
+  server: ec5a2bg.es2.hopnode.icu
+  servername: ec5a2bg.es2.hopnode.icu
+  tls: true
+  type: vless
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  x-toolall-mihomo: true
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: fbff9296e4c2
+  name: 🇱🇾 利比亚-机房-02
   network: grpc
   port: 443
   reality-opts:
@@ -16,7 +31,7 @@ proxies:
   x-toolall-mihomo: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇱🇾 利比亚-机房-02
+  name: 🇱🇾 利比亚-机房-03
   network: tcp
   port: 443
   reality-opts:
@@ -24,21 +39,6 @@ proxies:
     short-id: 495b02e4ce9bacd3
   server: da1c91t.es2.hopnode.icu
   servername: da1c91t.es2.hopnode.icu
-  tls: true
-  type: vless
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  x-toolall-mihomo: true
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: fbff9296e4c2
-  name: 🇱🇾 利比亚-机房-03
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
-    short-id: 5bdc33e6167b1475
-  server: ec5a2bg.es2.hopnode.icu
-  servername: ec5a2bg.es2.hopnode.icu
   tls: true
   type: vless
   uuid: 55bd4521-3f45-4749-9855-6f37d0140984
