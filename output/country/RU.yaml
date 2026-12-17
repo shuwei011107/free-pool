@@ -12,3 +12,19 @@ proxies:
   tfo: false
   client-fingerprint: chrome
   flow: xtls-rprx-vision
+- alpn:
+  - http/1.1
+  client-fingerprint: edge
+  name: 🇷🇺 俄罗斯-机房-01?
+  network: ws
+  port: 443
+  server: trx.tools
+  servername: trx.tools
+  tls: true
+  type: vless
+  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
+  ws-opts:
+    headers:
+      Host: s677777.autokupol.ru
+    path: /api/v2/partner-ddg/
+  x-toolall-mihomo: true

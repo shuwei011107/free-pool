@@ -29,14 +29,32 @@ proxies:
   tls: false
   type: vless
   uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-06
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.9
+  type: ss
 - cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪 德国-机房-06-移动
+  name: 🇩🇪 德国-机房-07-移动
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   port: 443
   server: 15.237.40.53
   type: ss
   udp: true
-- name: 🇩🇪 德国-机房-07
+- name: 🇩🇪 德国-机房-08
+  server: 64.204.147.117
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国-机房-09
+  server: 151.242.31.144
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国-机房-10
   type: vmess
   network: tcp
   server: 217.216.246.8
@@ -46,7 +64,7 @@ proxies:
   tls: true
   alterId: 0
   cipher: auto
-- name: 🇩🇪 德国-机房-08
+- name: 🇩🇪 德国-机房-11
   type: vmess
   network: tcp
   server: 82.153.62.8
@@ -56,7 +74,13 @@ proxies:
   tls: true
   alterId: 0
   cipher: auto
-- name: 🇩🇪 德国-机房-09
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-12
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.208.179.9
+  type: ss
+- name: 🇩🇪 德国-机房-13
   server: 64.204.147.150
   port: 11371
   type: vmess
@@ -66,14 +90,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇩🇪 德国-机房-10
+- name: 🇩🇪 德国-机房-14
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: 217.60.94.247
   sni: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: 🇩🇪 德国-机房-11
+- name: 🇩🇪 德国-机房-15
   server: 178.208.186.6
   port: 11371
   type: vmess
@@ -85,7 +109,7 @@ proxies:
   servername: xmfhlpy.com
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国-机房-12
+  name: 🇩🇪 德国-机房-16
   port: 1270
   server: 82.153.62.35
   servername: xmfhlpy.com
@@ -93,13 +117,13 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇩🇪 德国-机房-13
+- name: 🇩🇪 德国-机房-17
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: 🇩🇪 德国-机房-14
+- name: 🇩🇪 德国-机房-18
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: 31.58.118.183
@@ -107,9 +131,21 @@ proxies:
   sni: dc1.evilnet.lat
   tls: false
   type: hysteria2
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-19
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.225
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-20
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 152.233.20.225
+  type: ss
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国-机房-15
+  name: 🇩🇪 德国-机房-21
   port: 1270
   server: 152.233.20.225
   servername: xmfhlpy.com
@@ -117,10 +153,100 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国-机房-22
+  port: 11371
+  server: 82.153.62.151
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇩🇪 德国-机房-23
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 64.204.147.124
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  x-toolall-mihomo: true
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国-机房-24
+  port: 11371
+  server: 64.204.147.123
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇩🇪 德国-机房-25
+  server: 151.242.31.197
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 德国-机房-26
+  server: 82.153.62.96
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 德国-机房-27
+  server: 64.204.147.51
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 德国-机房-28
+  server: 178.208.186.7
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+- name: 🇩🇪 德国-机房-29
+  server: 95.177.109.34
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🇩🇪 德国-机房-16
+  name: 🇩🇪 德国-机房-30
   network: grpc
   port: 443
   server: 179.254.166.7
@@ -128,10 +254,59 @@ proxies:
   tls: true
   type: vless
   uuid: a5ab68e6-705d-4df6-af68-a6968d11f0bb
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪 德国-机房-31-移动
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  port: 443
+  server: 3.251.64.206
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国-机房-32
+  port: 11371
+  server: 151.242.31.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 德意志联邦共和国-机房-33
+  port: 11371
+  server: 185.176.204.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇩🇪 德国-机房-34
+  server: 151.242.31.178
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国-机房-35
+  port: 1270
+  server: 64.204.147.107
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🇩🇪 德国-机房-17
+  name: 🇩🇪 德国-机房-36
   network: grpc
   port: 443
   server: 179.254.166.6
@@ -140,7 +315,7 @@ proxies:
   type: vless
   uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
 - client-fingerprint: chrome
-  name: 🇩🇪 德国-机房-18
+  name: 🇩🇪 德国-机房-37
   network: ws
   port: 443
   server: lay-prairie-corporation-lines.trycloudflare.com
@@ -152,10 +327,16 @@ proxies:
     headers:
       Host: lay-prairie-corporation-lines.trycloudflare.com
     path: /AXiiovrXQp
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-38
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.141.119
+  type: ss
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🇩🇪 德国-机房-19
+  name: 🇩🇪 德国-机房-39
   network: grpc
   port: 443
   server: 179.254.166.3
@@ -163,7 +344,7 @@ proxies:
   tls: true
   type: vless
   uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
-- name: 🇩🇪 德国-机房-20
+- name: 🇩🇪 德国-机房-40
   password: 0xJ5rAQVkpnQxcwec26DWh
   port: 443
   server: 188.225.39.176
@@ -171,7 +352,7 @@ proxies:
   sni: www.godotengine.org
   tls: false
   type: hysteria2
-- name: 🇩🇪 德国-机房-21
+- name: 🇩🇪 德国-机房-41
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
@@ -179,7 +360,35 @@ proxies:
   sni: hk.catxstar.com
   type: trojan
   udp: true
-- name: 🇩🇪 德国-机房-22
+- client-fingerprint: chrome
+  name: 🇩🇪 德意志联邦共和国-机房-42
+  network: ws
+  packet-encoding: xudp
+  port: 2083
+  server: 188.114.99.137
+  servername: site.check-looks.space
+  tls: true
+  type: vless
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  ws-opts:
+    headers:
+      Host: site.check-looks.space
+    path: /
+  x-toolall-mihomo: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇩🇪 德国-机房-43
+  port: 443
+  reality-opts:
+    public-key: oMw0ocOjvY6yyQ1i187NroMtzgG4XPq_j5EJ62_QTnQ
+    short-id: f554254b25bde41e
+  server: 79.182.72.185
+  servername: 652fcat.de1.safetunn.shop
+  tls: true
+  type: vless
+  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
+  x-toolall-mihomo: true
+- name: 🇩🇪 德国-机房-44
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vPNJEY
@@ -189,7 +398,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 🇩🇪 德国-机房-23
+- name: 🇩🇪 德国-机房-45
   obfs: salamander
   obfs-password: qtcRpbf5MPDoZwa2cjpDv5c3
   password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
@@ -199,40 +408,10 @@ proxies:
   sni: hhhhh.apruxdomain.lol
   tls: false
   type: hysteria2
-- name: 🇩🇪 德意志联邦共和国-机房-24
-  type: vless
-  network: ws
-  server: 104.16.117.43
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  servername: site.check-looks.space
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: site.check-looks.space
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国-机房-25
-  port: 1270
-  server: 79.127.141.119
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🇩🇪 德国-机房-26
-  network: grpc
+- name: 🇩🇪 德国-机房-46-移动
+  server: 54.194.98.102
   port: 443
-  server: 179.254.166.8
-  servername: rankbackoff.cleanfoodshop.org
-  tls: true
-  type: vless
-  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true

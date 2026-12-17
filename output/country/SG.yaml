@@ -42,6 +42,16 @@ proxies:
   cipher: chacha20-ietf-poly1305
   delay: 218
 - name: 🇸🇬 新加坡-机房-07
+  obfs: salamander
+  obfs-password: DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY
+  password: lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
+  port: 443
+  server: 66.42.62.253
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: 🇸🇬 新加坡-机房-08
   server: 43.160.158.197
   type: ss
   country: 🇨🇳CN
@@ -51,7 +61,7 @@ proxies:
   delay: 197
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇸🇬 新加坡-机房-08
+  name: 🇸🇬 新加坡-机房-09
   port: 443
   reality-opts:
     public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
@@ -65,7 +75,7 @@ proxies:
   udp: true
   uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
   x-toolall-mihomo: true
-- name: 🇸🇬 新加坡-机房-09
+- name: 🇸🇬 新加坡-机房-10
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
@@ -73,10 +83,3 @@ proxies:
   sni: app.streamru30.net
   tls: false
   type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 新加坡-机房-10
-  port: 63360
-  server: 158.178.239.36
-  type: vmess
-  uuid: 2dbf7b63-01d3-4e4c-b4e8-0aaf44d0afc4

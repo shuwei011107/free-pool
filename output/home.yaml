@@ -5,6 +5,16 @@ proxies:
   port: 19999
   server: 142.214.215.218
   type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇬🇧 英国-家宽-01
+  port: 11371
+  server: 87.82.61.69
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: 🇷🇺 俄罗斯联邦-家宽-01?
   type: vless
   network: tcp
@@ -18,6 +28,13 @@ proxies:
   tfo: false
   client-fingerprint: chrome
   flow: xtls-rprx-vision
+- alterId: 0
+  cipher: auto
+  name: 🇨🇳 中国-家宽-01
+  port: 22222
+  server: guangzhou.ednovas.life
+  type: vmess
+  uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: 🇹🇷 土耳其-家宽-01-移动
@@ -31,6 +48,21 @@ proxies:
   type: vless
   udp: true
   uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '100'
+  name: 🇺🇸 美国-家宽-02
+  password: dongtaiwang.com
+  port: 35678
+  server: 204.202.24.20
+  servername: www.bing.com
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: hysteria
+  up: '100'
   x-toolall-mihomo: true
 - cipher: aes-256-gcm
   name: 🇻🇳 越南-家宽-01
@@ -55,6 +87,17 @@ proxies:
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
+- client-fingerprint: chrome
+  name: 🇭🇰 香港-家宽-02
+  password: 0324fbc29561
+  port: 443
+  server: 5641sdds.df6h451rh.xin
+  servername: images.ctfassets.net
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  tls: true
+  type: anytls
+  x-toolall-mihomo: true
 - client-fingerprint: chrome
   name: 🇹🇼 台湾-家宽-02
   password: 0324fbc29561
