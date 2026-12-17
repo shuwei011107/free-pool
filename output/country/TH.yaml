@@ -7,14 +7,18 @@ proxies:
   type: ss
 - alterId: 0
   cipher: auto
+  http-opts:
+    method: GET
+    path:
+    - /QQqun-737805443
   name: 🇹🇭 泰国-机房-02
-  network: ws
-  port: 53612
+  network: http
+  port: 52080
   server: 8.213.215.69
+  tls: false
   type: vmess
-  uuid: 7128f6c8-785b-4b6e-ea19-c54334e36341
-  ws-opts:
-    path: /111
+  uuid: a56910fb-587b-42fb-99bd-0f506b89b607
+  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: 🇹🇭 泰国-机房-03
@@ -25,21 +29,7 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  http-opts:
-    method: GET
-    path:
-    - /QQqun-737805443
-  name: 🇹🇭 泰国-机房-04
-  network: http
-  port: 52080
-  server: 8.213.215.69
-  tls: false
-  type: vmess
-  uuid: a56910fb-587b-42fb-99bd-0f506b89b607
-  x-toolall-mihomo: true
-- name: 🇹🇭 泰国-机房-05
+- name: 🇹🇭 泰国-机房-04
   network: ws
   port: 80
   server: aisplay.ais.co.th
