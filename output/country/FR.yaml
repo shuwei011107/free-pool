@@ -3,7 +3,7 @@ proxies:
   name: 🇫🇷 法国-机房-01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.162.152.22
+  server: 167.17.64.22
   type: ss
 - cipher: aes-256-gcm
   name: 🇫🇷 法国-机房-02
@@ -11,17 +11,17 @@ proxies:
   port: 19999
   server: 38.109.228.110
   type: ss
-- name: 🇫🇷 法国-机房-03
-  server: 167.17.64.128
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
+- cipher: aes-256-gcm
+  name: 🇫🇷 法国-机房-03
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.27
+  type: ss
 - cipher: aes-256-gcm
   name: 🇫🇷 法国-机房-04
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.22
+  server: 23.162.152.22
   type: ss
 - cipher: aes-256-gcm
   name: 🇫🇷 法国-机房-05
@@ -33,17 +33,41 @@ proxies:
   name: 🇫🇷 法国-机房-06
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.27
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷 法国-机房-07
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
   server: 167.17.64.175
   type: ss
 - alterId: 0
   cipher: auto
+  name: 🇫🇷 法国-机房-07
+  port: 1270
+  server: 91.134.54.237
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: 🇫🇷 法国-机房-08
+  port: 1270
+  server: 91.134.35.106
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇫🇷 法国-机房-09
+  server: 91.134.35.19
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷 法国-机房-10
   port: 11371
   server: 91.134.35.39
   servername: xmfhlpy.com
@@ -51,7 +75,7 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇫🇷 法国-机房-09
+- name: 🇫🇷 法国-机房-11
   type: vmess
   network: tcp
   server: 91.134.35.72
@@ -61,7 +85,7 @@ proxies:
   tls: true
   alterId: 0
   cipher: auto
-- name: 🇫🇷 法国-机房-10
+- name: 🇫🇷 法国-机房-12
   network: ws
   port: 80
   server: ov-france1.09vpn.com
@@ -73,17 +97,27 @@ proxies:
     headers:
       Host: ov-france1.09vpn.com
     path: /vless/
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷 法国-机房-11
+- name: 🇫🇷 法国-机房-13
+  server: 38.109.228.232
   port: 1270
-  server: 91.134.35.106
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇫🇷 法国-机房-12
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国-机房-14
+  server: 38.109.228.102
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国-机房-15
   server: 38.109.228.9
   port: 52014
   type: vless
@@ -96,46 +130,12 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷 法国-机房-13
-  port: 1270
-  server: 91.134.54.237
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇫🇷 法国-机房-14
-  server: 91.134.35.19
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇫🇷 法国-机房-15
-  server: 38.109.228.102
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇫🇷 法国-机房-16
-  server: 38.109.228.232
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
+  server: 167.17.64.128
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - alpn:
   - h3
   auth-str: dongtaiwang.com

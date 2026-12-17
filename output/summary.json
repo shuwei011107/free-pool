@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-17 03:18:54 UTC",
- "total": 373,
- "home": 10,
- "dc": 363,
+ "updated": "2026-12-17 11:01:52 UTC",
+ "total": 366,
+ "home": 9,
+ "dc": 357,
  "stable": 0,
  "stable_home": 0,
  "exit_unknown": 5,
  "countries": {
   "US": {
    "name": "美国",
-   "total": 113,
+   "total": 110,
    "home": 1,
-   "dc": 112
+   "dc": 109
   },
   "NL": {
    "name": "荷兰",
@@ -20,22 +20,22 @@
    "dc": 33
   },
   "DE": {
-   "name": "德国",
+   "name": "德意志联邦共和国",
    "total": 26,
    "home": 0,
    "dc": 26
   },
   "CA": {
    "name": "加拿大",
-   "total": 25,
+   "total": 24,
    "home": 0,
-   "dc": 25
+   "dc": 24
   },
   "JP": {
    "name": "日本",
-   "total": 22,
+   "total": 21,
    "home": 0,
-   "dc": 22
+   "dc": 21
   },
   "GB": {
    "name": "英国",
@@ -69,14 +69,14 @@
   },
   "SE": {
    "name": "瑞典",
-   "total": 8,
+   "total": 7,
    "home": 0,
-   "dc": 8
+   "dc": 7
   },
   "TW": {
    "name": "台湾",
-   "total": 7,
-   "home": 4,
+   "total": 6,
+   "home": 3,
    "dc": 3
   },
   "AT": {
@@ -127,14 +127,14 @@
    "home": 0,
    "dc": 3
   },
-  "BE": {
-   "name": "比利时",
+  "EG": {
+   "name": "埃及",
    "total": 2,
    "home": 0,
    "dc": 2
   },
-  "EG": {
-   "name": "埃及",
+  "BE": {
+   "name": "比利时",
    "total": 2,
    "home": 0,
    "dc": 2
@@ -157,8 +157,8 @@
    "home": 1,
    "dc": 1
   },
-  "AE": {
-   "name": "阿联酋",
+  "CN": {
+   "name": "中国",
    "total": 2,
    "home": 0,
    "dc": 2
@@ -169,8 +169,8 @@
    "home": 1,
    "dc": 1
   },
-  "CN": {
-   "name": "中国",
+  "AE": {
+   "name": "阿联酋",
    "total": 2,
    "home": 0,
    "dc": 2
@@ -187,6 +187,12 @@
    "home": 0,
    "dc": 1
   },
+  "CO": {
+   "name": "哥伦比亚",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
   "CZ": {
    "name": "捷克",
    "total": 1,
@@ -195,6 +201,12 @@
   },
   "HR": {
    "name": "克罗地亚",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "TM": {
+   "name": "土库曼斯坦",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -211,20 +223,8 @@
    "home": 0,
    "dc": 1
   },
-  "FI": {
-   "name": "芬兰",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "CO": {
-   "name": "哥伦比亚",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "TM": {
-   "name": "土库曼斯坦",
+  "AU": {
+   "name": "澳大利亚",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -241,26 +241,32 @@
    "home": 0,
    "dc": 1
   },
-  "RU": {
-   "name": "俄罗斯联邦",
-   "total": 1,
-   "home": 1,
-   "dc": 0
-  },
   "IS": {
    "name": "冰岛",
    "total": 1,
    "home": 0,
    "dc": 1
   },
-  "AU": {
-   "name": "澳大利亚",
+  "MY": {
+   "name": "马来西亚",
    "total": 1,
    "home": 0,
    "dc": 1
   },
-  "MY": {
-   "name": "马来西亚",
+  "AL": {
+   "name": "阿尔巴尼亚",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "RU": {
+   "name": "俄罗斯联邦",
+   "total": 1,
+   "home": 1,
+   "dc": 0
+  },
+  "NZ": {
+   "name": "新西兰",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -283,21 +289,15 @@
    "home": 0,
    "dc": 1
   },
-  "NZ": {
-   "name": "新西兰",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "AL": {
-   "name": "阿尔巴尼亚",
+  "FI": {
+   "name": "芬兰",
    "total": 1,
    "home": 0,
    "dc": 1
   }
  },
  "last_daily": "2026-12-16 23:46:12 UTC",
- "last_hourly": "2026-12-17 03:18:53 UTC",
+ "last_hourly": "2026-12-17 11:01:52 UTC",
  "stable_rule": {
   "min_hours": 48,
   "checks": 48,
