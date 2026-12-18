@@ -3,27 +3,9 @@ proxies:
   name: 🇬🇧 英国-机房-01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 198.244.202.215
-  type: ss
-- name: 🇬🇧 英国-机房-02
-  port: 4443
-  server: 57.129.131.200
-  tls: false
-  type: vless
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-- cipher: aes-256-gcm
-  name: 🇬🇧 英国-机房-03
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 198.244.201.129
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇬🇧 英国-机房-04
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
   server: 176.126.194.45
   type: ss
-- name: 🇬🇧 英国-机房-05
+- name: 🇬🇧 英国-机房-02
   server: 176.126.194.7
   port: 52014
   type: vless
@@ -37,93 +19,98 @@ proxies:
   client-fingerprint: random
   network: tcp
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧 英国-机房-06
+  name: 🇬🇧 英国-机房-03
   password: n87cM0Lv7Y3T
   port: 443
   server: 66.163.117.245
   type: ss
-- cipher: aes-128-gcm
+- cipher: aes-256-gcm
+  name: 🇬🇧 英国-机房-04
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.190.149
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇬🇧 英国-机房-05
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.114.120.191
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇬🇧 英国-机房-06
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.7.16.66
+  type: ss
+- cipher: aes-256-gcm
   name: 🇬🇧 英国-机房-07
-  password: shadowsocks
-  port: 443
-  server: 141.98.101.181
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.190.64
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇬🇧 英国-机房-08
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.114.120.221
+  type: ss
+- name: 🇬🇧 英国-机房-09
+  port: 4443
+  server: 57.129.131.200
+  tls: false
+  type: vless
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+- cipher: aes-256-gcm
+  name: 🇬🇧 英国-机房-10
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 198.244.202.215
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇬🇧 英国-机房-11
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 198.244.201.129
   type: ss
 - cipher: aes-128-gcm
-  name: 🇬🇧 英国-机房-08
+  name: 🇬🇧 英国-机房-12
   password: shadowsocks
   port: 443
   server: 141.98.101.179
   type: ss
 - cipher: aes-128-gcm
-  name: 🇬🇧 英国-机房-09?
+  name: 🇬🇧 英国-机房-13
+  password: shadowsocks
+  port: 443
+  server: 141.98.101.182
+  type: ss
+- cipher: aes-128-gcm
+  name: 🇬🇧 英国-机房-14?
   password: shadowsocks
   port: 443
   server: 141.98.101.178
   type: ss
 - cipher: aes-128-gcm
-  name: 🇬🇧 英国-机房-10
+  name: 🇬🇧 英国-机房-15
   password: shadowsocks
   port: 443
-  server: 141.98.101.182
+  server: 141.98.101.181
   type: ss
-- name: 🇬🇧 英国-机房-11
-  server: 158.173.134.208
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  name: 🇬🇧 英国-机房-12
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.190.149
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇬🇧 英国-机房-13
-  port: 1270
-  server: 38.114.120.212
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇬🇧 英国-机房-14
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.163
-  skip-cert-verify: true
-  sni: mother-earth.fyi
-  tls: false
-  type: hysteria2
-- cipher: aes-256-gcm
-  name: 🇬🇧 英国-机房-15
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.7.16.66
-  type: ss
-- name: 🇬🇧 英国-机房-16
-  type: vmess
-  network: ws
-  server: 57.128.164.21
-  port: 80
-  uuid: d94c0c3e-94cc-4177-ae6d-9a2ead84cd97
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: https.http.www.net.com.ramseyv2.ir.
-    path: /d3d3LmlyYW5ob3N0LmNvbQ==
 - alterId: 0
   cipher: auto
   name: 🇬🇧 英国-家宽-01
   port: 11371
   server: 87.82.61.69
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇬🇧 英国-机房-16
+  port: 1270
+  server: 38.114.120.212
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -139,15 +126,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  name: 🇬🇧 英国-机房-18
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.190.64
-  type: ss
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 英国-机房-19
+  name: 🇬🇧 英国-机房-18
   port: 11371
   server: 87.83.1.6
   servername: xmfhlpy.com
@@ -155,15 +136,34 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇬🇧 英国-机房-20
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.114.120.191
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇬🇧 英国-机房-21
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.114.120.221
-  type: ss
+- name: 🇬🇧 英国-机房-19
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.163
+  skip-cert-verify: true
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+- name: 🇬🇧 英国-机房-20
+  type: vmess
+  network: ws
+  server: 57.128.164.21
+  port: 80
+  uuid: d94c0c3e-94cc-4177-ae6d-9a2ead84cd97
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: https.http.www.net.com.ramseyv2.ir.
+    path: /d3d3LmlyYW5ob3N0LmNvbQ==
+- name: 🇬🇧 英国-机房-21
+  server: 158.173.134.208
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com

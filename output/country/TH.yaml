@@ -7,21 +7,7 @@ proxies:
   type: ss
 - alterId: 0
   cipher: auto
-  http-opts:
-    method: GET
-    path:
-    - /QQqun-737805443
   name: 🇹🇭 泰国-机房-02
-  network: http
-  port: 52080
-  server: 8.213.215.69
-  tls: false
-  type: vmess
-  uuid: a56910fb-587b-42fb-99bd-0f506b89b607
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: 🇹🇭 泰国-机房-03
   port: 11371
   server: 158.173.247.130
   servername: xmfhlpy.com
