@@ -1,5 +1,15 @@
 proxies:
-- name: 🇹🇯 塔吉克斯坦-机房-01
+- alterId: 0
+  cipher: auto
+  name: 🇹🇯 塔吉克斯坦-机房-01
+  port: 11371
+  server: 186.241.190.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇹🇯 塔吉克斯坦-机房-02
   type: vmess
   network: tcp
   server: 186.241.190.8
@@ -9,13 +19,3 @@ proxies:
   tls: true
   alterId: 0
   cipher: auto
-- alterId: 0
-  cipher: auto
-  name: 🇹🇯 塔吉克斯坦-机房-02
-  port: 11371
-  server: 186.241.190.6
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

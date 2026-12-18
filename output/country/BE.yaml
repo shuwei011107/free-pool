@@ -11,37 +11,7 @@ proxies:
   port: 19999
   server: 188.191.111.29
   type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇧🇪 比利时-机房-03
-  port: 1270
-  server: 82.152.192.31
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇧🇪 比利时-机房-04
-  server: 188.191.111.18
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- alterId: 0
-  cipher: auto
-  name: 🇧🇪 比利时-机房-05
-  port: 11371
-  server: 188.191.111.46
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇧🇪 比利时-机房-06
+- name: 🇧🇪 比利时-机房-03
   server: 82.152.192.183
   port: 11371
   type: vmess
@@ -53,9 +23,39 @@ proxies:
   servername: xmfhlpy.com
 - alterId: 0
   cipher: auto
-  name: 🇧🇪 比利时-机房-07
+  name: 🇧🇪 比利时-机房-04
   port: 11371
   server: 82.152.192.92
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇧🇪 比利时-机房-05
+  port: 1270
+  server: 82.152.192.31
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇧🇪 比利时-机房-06
+  server: 188.191.111.18
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: 🇧🇪 比利时-机房-07
+  port: 11371
+  server: 188.191.111.46
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
