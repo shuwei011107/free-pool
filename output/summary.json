@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18 08:25:32 UTC",
- "total": 497,
+ "updated": "2026-12-18 15:50:52 UTC",
+ "total": 496,
  "home": 13,
- "dc": 484,
+ "dc": 483,
  "stable": 0,
  "stable_home": 0,
  "exit_unknown": 4,
@@ -15,9 +15,9 @@
   },
   "DE": {
    "name": "德国",
-   "total": 46,
+   "total": 45,
    "home": 0,
-   "dc": 46
+   "dc": 45
   },
   "CA": {
    "name": "加拿大",
@@ -79,14 +79,14 @@
    "home": 0,
    "dc": 7
   },
-  "SE": {
-   "name": "瑞典",
+  "ES": {
+   "name": "西班牙",
    "total": 7,
    "home": 0,
    "dc": 7
   },
-  "ES": {
-   "name": "西班牙",
+  "SE": {
+   "name": "瑞典",
    "total": 7,
    "home": 0,
    "dc": 7
@@ -139,14 +139,14 @@
    "home": 0,
    "dc": 3
   },
-  "TH": {
-   "name": "泰国",
+  "EG": {
+   "name": "埃及",
    "total": 2,
    "home": 0,
    "dc": 2
   },
-  "EG": {
-   "name": "埃及",
+  "TH": {
+   "name": "泰国",
    "total": 2,
    "home": 0,
    "dc": 2
@@ -157,20 +157,14 @@
    "home": 0,
    "dc": 2
   },
-  "AR": {
-   "name": "阿根廷",
+  "LT": {
+   "name": "立陶宛",
    "total": 2,
    "home": 0,
    "dc": 2
   },
   "TJ": {
    "name": "塔吉克斯坦",
-   "total": 2,
-   "home": 0,
-   "dc": 2
-  },
-  "LT": {
-   "name": "立陶宛",
    "total": 2,
    "home": 0,
    "dc": 2
@@ -186,6 +180,12 @@
    "total": 2,
    "home": 1,
    "dc": 1
+  },
+  "AR": {
+   "name": "阿根廷",
+   "total": 2,
+   "home": 0,
+   "dc": 2
   },
   "NO": {
    "name": "挪威",
@@ -211,8 +211,8 @@
    "home": 0,
    "dc": 1
   },
-  "CO": {
-   "name": "哥伦比亚",
+  "AU": {
+   "name": "澳大利亚",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -223,38 +223,20 @@
    "home": 0,
    "dc": 1
   },
-  "MY": {
-   "name": "马来西亚",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "BG": {
-   "name": "保加利亚",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "IL": {
-   "name": "以色列",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "AU": {
-   "name": "澳大利亚",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "BR": {
-   "name": "巴西",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
   "TM": {
    "name": "土库曼斯坦",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "PT": {
+   "name": "葡萄牙",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "MY": {
+   "name": "马来西亚",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -265,8 +247,32 @@
    "home": 0,
    "dc": 1
   },
-  "PT": {
-   "name": "葡萄牙",
+  "BR": {
+   "name": "巴西",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "IL": {
+   "name": "以色列",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "BG": {
+   "name": "保加利亚",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "CO": {
+   "name": "哥伦比亚",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "AL": {
+   "name": "阿尔巴尼亚",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -283,8 +289,8 @@
    "home": 0,
    "dc": 1
   },
-  "AL": {
-   "name": "阿尔巴尼亚",
+  "LK": {
+   "name": "斯里兰卡",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -295,8 +301,8 @@
    "home": 0,
    "dc": 1
   },
-  "EE": {
-   "name": "爱沙尼亚",
+  "IN": {
+   "name": "印度",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -307,21 +313,15 @@
    "home": 0,
    "dc": 1
   },
-  "LK": {
-   "name": "斯里兰卡",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "IN": {
-   "name": "印度",
+  "EE": {
+   "name": "爱沙尼亚",
    "total": 1,
    "home": 0,
    "dc": 1
   }
  },
  "last_daily": "2026-12-17 21:48:01 UTC",
- "last_hourly": "2026-12-18 08:25:32 UTC",
+ "last_hourly": "2026-12-18 15:50:52 UTC",
  "stable_rule": {
   "min_hours": 48,
   "checks": 48,
