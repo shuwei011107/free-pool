@@ -3,13 +3,13 @@ proxies:
   name: 🇸🇪 瑞典-机房-01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 45.159.13.9
+  server: 138.199.55.243
   type: ss
 - cipher: aes-256-gcm
   name: 🇸🇪 瑞典-机房-02
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 138.199.55.243
+  server: 45.159.13.9
   type: ss
 - name: 🇸🇪 瑞典-机房-03
   server: 62.93.166.180
@@ -46,8 +46,21 @@ proxies:
   type: vless
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
   name: 🇸🇪 瑞典-机房-06
+  network: ws
+  port: 443
+  server: 104.21.84.217
+  servername: ws.holograms.media
+  tls: true
+  type: vless
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  ws-opts:
+    headers:
+      Host: ws.holograms.media
+    path: /ws
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇸🇪 瑞典-机房-07
   port: 443
   reality-opts:
     public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
@@ -60,16 +73,3 @@ proxies:
   udp: true
   uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
   x-toolall-mihomo: true
-- client-fingerprint: chrome
-  name: 🇸🇪 瑞典-机房-07
-  network: ws
-  port: 443
-  server: 104.21.84.217
-  servername: ws.holograms.media
-  tls: true
-  type: vless
-  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
-  ws-opts:
-    headers:
-      Host: ws.holograms.media
-    path: /ws
