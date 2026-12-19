@@ -8,8 +8,8 @@ proxies:
 - alterId: 0
   cipher: auto
   name: 🇮🇪 爱尔兰-机房-02
-  port: 11371
-  server: 151.245.149.15
+  port: 1270
+  server: 149.34.243.244
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -18,8 +18,8 @@ proxies:
 - alterId: 0
   cipher: auto
   name: 🇮🇪 爱尔兰-机房-03
-  port: 1270
-  server: 149.34.243.244
+  port: 11371
+  server: 151.245.149.15
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true

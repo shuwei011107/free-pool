@@ -21,33 +21,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
-  name: 🇸🇪 瑞典-机房-04
-  network: grpc
-  port: 48115
-  server: 138.124.86.230
-  servername: 138-124-86-230.sslip.io
-  tls: true
-  type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇸🇪 瑞典-机房-05
-  port: 443
-  reality-opts:
-    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
-  server: 150.241.87.52
-  servername: pl.galacticworld.online
-  skip-cert-verify: false
-  sni: pl.galacticworld.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
-  x-toolall-mihomo: true
-- name: 🇸🇪 瑞典-机房-06
+- name: 🇸🇪 瑞典-机房-04
   server: 62.93.166.132
   port: 52014
   type: vless
@@ -60,8 +34,19 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+  name: 🇸🇪 瑞典-机房-05
+  network: grpc
+  port: 48115
+  server: 138.124.86.230
+  servername: 138-124-86-230.sslip.io
+  tls: true
+  type: vless
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
 - client-fingerprint: chrome
-  name: 🇸🇪 瑞典-机房-07
+  name: 🇸🇪 瑞典-机房-06
   network: ws
   port: 443
   server: 104.21.84.217
@@ -73,3 +58,18 @@ proxies:
     headers:
       Host: ws.holograms.media
     path: /ws
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇸🇪 瑞典-机房-07
+  port: 443
+  reality-opts:
+    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
+  server: 150.241.87.52
+  servername: pl.galacticworld.online
+  skip-cert-verify: false
+  sni: pl.galacticworld.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
+  x-toolall-mihomo: true

@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19 06:24:41 UTC",
- "total": 464,
+ "updated": "2026-12-19 13:21:29 UTC",
+ "total": 463,
  "home": 11,
- "dc": 453,
+ "dc": 452,
  "stable": 0,
  "stable_home": 0,
  "exit_unknown": 3,
@@ -14,7 +14,7 @@
    "dc": 157
   },
   "DE": {
-   "name": "德意志联邦共和国",
+   "name": "德国",
    "total": 40,
    "home": 0,
    "dc": 40
@@ -57,9 +57,9 @@
   },
   "JP": {
    "name": "日本",
-   "total": 13,
+   "total": 12,
    "home": 0,
-   "dc": 13
+   "dc": 12
   },
   "SG": {
    "name": "新加坡",
@@ -67,14 +67,14 @@
    "home": 0,
    "dc": 8
   },
+  "TW": {
+   "name": "台湾",
+   "total": 7,
+   "home": 3,
+   "dc": 4
+  },
   "BE": {
    "name": "比利时",
-   "total": 7,
-   "home": 0,
-   "dc": 7
-  },
-  "SE": {
-   "name": "瑞典",
    "total": 7,
    "home": 0,
    "dc": 7
@@ -85,11 +85,11 @@
    "home": 0,
    "dc": 7
   },
-  "TW": {
-   "name": "台湾",
+  "SE": {
+   "name": "瑞典",
    "total": 7,
-   "home": 3,
-   "dc": 4
+   "home": 0,
+   "dc": 7
   },
   "AT": {
    "name": "奥地利",
@@ -103,14 +103,14 @@
    "home": 2,
    "dc": 2
   },
-  "IE": {
-   "name": "爱尔兰",
+  "IS": {
+   "name": "冰岛",
    "total": 3,
    "home": 0,
    "dc": 3
   },
-  "IS": {
-   "name": "冰岛",
+  "IE": {
+   "name": "爱尔兰",
    "total": 3,
    "home": 0,
    "dc": 3
@@ -127,26 +127,26 @@
    "home": 1,
    "dc": 2
   },
-  "ZA": {
-   "name": "南非",
-   "total": 3,
-   "home": 0,
-   "dc": 3
-  },
   "CN": {
    "name": "中国",
    "total": 3,
    "home": 0,
    "dc": 3
   },
-  "EG": {
-   "name": "埃及",
+  "ZA": {
+   "name": "南非",
+   "total": 3,
+   "home": 0,
+   "dc": 3
+  },
+  "TH": {
+   "name": "泰国",
    "total": 2,
    "home": 0,
    "dc": 2
   },
-  "HR": {
-   "name": "克罗地亚",
+  "EG": {
+   "name": "埃及",
    "total": 2,
    "home": 0,
    "dc": 2
@@ -163,20 +163,8 @@
    "home": 0,
    "dc": 2
   },
-  "NO": {
-   "name": "挪威",
-   "total": 2,
-   "home": 0,
-   "dc": 2
-  },
-  "AR": {
-   "name": "阿根廷",
-   "total": 2,
-   "home": 0,
-   "dc": 2
-  },
-  "TH": {
-   "name": "泰国",
+  "HR": {
+   "name": "克罗地亚",
    "total": 2,
    "home": 0,
    "dc": 2
@@ -193,6 +181,18 @@
    "home": 1,
    "dc": 1
   },
+  "AR": {
+   "name": "阿根廷",
+   "total": 2,
+   "home": 0,
+   "dc": 2
+  },
+  "NO": {
+   "name": "挪威",
+   "total": 2,
+   "home": 0,
+   "dc": 2
+  },
   "MD": {
    "name": "摩尔多瓦",
    "total": 1,
@@ -205,8 +205,14 @@
    "home": 0,
    "dc": 1
   },
-  "LU": {
-   "name": "卢森堡",
+  "CO": {
+   "name": "哥伦比亚",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "AU": {
+   "name": "澳大利亚",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -217,14 +223,8 @@
    "home": 0,
    "dc": 1
   },
-  "BG": {
-   "name": "保加利亚",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "CO": {
-   "name": "哥伦比亚",
+  "PT": {
+   "name": "葡萄牙",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -235,14 +235,32 @@
    "home": 0,
    "dc": 1
   },
-  "PT": {
-   "name": "葡萄牙",
+  "BG": {
+   "name": "保加利亚",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "MY": {
+   "name": "马来西亚",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "LU": {
+   "name": "卢森堡",
    "total": 1,
    "home": 0,
    "dc": 1
   },
   "BR": {
    "name": "巴西",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "AL": {
+   "name": "阿尔巴尼亚",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -259,38 +277,8 @@
    "home": 0,
    "dc": 1
   },
-  "AL": {
-   "name": "阿尔巴尼亚",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "SK": {
-   "name": "斯洛伐克",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "AU": {
-   "name": "澳大利亚",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "MY": {
-   "name": "马来西亚",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "EE": {
-   "name": "爱沙尼亚",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "AE": {
-   "name": "阿联酋",
+  "LK": {
+   "name": "斯里兰卡",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -301,14 +289,26 @@
    "home": 0,
    "dc": 1
   },
+  "SK": {
+   "name": "斯洛伐克",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "EE": {
+   "name": "爱沙尼亚",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
   "IN": {
    "name": "印度",
    "total": 1,
    "home": 0,
    "dc": 1
   },
-  "LK": {
-   "name": "斯里兰卡",
+  "AE": {
+   "name": "阿联酋",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -321,7 +321,7 @@
   }
  },
  "last_daily": "2026-12-17 21:48:01 UTC",
- "last_hourly": "2026-12-19 06:24:41 UTC",
+ "last_hourly": "2026-12-19 13:21:28 UTC",
  "stable_rule": {
   "min_hours": 48,
   "checks": 48,
