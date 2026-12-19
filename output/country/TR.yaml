@@ -1,15 +1,5 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: 🇹🇷 土耳其-机房-01
-  port: 1270
-  server: 168.222.66.17
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇹🇷 土耳其-机房-02
+- name: 🇹🇷 土耳其-机房-01
   type: vmess
   network: tcp
   server: 168.222.66.15
@@ -19,6 +9,16 @@ proxies:
   tls: true
   alterId: 0
   cipher: auto
+- alterId: 0
+  cipher: auto
+  name: 🇹🇷 土耳其-机房-02
+  port: 1270
+  server: 168.222.66.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: 🇹🇷 土耳其-家宽-01-移动

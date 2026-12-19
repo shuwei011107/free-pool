@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19 00:38:40 UTC",
- "total": 465,
+ "updated": "2026-12-19 06:24:41 UTC",
+ "total": 464,
  "home": 11,
- "dc": 454,
+ "dc": 453,
  "stable": 0,
  "stable_home": 0,
  "exit_unknown": 3,
@@ -14,10 +14,10 @@
    "dc": 157
   },
   "DE": {
-   "name": "德国",
-   "total": 41,
+   "name": "德意志联邦共和国",
+   "total": 40,
    "home": 0,
-   "dc": 41
+   "dc": 40
   },
   "CA": {
    "name": "加拿大",
@@ -145,8 +145,8 @@
    "home": 0,
    "dc": 2
   },
-  "LT": {
-   "name": "立陶宛",
+  "HR": {
+   "name": "克罗地亚",
    "total": 2,
    "home": 0,
    "dc": 2
@@ -157,20 +157,20 @@
    "home": 0,
    "dc": 2
   },
-  "HR": {
-   "name": "克罗地亚",
-   "total": 2,
-   "home": 0,
-   "dc": 2
-  },
-  "AR": {
-   "name": "阿根廷",
+  "LT": {
+   "name": "立陶宛",
    "total": 2,
    "home": 0,
    "dc": 2
   },
   "NO": {
    "name": "挪威",
+   "total": 2,
+   "home": 0,
+   "dc": 2
+  },
+  "AR": {
+   "name": "阿根廷",
    "total": 2,
    "home": 0,
    "dc": 2
@@ -199,20 +199,8 @@
    "home": 0,
    "dc": 1
   },
-  "CZ": {
-   "name": "捷克",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "TM": {
-   "name": "土库曼斯坦",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "BG": {
-   "name": "保加利亚",
+  "FI": {
+   "name": "芬兰",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -223,14 +211,26 @@
    "home": 0,
    "dc": 1
   },
+  "CZ": {
+   "name": "捷克",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "BG": {
+   "name": "保加利亚",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
   "CO": {
    "name": "哥伦比亚",
    "total": 1,
    "home": 0,
    "dc": 1
   },
-  "FI": {
-   "name": "芬兰",
+  "TM": {
+   "name": "土库曼斯坦",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -253,14 +253,14 @@
    "home": 0,
    "dc": 1
   },
-  "AL": {
-   "name": "阿尔巴尼亚",
+  "UA": {
+   "name": "乌克兰",
    "total": 1,
    "home": 0,
    "dc": 1
   },
-  "UA": {
-   "name": "乌克兰",
+  "AL": {
+   "name": "阿尔巴尼亚",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -283,20 +283,14 @@
    "home": 0,
    "dc": 1
   },
-  "AE": {
-   "name": "阿联酋",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
   "EE": {
    "name": "爱沙尼亚",
    "total": 1,
    "home": 0,
    "dc": 1
   },
-  "IN": {
-   "name": "印度",
+  "AE": {
+   "name": "阿联酋",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -307,8 +301,8 @@
    "home": 0,
    "dc": 1
   },
-  "RU": {
-   "name": "俄罗斯",
+  "IN": {
+   "name": "印度",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -318,10 +312,16 @@
    "total": 1,
    "home": 0,
    "dc": 1
+  },
+  "RU": {
+   "name": "俄罗斯",
+   "total": 1,
+   "home": 0,
+   "dc": 1
   }
  },
  "last_daily": "2026-12-17 21:48:01 UTC",
- "last_hourly": "2026-12-19 00:38:39 UTC",
+ "last_hourly": "2026-12-19 06:24:41 UTC",
  "stable_rule": {
   "min_hours": 48,
   "checks": 48,
