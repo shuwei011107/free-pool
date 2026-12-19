@@ -53,9 +53,15 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: 🇫🇷 法国-机房-10
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.92.58.36
+  type: ss
 - alterId: 0
   cipher: auto
-  name: 🇫🇷 法国-机房-10
+  name: 🇫🇷 法国-机房-11
   port: 1270
   server: 91.134.54.237
   servername: xmfhlpy.com
@@ -63,7 +69,7 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇫🇷 法国-机房-11
+- name: 🇫🇷 法国-机房-12
   type: vmess
   network: tcp
   server: 91.134.35.72
@@ -73,7 +79,7 @@ proxies:
   tls: true
   alterId: 0
   cipher: auto
-- name: 🇫🇷 法国-机房-12
+- name: 🇫🇷 法国-机房-13
   server: 167.17.64.39
   port: 1270
   type: vmess
@@ -85,7 +91,7 @@ proxies:
   servername: xmfhlpy.com
 - alterId: 0
   cipher: auto
-  name: 🇫🇷 法国-机房-13
+  name: 🇫🇷 法国-机房-14
   port: 11371
   server: 91.134.35.39
   servername: xmfhlpy.com
@@ -95,7 +101,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇫🇷 法国-机房-14
+  name: 🇫🇷 法国-机房-15
   port: 1270
   server: 91.134.35.106
   servername: xmfhlpy.com
@@ -103,69 +109,3 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇫🇷 法国-机房-15
-  server: 38.109.228.232
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇫🇷 法国-机房-16
-  server: 91.134.35.19
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  name: 🇫🇷 法国-机房-17
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.22
-  type: ss
-- name: 🇫🇷 法国-机房-18
-  server: 38.109.228.102
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇫🇷 法国-机房-19
-  network: ws
-  port: 80
-  server: ov-france1.09vpn.com
-  servername: ov-france1.09vpn.com
-  tls: false
-  type: vless
-  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
-  ws-opts:
-    headers:
-      Host: ov-france1.09vpn.com
-    path: /vless/
-- cipher: aes-256-gcm
-  name: 🇫🇷 法国-机房-20
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.27
-  type: ss
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '50'
-  name: 🇫🇷 法国-机房-21
-  port: 24667
-  protocol: udp
-  server: 62.210.70.191
-  skip-cert-verify: true
-  type: hysteria
-  up: '10'
-  x-toolall-mihomo: true

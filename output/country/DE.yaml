@@ -59,7 +59,100 @@ proxies:
   port: 19999
   server: 152.233.20.225
   type: ss
-- name: 🇩🇪 德国-机房-11
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-11
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.63
+  type: ss
+- name: 🇩🇪 德国-机房-12
+  server: 64.204.147.144
+  type: ss
+  country: 🇺🇸US
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 1415
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-13
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.63
+  type: ss
+- name: 🇩🇪 德国-机房-14
+  server: 64.204.147.72
+  type: ss
+  country: 🇺🇸US
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 597
+- name: 🇩🇪 德国-机房-15
+  server: 64.204.147.45
+  type: ss
+  country: 🇺🇸US
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 558
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-16
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.36
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-17
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.189
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-18
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.153
+  type: ss
+- name: 🇩🇪 德国-机房-19
+  server: 64.204.147.207
+  type: ss
+  country: 🇺🇸US
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 2746
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-20
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.108
+  skip-cert-verify: true
+  tls: false
+  type: ss
+  udp: true
+- name: 🇩🇪 德国-机房-21
+  server: 151.242.31.162
+  port: 19999
+  type: ss
+  country: 🇮🇷 IR
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 578
+- name: 🇩🇪 德国-机房-22
+  server: 64.204.147.126
+  type: ss
+  country: 🇺🇸US
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 566
+- name: 🇩🇪 德国-机房-23
+  server: 151.242.31.135
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国-机房-24
   server: 64.204.147.51
   port: 11371
   type: vmess
@@ -69,7 +162,71 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇩🇪 德国-机房-12
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-25
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.153
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-26
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.234
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-27
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.108
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-28
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.154
+  type: ss
+- name: 🇩🇪 德国-机房-29
+  server: 82.153.62.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-30
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.136
+  type: ss
+  udp: true
+- name: 🇩🇪 德国-机房-31
+  server: 82.153.62.117
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-32
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.190
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-33
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.90
+  type: ss
+  udp: true
+- name: 🇩🇪 德国-机房-34
+  server: 82.153.62.18
+  type: ss
+  country: 🇬🇧GB
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 2060
+- name: 🇩🇪 德国-机房-35
   server: 64.204.147.150
   port: 11371
   type: vmess
@@ -79,9 +236,35 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇩🇪 德国-机房-36
+  server: 82.153.62.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国-机房-37
+  server: 82.153.62.63
+  type: ss
+  country: 🇬🇧GB
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 469
+- name: 🇩🇪 德国-机房-38
+  server: 82.153.62.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-39
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.140.9
+  type: ss
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德意志联邦共和国-机房-13
+  name: 🇩🇪 德意志联邦共和国-机房-40
   port: 11371
   server: 185.176.204.6
   servername: xmfhlpy.com
@@ -89,20 +272,34 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇩🇪 德国-机房-41
+  server: 64.204.147.99
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: chacha20-ietf-poly1305
-  name: 🇩🇪 德国-机房-14
+  name: 🇩🇪 德国-机房-42
   password: NcAXc0UZI6yQJE1p8QmOv8
   port: 8388
   server: 57.129.113.16
   type: ss
-- name: 🇩🇪 德国-机房-15
+- name: 🇩🇪 德国-机房-43
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: 217.60.94.247
   sni: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: 🇩🇪 德国-机房-16
+- name: 🇩🇪 德国-机房-44
+  server: 82.153.62.163
+  port: 19999
+  type: ss
+  country: 🇬🇧 GB
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 441
+- name: 🇩🇪 德国-机房-45
   type: vmess
   network: tcp
   server: 82.153.62.8
@@ -112,7 +309,7 @@ proxies:
   tls: true
   alterId: 0
   cipher: auto
-- name: 🇩🇪 德国-机房-17
+- name: 🇩🇪 德国-机房-46
   server: 82.153.62.96
   port: 11371
   type: vmess
@@ -122,7 +319,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇩🇪 德国-机房-18
+- name: 🇩🇪 德国-机房-47
   server: 95.177.109.34
   port: 52014
   type: vless
@@ -135,9 +332,17 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
+- name: 🇩🇪 德国-机房-48
+  server: 82.153.62.27
+  type: ss
+  country: 🇬🇧GB
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 498
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国-机房-19
+  name: 🇩🇪 德国-机房-49
   port: 1270
   server: 64.204.147.107
   servername: xmfhlpy.com
@@ -147,7 +352,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国-机房-20
+  name: 🇩🇪 德国-机房-50
   port: 1270
   server: 82.153.62.35
   servername: xmfhlpy.com
@@ -155,7 +360,7 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇩🇪 德国-机房-21
+- name: 🇩🇪 德国-机房-51
   obfs: salamander
   obfs-password: qtcRpbf5MPDoZwa2cjpDv5c3
   password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
@@ -165,9 +370,16 @@ proxies:
   sni: hhhhh.apruxdomain.lol
   tls: false
   type: hysteria2
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-52
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.36
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国-机房-22
+  name: 🇩🇪 德国-机房-53
   port: 11371
   server: 151.242.31.6
   servername: xmfhlpy.com
@@ -177,7 +389,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国-机房-23
+  name: 🇩🇪 德国-机房-54
   port: 11371
   server: 82.153.62.151
   servername: xmfhlpy.com
@@ -185,9 +397,25 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇩🇪 德国-机房-55
+  server: 64.204.147.252
+  type: ss
+  country: 🇺🇸US
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 564
+- name: 🇩🇪 德国-机房-56
+  server: 64.204.147.81
+  type: ss
+  country: 🇺🇸US
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 586
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国-机房-24
+  name: 🇩🇪 德国-机房-57
   port: 1270
   server: 152.233.20.225
   servername: xmfhlpy.com
@@ -195,7 +423,7 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇩🇪 德国-机房-25
+- name: 🇩🇪 德国-机房-58
   server: 178.208.186.6
   port: 11371
   type: vmess
@@ -205,7 +433,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇩🇪 德国-机房-26
+- name: 🇩🇪 德国-机房-59
   server: 151.242.31.178
   port: 52014
   type: vless
@@ -218,7 +446,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
-- name: 🇩🇪 德国-机房-27
+- name: 🇩🇪 德国-机房-60
   server: 178.208.186.7
   port: 52014
   type: vless
@@ -231,123 +459,21 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
-- name: 🇩🇪 德国-机房-28
-  server: 151.242.31.197
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇩🇪 德国-机房-29
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  port: 443
-  server: 31.58.118.183
-  skip-cert-verify: false
-  sni: dc1.evilnet.lat
-  tls: false
-  type: hysteria2
-- name: 🇩🇪 德国-机房-30
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  port: 443
-  server: dc1.evilnet.lat
-  tls: false
-  type: hysteria2
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🇩🇪 德国-机房-31
-  network: grpc
-  port: 443
-  server: 179.254.166.6
-  servername: voucherportal.cleanfoodshop.org
-  tls: true
-  type: vless
-  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🇩🇪 德国-机房-32
-  network: grpc
-  port: 443
-  server: 179.254.166.3
-  servername: graphregion.cleanfoodshop.org
-  tls: true
-  type: vless
-  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国-机房-33
-  port: 11371
-  server: 64.204.147.123
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🇩🇪 德国-机房-34
-  network: grpc
-  port: 443
-  server: 179.254.166.7
-  servername: slotsecondary.cleanfoodshop.org
-  tls: true
-  type: vless
-  uuid: a5ab68e6-705d-4df6-af68-a6968d11f0bb
-- name: 🇩🇪 德国-机房-35
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-36
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.127.141.119
-  type: ss
-- client-fingerprint: chrome
-  name: 🇩🇪 德意志联邦共和国-机房-37
+- alpn:
+  - h2
+  - http/1.1
+  - h3
+  client-fingerprint: chrome
+  name: 🇩🇪 德国-家宽-01
   network: ws
-  packet-encoding: xudp
-  port: 2083
-  server: 188.114.99.137
-  servername: site.check-looks.space
+  port: 8443
+  server: sub.mrfilter.cv
+  servername: Toys.mrfilter.cv
   tls: true
   type: vless
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  uuid: eb7bd084-cae5-4466-8045-8ea041e1fdf2
   ws-opts:
     headers:
-      Host: site.check-looks.space
-    path: /
+      Host: Toys.mrfilter.cv
+    path: ''
   x-toolall-mihomo: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇩🇪 德国-机房-38
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 64.204.147.124
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  x-toolall-mihomo: true
-- name: 🇩🇪 德国-机房-39
-  type: vmess
-  network: tcp
-  server: 217.216.246.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto

@@ -11,65 +11,33 @@ proxies:
   port: 19999
   server: 138.199.55.243
   type: ss
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
+- cipher: aes-256-gcm
   name: 🇸🇪 瑞典-机房-03
-  network: grpc
-  port: 48115
-  server: 138.124.86.230
-  servername: 138-124-86-230.sslip.io
-  tls: true
-  type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-- name: 🇸🇪 瑞典-机房-04
-  server: 62.93.166.180
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.88.45
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 瑞典-机房-05
-  server: 62.93.166.132
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-- client-fingerprint: chrome
-  name: 🇸🇪 瑞典-机房-06
-  network: ws
-  port: 443
-  server: 104.21.84.217
-  servername: ws.holograms.media
-  tls: true
-  type: vless
-  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
-  ws-opts:
-    headers:
-      Host: ws.holograms.media
-    path: /ws
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇸🇪 瑞典-机房-07
-  port: 443
-  reality-opts:
-    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
-  server: 150.241.87.52
-  servername: pl.galacticworld.online
-  skip-cert-verify: false
-  sni: pl.galacticworld.online
-  tls: true
-  type: vless
+  tls: false
+  type: ss
   udp: true
-  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
-  x-toolall-mihomo: true
+- name: 🇸🇪 瑞典-机房-04
+  server: 151.247.88.54
+  type: ss
+  country: 🇮🇷IR
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 480
+- cipher: aes-256-gcm
+  name: 🇸🇪 瑞典-机房-05
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.88.81
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇸🇪 瑞典-机房-06
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.88.27
+  type: ss

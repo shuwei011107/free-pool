@@ -108,8 +108,14 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
-- cipher: chacha20-ietf-poly1305
+- cipher: aes-256-gcm
   name: 🇳🇱 荷兰-机房-18
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 217.217.212.36
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱 荷兰-机房-19
   password: CJmTCCx7Ltud
   port: 443
   server: 108.181.122.170
@@ -117,7 +123,7 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 5b79e8a94241
-  name: 🇳🇱 荷兰-机房-19
+  name: 🇳🇱 荷兰-机房-20
   network: grpc
   packet-encoding: xudp
   port: 443
@@ -130,7 +136,7 @@ proxies:
   type: vless
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   x-toolall-mihomo: true
-- name: 🇳🇱 荷兰-机房-20
+- name: 🇳🇱 荷兰-机房-21
   server: 82.23.165.52
   port: 52014
   type: vless
@@ -143,7 +149,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
-- name: 🇳🇱 荷兰-机房-21
+- name: 🇳🇱 荷兰-机房-22
   server: 82.23.165.53
   port: 1270
   type: vmess
@@ -153,7 +159,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇳🇱 荷兰-机房-22
+- name: 🇳🇱 荷兰-机房-23
   server: 82.23.165.43
   port: 52014
   type: vless
@@ -168,7 +174,7 @@ proxies:
   network: tcp
 - alterId: 0
   cipher: auto
-  name: 🇳🇱 荷兰-机房-23
+  name: 🇳🇱 荷兰-机房-24
   port: 1270
   server: 89.222.112.196
   servername: xmfhlpy.com
@@ -176,79 +182,18 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇳🇱 荷兰-机房-25
+  type: ss
+  network: tcp
+  server: 82.38.31.180
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  skip-cert-verify: false
+  udp: false
+  cipher: chacha20-ietf-poly1305
 - cipher: chacha20-ietf-poly1305
-  name: 🇳🇱 荷兰-机房-24
+  name: 🇳🇱 荷兰-机房-26
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.207
   type: ss
-- name: 🇳🇱 荷兰-机房-25
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  port: 443
-  server: promo.betust.net
-  skip-cert-verify: true
-  tls: false
-  type: hysteria2
-- client-fingerprint: firefox
-  flow: ''
-  name: 🇳🇱 荷兰-机房-26
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
-    short-id: fa70d1e471ada5da
-  server: 79.182.72.116
-  servername: 4cbbbbt.nl28.hopnode.icu
-  tls: true
-  type: vless
-  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
-  x-toolall-mihomo: true
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: 5b79e8a94241
-  name: 🇳🇱 荷兰-机房-27
-  network: grpc
-  packet-encoding: xudp
-  port: 443
-  reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
-  server: 15b171g.nl7.h1clayd.click
-  servername: 15b171g.nl7.h1clayd.click
-  tls: true
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  x-toolall-mihomo: true
-- client-fingerprint: firefox
-  name: 🇳🇱 荷兰-机房-28
-  network: tcp
-  packet-encoding: xudp
-  port: 443
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  server: 5d0319t.nl7.h1clayd.click
-  servername: 5d0319t.nl7.h1clayd.click
-  tls: true
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  x-toolall-mihomo: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱 荷兰-机房-29
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.216
-  type: ss
-- name: 🇳🇱 荷兰-机房-30
-  network: ws
-  port: 2095
-  server: 216.24.57.1
-  tls: false
-  type: vless
-  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
-  ws-opts:
-    headers:
-      Host: xn--alspeedtest.net.onlinewebsite24.ir
-    path: /
-    v2ray-http-upgrade: true
-  x-toolall-mihomo: true
