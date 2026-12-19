@@ -1,15 +1,15 @@
 proxies:
-- cipher: chacha20-ietf-poly1305
-  name: 🇦🇹 奥地利-机房-01
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  port: 8388
-  server: 152.53.1.57
-  type: ss
 - cipher: aes-256-gcm
-  name: 🇦🇹 奥地利-机房-02
+  name: 🇦🇹 奥地利-机房-01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.110.60.9
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇦🇹 奥地利-机房-02
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  port: 8388
+  server: 152.53.1.57
   type: ss
 - alterId: 0
   cipher: auto
@@ -21,7 +21,17 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇦🇹 奥地利-机房-04
+- alterId: 0
+  cipher: auto
+  name: 🇦🇹 奥地利-机房-04
+  port: 1270
+  server: 95.177.87.58
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇦🇹 奥地利-机房-05
   type: vmess
   network: tcp
   server: 95.177.87.46
@@ -31,16 +41,6 @@ proxies:
   tls: true
   alterId: 0
   cipher: auto
-- alterId: 0
-  cipher: auto
-  name: 🇦🇹 奥地利-机房-05
-  port: 1270
-  server: 95.177.87.58
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: 🇦🇹 奥地利-机房-06
   server: 31.77.117.17
   port: 1270

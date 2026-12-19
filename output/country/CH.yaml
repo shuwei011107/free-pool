@@ -3,38 +3,38 @@ proxies:
   name: 🇨🇭 瑞士-机房-01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 186.190.215.207
+  server: 178.94.213.9
   type: ss
 - cipher: aes-256-gcm
   name: 🇨🇭 瑞士-机房-02
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.166.88.65
+  server: 82.153.233.45
   type: ss
 - cipher: aes-256-gcm
   name: 🇨🇭 瑞士-机房-03
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.166.88.63
+  server: 79.127.184.118
   type: ss
 - cipher: aes-256-gcm
   name: 🇨🇭 瑞士-机房-04
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.166.88.147
+  server: 186.190.215.207
   type: ss
-- cipher: aes-256-gcm
-  name: 🇨🇭 瑞士-机房-05
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 186.190.215.124
-  type: ss
-- name: 🇨🇭 瑞士-机房-06
-  server: 186.190.215.60
+- name: 🇨🇭 瑞士-机房-05
+  server: 186.190.215.177
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: 🇨🇭 瑞士-机房-06
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.166.88.147
+  type: ss
 - cipher: aes-256-gcm
   name: 🇨🇭 瑞士-机房-07
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -42,7 +42,7 @@ proxies:
   server: 23.166.88.127
   type: ss
 - name: 🇨🇭 瑞士-机房-08
-  server: 186.190.215.177
+  server: 186.190.215.60
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -51,92 +51,35 @@ proxies:
   name: 🇨🇭 瑞士-机房-09
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.94.213.9
+  server: 23.166.88.63
   type: ss
 - cipher: aes-256-gcm
   name: 🇨🇭 瑞士-机房-10
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.233.45
+  server: 23.166.88.65
   type: ss
 - cipher: aes-256-gcm
   name: 🇨🇭 瑞士-机房-11
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 79.127.184.118
+  server: 79.127.184.104
   type: ss
 - cipher: aes-256-gcm
   name: 🇨🇭 瑞士-机房-12
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 186.190.215.124
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇨🇭 瑞士-机房-13
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 79.127.184.75
   type: ss
 - alterId: 0
   cipher: auto
-  name: 🇨🇭 瑞士-机房-13
-  port: 1270
-  server: 186.190.215.240
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
   name: 🇨🇭 瑞士-机房-14
-  port: 1270
-  server: 23.166.88.7
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士-机房-15
-  port: 1270
-  server: 23.166.88.92
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇨🇭 瑞士-机房-16
-  server: 178.83.209.106
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-- name: 🇨🇭 瑞士-机房-17
-  server: 186.190.215.237
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇭 瑞士-机房-18
-  server: 178.83.209.51
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士-机房-19
   port: 1270
   server: 178.94.213.8
   servername: xmfhlpy.com
@@ -144,17 +87,7 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士-机房-20
-  port: 11371
-  server: 178.83.209.42
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇨🇭 瑞士-机房-21
+- name: 🇨🇭 瑞士-机房-15
   server: 82.153.233.25
   port: 52014
   type: vless
@@ -167,9 +100,76 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
-- cipher: aes-256-gcm
-  name: 🇨🇭 瑞士-机房-22
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.127.184.104
-  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭 瑞士-机房-16
+  port: 1270
+  server: 23.166.88.7
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭 瑞士-机房-17
+  port: 1270
+  server: 186.190.215.240
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇨🇭 瑞士-机房-18
+  server: 178.83.209.106
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭 瑞士-机房-19
+  port: 1270
+  server: 23.166.88.92
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇨🇭 瑞士-机房-20
+  server: 178.83.209.51
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭 瑞士-机房-21
+  port: 11371
+  server: 178.83.209.42
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇨🇭 瑞士-机房-22
+  server: 186.190.215.237
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
