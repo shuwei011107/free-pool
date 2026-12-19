@@ -11,25 +11,15 @@ proxies:
   port: 19999
   server: 93.177.115.81
   type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇪🇸 西班牙-机房-03
-  port: 1270
-  server: 80.174.120.17
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: chacha20-ietf-poly1305
-  name: 🇪🇸 西班牙-机房-04
+  name: 🇪🇸 西班牙-机房-03
   password: qItG8SueYQcP
   port: 443
   server: 108.181.121.170
   type: ss
 - alterId: 0
   cipher: auto
-  name: 🇪🇸 西班牙-机房-05
+  name: 🇪🇸 西班牙-机房-04
   port: 11371
   server: 151.247.78.15
   servername: xmfhlpy.com
@@ -37,7 +27,7 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇪🇸 西班牙-机房-06
+- name: 🇪🇸 西班牙-机房-05
   server: 93.177.115.43
   port: 52014
   type: vless
@@ -50,6 +40,16 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
+- alterId: 0
+  cipher: auto
+  name: 🇪🇸 西班牙-机房-06
+  port: 1270
+  server: 80.174.120.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: 🇪🇸 西班牙-机房-07
   server: 93.177.115.7
   port: 52014

@@ -5,28 +5,28 @@ proxies:
   port: 19999
   server: 178.95.224.9
   type: ss
-- client-fingerprint: firefox
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇵🇱 波兰-机房-02
+  port: 443
+  reality-opts:
+    public-key: KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI
+    short-id: 4fe1be6dc5eb3a59
+  server: c739cet.pl6.hopnode.icu
+  servername: c739cet.pl6.hopnode.icu
+  tls: true
+  type: vless
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  x-toolall-mihomo: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇵🇱 波兰-机房-03
   network: tcp
   port: 443
   reality-opts:
     public-key: KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI
     short-id: 4fe1be6dc5eb3a59
   server: 188.132.174.143
-  servername: c739cet.pl6.hopnode.icu
-  tls: true
-  type: vless
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  x-toolall-mihomo: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇵🇱 波兰-机房-03
-  port: 443
-  reality-opts:
-    public-key: KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI
-    short-id: 4fe1be6dc5eb3a59
-  server: c739cet.pl6.hopnode.icu
   servername: c739cet.pl6.hopnode.icu
   tls: true
   type: vless

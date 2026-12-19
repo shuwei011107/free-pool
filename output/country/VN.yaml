@@ -1,13 +1,13 @@
 proxies:
-- name: 🇻🇳 越南-机房-01
-  port: 2086
-  server: 150.95.109.109
-  tls: false
-  type: vless
-  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
 - cipher: aes-256-gcm
   name: 🇻🇳 越南-家宽-01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 123.31.38.177
   type: ss
+- name: 🇻🇳 越南-机房-01
+  port: 2086
+  server: 150.95.109.109
+  tls: false
+  type: vless
+  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b

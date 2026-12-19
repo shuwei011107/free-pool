@@ -1,5 +1,15 @@
 proxies:
-- name: 🇳🇴 挪威-机房-01
+- alterId: 0
+  cipher: auto
+  name: 🇳🇴 挪威-机房-01
+  port: 1270
+  server: 82.40.51.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇳🇴 挪威-机房-02
   server: 217.79.117.20
   port: 1270
   type: vmess
@@ -9,13 +19,3 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- alterId: 0
-  cipher: auto
-  name: 🇳🇴 挪威-机房-02
-  port: 1270
-  server: 82.40.51.17
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
