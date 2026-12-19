@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19 20:53:56 UTC",
- "total": 500,
+ "updated": "2026-12-19 22:15:44 UTC",
+ "total": 499,
  "home": 18,
- "dc": 482,
+ "dc": 481,
  "stable": 0,
  "stable_home": 0,
  "exit_unknown": 1,
@@ -14,10 +14,10 @@
    "dc": 196
   },
   "DE": {
-   "name": "德国",
-   "total": 61,
+   "name": "德意志联邦共和国",
+   "total": 60,
    "home": 1,
-   "dc": 60
+   "dc": 59
   },
   "CA": {
    "name": "加拿大",
@@ -61,12 +61,6 @@
    "home": 0,
    "dc": 10
   },
-  "JP": {
-   "name": "日本",
-   "total": 6,
-   "home": 0,
-   "dc": 6
-  },
   "SE": {
    "name": "瑞典",
    "total": 6,
@@ -75,6 +69,12 @@
   },
   "ES": {
    "name": "西班牙",
+   "total": 6,
+   "home": 0,
+   "dc": 6
+  },
+  "JP": {
+   "name": "日本",
    "total": 6,
    "home": 0,
    "dc": 6
@@ -109,14 +109,14 @@
    "home": 2,
    "dc": 0
   },
-  "IS": {
-   "name": "冰岛",
+  "MD": {
+   "name": "摩尔多瓦",
    "total": 2,
    "home": 0,
    "dc": 2
   },
-  "MD": {
-   "name": "摩尔多瓦",
+  "IS": {
+   "name": "冰岛",
    "total": 2,
    "home": 0,
    "dc": 2
@@ -127,14 +127,14 @@
    "home": 0,
    "dc": 2
   },
-  "PL": {
-   "name": "波兰",
+  "AT": {
+   "name": "奥地利",
    "total": 2,
    "home": 0,
    "dc": 2
   },
-  "AT": {
-   "name": "奥地利",
+  "PL": {
+   "name": "波兰",
    "total": 2,
    "home": 0,
    "dc": 2
@@ -157,14 +157,14 @@
    "home": 0,
    "dc": 1
   },
-  "BG": {
-   "name": "保加利亚",
+  "LT": {
+   "name": "立陶宛",
    "total": 1,
    "home": 0,
    "dc": 1
   },
-  "LU": {
-   "name": "卢森堡",
+  "TM": {
+   "name": "土库曼斯坦",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -175,8 +175,26 @@
    "home": 0,
    "dc": 1
   },
+  "BG": {
+   "name": "保加利亚",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
   "CO": {
    "name": "哥伦比亚",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "LU": {
+   "name": "卢森堡",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "PT": {
+   "name": "葡萄牙",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -189,24 +207,6 @@
   },
   "BR": {
    "name": "巴西",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "LT": {
-   "name": "立陶宛",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "PT": {
-   "name": "葡萄牙",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "TM": {
-   "name": "土库曼斯坦",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -231,7 +231,7 @@
   }
  },
  "last_daily": "2026-12-19 20:53:56 UTC",
- "last_hourly": "2026-12-19 18:31:59 UTC",
+ "last_hourly": "2026-12-19 22:15:44 UTC",
  "stable_rule": {
   "min_hours": 48,
   "checks": 48,
