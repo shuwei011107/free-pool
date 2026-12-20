@@ -9,38 +9,38 @@ proxies:
   name: 🇫🇷 法国-机房-02
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 38.109.228.110
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷 法国-机房-03
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 38.109.228.144
   type: ss
-- name: 🇫🇷 法国-机房-03
-  server: 172.99.189.146
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
   name: 🇫🇷 法国-机房-04
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.162.152.22
+  server: 38.109.228.210
   type: ss
 - cipher: aes-256-gcm
   name: 🇫🇷 法国-机房-05
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.175
+  server: 172.99.189.142
   type: ss
 - cipher: aes-256-gcm
   name: 🇫🇷 法国-机房-06
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.109.228.110
+  server: 167.17.64.175
   type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷 法国-机房-07
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国-机房-07
+  server: 172.99.189.146
   port: 19999
-  server: 38.109.228.162
   type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国-机房-08
   server: 167.17.64.128
   port: 19999
@@ -51,15 +51,45 @@ proxies:
   name: 🇫🇷 法国-机房-09
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.109.228.210
+  server: 23.162.152.22
   type: ss
 - cipher: aes-256-gcm
   name: 🇫🇷 法国-机房-10
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.99.189.142
+  server: 38.109.228.162
   type: ss
 - name: 🇫🇷 法国-机房-11
+  server: 167.17.64.39
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷 法国-机房-12
+  port: 1270
+  server: 91.134.35.106
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷 法国-机房-13
+  port: 11371
+  server: 91.134.35.39
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇫🇷 法国-机房-14
   type: vmess
   network: tcp
   server: 91.134.35.72
@@ -71,27 +101,7 @@ proxies:
   cipher: auto
 - alterId: 0
   cipher: auto
-  name: 🇫🇷 法国-机房-12
-  port: 11371
-  server: 91.134.35.39
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷 法国-机房-13
-  port: 1270
-  server: 91.134.35.106
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷 法国-机房-14
+  name: 🇫🇷 法国-机房-15
   port: 1270
   server: 91.134.54.237
   servername: xmfhlpy.com
@@ -99,13 +109,3 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇫🇷 法国-机房-15
-  server: 167.17.64.39
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com

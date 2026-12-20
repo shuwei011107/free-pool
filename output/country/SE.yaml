@@ -3,30 +3,9 @@ proxies:
   name: 🇸🇪 瑞典-机房-01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 138.199.55.243
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇸🇪 瑞典-机房-02
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
   server: 151.247.88.27
   type: ss
-- cipher: aes-256-gcm
-  name: 🇸🇪 瑞典-机房-03
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.159.13.9
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇸🇪 瑞典-机房-04
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.88.45
-  skip-cert-verify: true
-  tls: false
-  type: ss
-  udp: true
-- name: 🇸🇪 瑞典-机房-05
+- name: 🇸🇪 瑞典-机房-02
   server: 151.247.88.54
   type: ss
   country: 🇮🇷IR
@@ -35,9 +14,30 @@ proxies:
   cipher: aes-256-gcm
   delay: 480
 - cipher: aes-256-gcm
-  name: 🇸🇪 瑞典-机房-06
+  name: 🇸🇪 瑞典-机房-03
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 138.199.55.243
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇸🇪 瑞典-机房-04
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.159.13.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇸🇪 瑞典-机房-05
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.88.81
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇸🇪 瑞典-机房-06
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.88.45
+  skip-cert-verify: true
+  tls: false
   type: ss
   udp: true

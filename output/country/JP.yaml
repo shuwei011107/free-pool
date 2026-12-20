@@ -3,19 +3,19 @@ proxies:
   name: 🇯🇵 日本-机房-01
   password: '123456'
   port: 5555
-  server: 8.209.221.90
+  server: 8.216.9.42
   type: ss
 - cipher: aes-256-gcm
   name: 🇯🇵 日本-机房-02
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 163.8.44.9
+  password: '123456'
+  port: 5555
+  server: 8.209.221.90
   type: ss
 - cipher: aes-256-gcm
   name: 🇯🇵 日本-机房-03
-  password: '123456'
-  port: 5555
-  server: 8.211.130.59
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 163.8.44.9
   type: ss
 - alterId: 0
   cipher: auto
@@ -32,11 +32,11 @@ proxies:
   name: 🇯🇵 日本-机房-05
   password: '123456'
   port: 5555
-  server: 47.74.17.125
+  server: 8.211.130.59
   type: ss
 - cipher: aes-256-gcm
   name: 🇯🇵 日本-机房-06
   password: '123456'
   port: 5555
-  server: 8.216.9.42
+  server: 47.74.17.125
   type: ss

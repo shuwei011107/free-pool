@@ -1,33 +1,11 @@
 proxies:
 - name: 🇧🇪 比利时-机房-01
-  server: 188.191.111.19
-  type: ss
-  country: 🇺🇦UA
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 536
-- name: 🇧🇪 比利时-机房-02
-  server: 188.191.111.49
-  type: ss
-  country: 🇺🇦UA
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 493
-- cipher: aes-256-gcm
-  name: 🇧🇪 比利时-机房-03
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 188.191.111.29
-  type: ss
-- name: 🇧🇪 比利时-机房-04
   server: 82.152.192.250
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇪 比利时-机房-05
+- name: 🇧🇪 比利时-机房-02
   server: 188.191.111.39
   type: ss
   country: 🇺🇦UA
@@ -35,7 +13,39 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   delay: 508
-- name: 🇧🇪 比利时-机房-06
+- name: 🇧🇪 比利时-机房-03
+  server: 188.191.111.49
+  type: ss
+  country: 🇺🇦UA
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 493
+- name: 🇧🇪 比利时-机房-04
+  server: 188.191.111.19
+  type: ss
+  country: 🇺🇦UA
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 536
+- cipher: aes-256-gcm
+  name: 🇧🇪 比利时-机房-05
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 188.191.111.29
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇧🇪 比利时-机房-06
+  port: 11371
+  server: 188.191.111.46
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇧🇪 比利时-机房-07
   server: 188.191.111.18
   port: 1270
   type: vmess
@@ -47,27 +57,7 @@ proxies:
   servername: xmfhlpy.com
 - alterId: 0
   cipher: auto
-  name: 🇧🇪 比利时-机房-07
-  port: 11371
-  server: 82.152.192.92
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇧🇪 比利时-机房-08
-  server: 82.152.192.183
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- alterId: 0
-  cipher: auto
-  name: 🇧🇪 比利时-机房-09
+  name: 🇧🇪 比利时-机房-08
   port: 1270
   server: 82.152.192.31
   servername: xmfhlpy.com
@@ -77,11 +67,21 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇧🇪 比利时-机房-10
+  name: 🇧🇪 比利时-机房-09
   port: 11371
-  server: 188.191.111.46
+  server: 82.152.192.92
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇧🇪 比利时-机房-10
+  server: 82.152.192.183
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
