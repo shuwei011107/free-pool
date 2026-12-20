@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20 21:07:16 UTC",
- "total": 500,
- "home": 22,
- "dc": 478,
+ "updated": "2026-12-20 22:31:26 UTC",
+ "total": 498,
+ "home": 21,
+ "dc": 477,
  "stable": 0,
  "stable_home": 0,
  "exit_unknown": 2,
@@ -15,9 +15,9 @@
   },
   "DE": {
    "name": "德国",
-   "total": 68,
-   "home": 1,
-   "dc": 67
+   "total": 66,
+   "home": 0,
+   "dc": 66
   },
   "CA": {
    "name": "加拿大",
@@ -61,14 +61,14 @@
    "home": 1,
    "dc": 8
   },
-  "JP": {
-   "name": "日本",
+  "SE": {
+   "name": "瑞典",
    "total": 7,
    "home": 0,
    "dc": 7
   },
-  "SE": {
-   "name": "瑞典",
+  "JP": {
+   "name": "日本",
    "total": 7,
    "home": 0,
    "dc": 7
@@ -127,18 +127,6 @@
    "home": 0,
    "dc": 1
   },
-  "NO": {
-   "name": "挪威",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "TM": {
-   "name": "土库曼斯坦",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
   "AT": {
    "name": "奥地利",
    "total": 1,
@@ -147,6 +135,18 @@
   },
   "CZ": {
    "name": "捷克",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "NO": {
+   "name": "挪威",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "TM": {
+   "name": "土库曼斯坦",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -165,7 +165,7 @@
   }
  },
  "last_daily": "2026-12-20 21:07:15 UTC",
- "last_hourly": "2026-12-20 18:33:14 UTC",
+ "last_hourly": "2026-12-20 22:31:26 UTC",
  "stable_rule": {
   "min_hours": 48,
   "checks": 48,
