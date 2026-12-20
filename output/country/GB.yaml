@@ -25,19 +25,23 @@ proxies:
   client-fingerprint: random
   network: tcp
   udp: true
+- name: 🇬🇧 英国-家宽-03
+  server: 185.122.130.25
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  udp: true
 - alterId: 0
   cipher: auto
   name: 🇬🇧 英国-机房-02
-  port: 1270
-  server: 176.126.194.26
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇬🇧 英国-机房-03
   network: tcp
   port: 11371
   server: 176.126.194.42
@@ -48,31 +52,20 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   delay: 912
-- name: 🇬🇧 英国-机房-04
-  server: 176.126.194.44
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 英国-机房-05
+  name: 🇬🇧 英国-机房-03
   network: tcp
-  port: 1270
-  server: 176.126.194.17
+  port: 11371
+  server: 176.126.194.33
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 884
-- name: 🇬🇧 英国-机房-06
+  delay: 2441
+- name: 🇬🇧 英国-机房-04
   server: 176.126.194.15
   type: vmess
   country: 🇬🇧GB
@@ -88,42 +81,15 @@ proxies:
   delay: 2749
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 英国-机房-07
-  network: tcp
+  name: 🇬🇧 英国-机房-05
   port: 11371
-  server: 176.126.194.33
+  server: 176.126.194.6
   servername: xmfhlpy.com
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
   type: vmess
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 2441
-- cipher: aes-256-gcm
-  name: 🇬🇧 英国-机房-08
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 198.244.202.215
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇬🇧 英国-机房-09
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.114.120.221
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇬🇧 英国-机房-10
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 198.244.201.129
-  type: ss
-- name: 🇬🇧 英国-机房-11
-  port: 4443
-  server: 57.129.131.200
-  tls: false
-  type: vless
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-- name: 🇬🇧 英国-机房-12
+- name: 🇬🇧 英国-机房-06
   server: 176.126.194.24
   type: vmess
   country: 🇬🇧GB
@@ -137,71 +103,95 @@ proxies:
   tls: true
   skip-cert-verify: true
   delay: 892
-- cipher: aes-256-gcm
-  name: 🇬🇧 英国-机房-13
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.134.9
-  type: ss
+- name: 🇬🇧 英国-机房-07
+  server: 176.126.194.44
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 英国-机房-14
-  port: 11371
-  server: 176.126.194.6
+  name: 🇬🇧 英国-机房-08
+  port: 1270
+  server: 176.126.194.26
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: chacha20-ietf-poly1305
-  name: 🇬🇧 英国-机房-15
-  password: n87cM0Lv7Y3T
-  port: 443
-  server: 66.163.117.245
-  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇬🇧 英国-机房-09
+  network: tcp
+  port: 1270
+  server: 176.126.194.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  delay: 884
+- name: 🇬🇧 英国-机房-10
+  port: 4443
+  server: 57.129.131.200
+  tls: false
+  type: vless
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
 - cipher: aes-256-gcm
-  name: 🇬🇧 英国-机房-16
+  name: 🇬🇧 英国-机房-11
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 149.7.16.30
+  server: 198.244.202.215
   type: ss
 - cipher: aes-256-gcm
-  name: 🇬🇧 英国-机房-17
+  name: 🇬🇧 英国-机房-12
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 185.176.206.9
+  server: 158.173.134.9
   type: ss
 - cipher: aes-256-gcm
-  name: 🇬🇧 英国-机房-18
+  name: 🇬🇧 英国-机房-13
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.114.120.191
+  server: 198.244.201.129
   type: ss
 - cipher: aes-128-gcm
-  name: 🇬🇧 英国-机房-19?
+  name: 🇬🇧 英国-机房-14?
   password: shadowsocks
   port: 443
   server: 141.98.101.178
   type: ss
-- cipher: aes-256-gcm
-  name: 🇬🇧 英国-机房-20
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.190.64
-  type: ss
 - cipher: aes-128-gcm
-  name: 🇬🇧 英国-机房-21
+  name: 🇬🇧 英国-机房-15
   password: shadowsocks
   port: 443
   server: 141.98.101.182
   type: ss
 - cipher: aes-128-gcm
-  name: 🇬🇧 英国-机房-22
+  name: 🇬🇧 英国-机房-16
   password: shadowsocks
   port: 443
   server: 141.98.101.179
   type: ss
-- name: 🇬🇧 英国-机房-23
+- cipher: chacha20-ietf-poly1305
+  name: 🇬🇧 英国-机房-17
+  password: n87cM0Lv7Y3T
+  port: 443
+  server: 66.163.117.245
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇬🇧 英国-机房-18
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.176.206.9
+  type: ss
+- name: 🇬🇧 英国-机房-19
   server: 158.173.134.208
   port: 1270
   type: vmess
@@ -211,9 +201,15 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 🇬🇧 英国-机房-20
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.190.64
+  type: ss
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 英国-家宽-03
+  name: 🇬🇧 英国-家宽-04
   port: 11371
   server: 87.82.61.69
   servername: xmfhlpy.com
@@ -221,7 +217,17 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇬🇧 英国-机房-24
+- alterId: 0
+  cipher: auto
+  name: 🇬🇧 英国-机房-21
+  port: 11371
+  server: 87.83.1.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇬🇧 英国-机房-22
   server: 38.114.120.110
   port: 1270
   type: vmess
@@ -231,33 +237,41 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- alterId: 0
-  cipher: auto
-  name: 🇬🇧 英国-机房-25
-  port: 11371
-  server: 87.83.1.6
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇬🇧 英国-机房-26
+  name: 🇬🇧 英国-机房-23
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 142.202.51.22
   type: ss
 - cipher: aes-256-gcm
-  name: 🇬🇧 英国-机房-27
+  name: 🇬🇧 英国-机房-24
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.7.16.30
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇬🇧 英国-机房-25
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.114.120.221
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇬🇧 英国-机房-26
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 172.99.190.149
   type: ss
 - cipher: aes-256-gcm
-  name: 🇬🇧 英国-机房-28
+  name: 🇬🇧 英国-机房-27
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 172.99.190.13
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇬🇧 英国-机房-28
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.114.120.191
   type: ss
 - cipher: aes-256-gcm
   name: 🇬🇧 英国-机房-29
@@ -265,17 +279,3 @@ proxies:
   port: 19999
   server: 149.7.16.66
   type: ss
-- name: 🇬🇧 英国-家宽-04
-  server: 185.122.130.25
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-  udp: true
