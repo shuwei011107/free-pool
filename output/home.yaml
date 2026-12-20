@@ -12,32 +12,29 @@ proxies:
   server: 23.175.145.172
   type: ss
 - cipher: aes-256-gcm
-  name: 🇬🇧 英国-家宽-01
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.122.130.9
-  type: ss
-- cipher: aes-256-gcm
   name: 🇲🇽 墨西哥-家宽-01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.20.36
   type: ss
-- name: 🇬🇧 英国-家宽-02
-  server: 185.122.130.16
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: aes-256-gcm
+  name: 🇬🇧 英国-家宽-01
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.122.130.9
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇲🇽 墨西哥-家宽-02
+  port: 11371
+  server: 151.242.20.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
   tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
+  type: vmess
   udp: true
-- name: 🇬🇧 英国-家宽-03
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇬🇧 英国-家宽-02
   server: 185.122.130.25
   port: 52014
   type: vless
@@ -51,17 +48,20 @@ proxies:
   client-fingerprint: random
   network: tcp
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇲🇽 墨西哥-家宽-02
-  port: 11371
-  server: 151.242.20.15
-  servername: xmfhlpy.com
-  skip-cert-verify: true
+- name: 🇬🇧 英国-家宽-03
+  server: 185.122.130.16
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
-  type: vmess
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: 🇬🇧 英国-家宽-04
@@ -93,6 +93,16 @@ proxies:
   type: hysteria
   up: '100'
   x-toolall-mihomo: true
+- name: 🇹🇼 台湾-家宽-01
+  password: 2902c46c8493
+  port: 443
+  server: rtifgjdr.df6h451rh.xin
+  servername: docs.microsoft.com
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  tls: true
+  type: anytls
+  x-toolall-mihomo: true
 - alpn:
   - h2
   - http/1.1
@@ -111,6 +121,23 @@ proxies:
       Host: Toys.mrfilter.cv
     path: ''
   x-toolall-mihomo: true
+- name: 🇹🇼 台湾-家宽-02
+  password: 2902c46c8493
+  port: 443
+  server: er8u54dh.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+- client-fingerprint: chrome
+  name: 🇭🇰 香港-家宽-01
+  password: 2902c46c8493
+  port: 443
+  server: 56481.df6h451rh.xin
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  type: anytls
+  udp: true
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: 🇹🇷 土耳其-家宽-01-移动
@@ -125,36 +152,8 @@ proxies:
   udp: true
   uuid: 45e66283-51ea-4184-8104-bef27b73b989
   x-toolall-mihomo: true
-- name: 🇹🇼 台湾-家宽-01
-  password: 2902c46c8493
-  port: 443
-  server: rtifgjdr.df6h451rh.xin
-  servername: docs.microsoft.com
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  tls: true
-  type: anytls
-  x-toolall-mihomo: true
 - client-fingerprint: chrome
-  name: 🇹🇼 台湾-家宽-02
-  password: 0324fbc29561
-  port: 443
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  type: anytls
-  udp: true
-- client-fingerprint: chrome
-  name: 🇹🇼 台湾-家宽-03
-  password: 0324fbc29561
-  port: 443
-  server: a54ge.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-- client-fingerprint: chrome
-  name: 🇭🇰 香港-家宽-01
+  name: 🇭🇰 香港-家宽-02
   password: 0324fbc29561
   port: 443
   server: 5641sdds.df6h451rh.xin
@@ -165,18 +164,19 @@ proxies:
   type: anytls
   x-toolall-mihomo: true
 - client-fingerprint: chrome
-  name: 🇭🇰 香港-家宽-02
-  password: 2902c46c8493
+  name: 🇹🇼 台湾-家宽-03
+  password: 0324fbc29561
   port: 443
-  server: 56481.df6h451rh.xin
+  server: a54ge.df6h451rh.xin
   skip-cert-verify: true
-  sni: images.ctfassets.net
+  sni: docs.microsoft.com
   type: anytls
   udp: true
-- name: 🇹🇼 台湾-家宽-04
-  password: 2902c46c8493
+- client-fingerprint: chrome
+  name: 🇹🇼 台湾-家宽-04
+  password: 0324fbc29561
   port: 443
-  server: er8u54dh.df6h451rh.xin
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
   skip-cert-verify: true
   sni: px.ads.linkedin.com
   type: anytls

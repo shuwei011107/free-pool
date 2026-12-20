@@ -1,5 +1,11 @@
 proxies:
-- name: 🇸🇬 新加坡-机房-01
+- cipher: aes-256-gcm
+  name: 🇸🇬 新加坡-机房-01
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.142.9
+  type: ss
+- name: 🇸🇬 新加坡-机房-02
   server: 158.173.142.209
   type: ss
   country: 🇩🇰DK
@@ -7,12 +13,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   delay: 800
-- cipher: aes-256-gcm
-  name: 🇸🇬 新加坡-机房-02
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.142.9
-  type: ss
 - name: 🇸🇬 新加坡-机房-03
   type: vmess
   network: tcp
