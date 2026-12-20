@@ -3,11 +3,32 @@ proxies:
   name: 🇲🇽 墨西哥-家宽-01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 151.242.20.18
+  type: ss
+  udp: true
+- name: 🇲🇽 墨西哥-家宽-02
+  server: 151.242.20.7
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇲🇽 墨西哥-家宽-03
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 151.242.20.36
   type: ss
 - alterId: 0
   cipher: auto
-  name: 🇲🇽 墨西哥-家宽-02
+  name: 🇲🇽 墨西哥-家宽-04
   port: 11371
   server: 151.242.20.15
   servername: xmfhlpy.com

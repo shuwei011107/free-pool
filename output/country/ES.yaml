@@ -1,11 +1,54 @@
 proxies:
+- name: 🇪🇸 西班牙-机房-01
+  server: 93.177.115.99
+  type: ss
+  country: 🇪🇸ES
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 658
 - cipher: aes-256-gcm
-  name: 🇪🇸 西班牙-机房-01
+  name: 🇪🇸 西班牙-机房-02
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 93.177.115.18
+  type: ss
+- name: 🇪🇸 西班牙-机房-03
+  server: 93.177.115.63
+  type: ss
+  country: 🇪🇸ES
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 638
+- cipher: aes-256-gcm
+  name: 🇪🇸 西班牙-机房-04
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 93.177.115.72
+  type: ss
+- name: 🇪🇸 西班牙-机房-05
+  server: 93.177.115.36
+  type: ss
+  country: 🇪🇸ES
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 640
+- cipher: aes-256-gcm
+  name: 🇪🇸 西班牙-机房-06
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 93.177.115.45
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇪🇸 西班牙-机房-07
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 93.177.115.9
   type: ss
-- name: 🇪🇸 西班牙-机房-02
+- name: 🇪🇸 西班牙-机房-08
   server: 93.177.115.54
   type: ss
   country: 🇪🇸ES
@@ -13,30 +56,17 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   delay: 605
-- name: 🇪🇸 西班牙-机房-03
-  server: 93.177.115.27
-  type: ss
-  country: 🇪🇸ES
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 1911
-- cipher: aes-256-gcm
-  name: 🇪🇸 西班牙-机房-04
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 93.177.115.81
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇪🇸 西班牙-机房-05
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.78.45
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇪🇸 西班牙-机房-06
-  password: qItG8SueYQcP
+- client-fingerprint: chrome
+  name: 🇪🇸 西班牙-家宽-01
+  network: xhttp
   port: 443
-  server: 108.181.121.170
-  type: ss
+  server: es1.efv.me
+  servername: es1.efv.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
+  xhttp-opts:
+    host: es1.efv.me
+    mode: stream-one
+    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3

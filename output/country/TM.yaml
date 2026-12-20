@@ -1,11 +1,15 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: 🇹🇲 土库曼斯坦-机房-01
-  port: 11371
-  server: 212.60.154.15
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
+- name: 🇹🇲 土库曼斯坦-机房-01
+  server: 212.60.154.8
   type: vmess
+  country: 🇩🇪DE
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  http-opts: {}
+  h2-opts: {}
+  tls: true
+  skip-cert-verify: true
+  delay: 822
