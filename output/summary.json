@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 22:31:26 UTC",
+ "updated": "2026-12-21 02:17:04 UTC",
  "total": 498,
  "home": 21,
  "dc": 477,
@@ -61,14 +61,14 @@
    "home": 1,
    "dc": 8
   },
-  "SE": {
-   "name": "瑞典",
+  "JP": {
+   "name": "日本",
    "total": 7,
    "home": 0,
    "dc": 7
   },
-  "JP": {
-   "name": "日本",
+  "SE": {
+   "name": "瑞典",
    "total": 7,
    "home": 0,
    "dc": 7
@@ -165,7 +165,7 @@
   }
  },
  "last_daily": "2026-12-20 21:07:15 UTC",
- "last_hourly": "2026-12-20 22:31:26 UTC",
+ "last_hourly": "2026-12-21 02:17:03 UTC",
  "stable_rule": {
   "min_hours": 48,
   "checks": 48,
