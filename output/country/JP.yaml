@@ -1,25 +1,31 @@
 proxies:
 - cipher: aes-256-gcm
   name: 🇯🇵 日本-机房-01
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 163.8.44.9
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇯🇵 日本-机房-02
   password: '123456'
   port: 5555
   server: 8.216.17.52
   type: ss
 - cipher: aes-256-gcm
-  name: 🇯🇵 日本-机房-03
+  name: 🇯🇵 日本-机房-02
   password: '123456'
   port: 5555
   server: 8.209.245.25
   type: ss
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-机房-03
+  password: '123456'
+  port: 5555
+  server: 8.216.9.42
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-机房-04
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 163.8.44.9
+  type: ss
 - alterId: 0
   cipher: auto
-  name: 🇯🇵 日本-机房-04
+  name: 🇯🇵 日本-机房-05
   port: 11371
   server: 82.47.148.33
   servername: xmfhlpy.com
@@ -28,12 +34,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇯🇵 日本-机房-05
-  password: '123456'
-  port: 5555
-  server: 8.216.9.42
-  type: ss
 - cipher: aes-256-gcm
   name: 🇯🇵 日本-机房-06
   password: '123456'
