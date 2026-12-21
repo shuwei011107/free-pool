@@ -1,13 +1,5 @@
 proxies:
 - name: 🇪🇸 西班牙-机房-01
-  server: 93.177.115.99
-  type: ss
-  country: 🇪🇸ES
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 658
-- name: 🇪🇸 西班牙-机房-02
   server: 93.177.115.63
   type: ss
   country: 🇪🇸ES
@@ -16,12 +8,12 @@ proxies:
   cipher: aes-256-gcm
   delay: 638
 - cipher: aes-256-gcm
-  name: 🇪🇸 西班牙-机房-03
+  name: 🇪🇸 西班牙-机房-02
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 93.177.115.72
+  server: 93.177.115.9
   type: ss
-- name: 🇪🇸 西班牙-机房-04
+- name: 🇪🇸 西班牙-机房-03
   server: 93.177.115.36
   type: ss
   country: 🇪🇸ES
@@ -29,20 +21,34 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   delay: 640
+- name: 🇪🇸 西班牙-机房-04
+  server: 93.177.115.99
+  type: ss
+  country: 🇪🇸ES
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 658
 - cipher: aes-256-gcm
   name: 🇪🇸 西班牙-机房-05
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 93.177.115.72
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇪🇸 西班牙-机房-06
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 93.177.115.45
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇪🇸 西班牙-机房-06
+  name: 🇪🇸 西班牙-机房-07
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 93.177.115.9
+  server: 93.177.115.18
   type: ss
-- name: 🇪🇸 西班牙-机房-07
+- name: 🇪🇸 西班牙-机房-08
   server: 93.177.115.54
   type: ss
   country: 🇪🇸ES
@@ -50,12 +56,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   delay: 605
-- cipher: aes-256-gcm
-  name: 🇪🇸 西班牙-机房-08
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 93.177.115.18
-  type: ss
 - client-fingerprint: chrome
   name: 🇪🇸 西班牙-家宽-01
   network: xhttp
