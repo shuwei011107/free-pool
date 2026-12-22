@@ -1,13 +1,48 @@
 proxies:
 - cipher: aes-256-gcm
   name: 🇨🇦 加拿大-机房-01
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.12.127
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇨🇦 加拿大-机房-02
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.93.212.162
+  server: 178.93.212.126
   type: ss
   udp: true
-  delay: 2342
-- name: 🇨🇦 加拿大-机房-02
+- cipher: aes-256-gcm
+  name: 🇨🇦 加拿大-机房-03
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.108
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇨🇦 加拿大-机房-04
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.171
+  type: ss
+  udp: true
+  delay: 1507
+- name: 🇨🇦 加拿大-机房-05
+  server: 178.93.212.27
+  type: ss
+  country: 🇺🇦UA
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 546
+- name: 🇨🇦 加拿大-机房-06
+  server: 178.93.212.90
+  type: ss
+  country: 🇺🇦UA
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 2389
+- name: 🇨🇦 加拿大-机房-07
   type: vmess
   network: tcp
   server: 134.195.196.211
@@ -17,47 +52,50 @@ proxies:
   alterId: 0
   cipher: auto
 - cipher: aes-256-gcm
-  name: 🇨🇦 加拿大-机房-03
+  name: 🇨🇦 加拿大-机房-08
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.93.212.36
+  server: 178.93.212.198
   type: ss
-- name: 🇨🇦 加拿大-机房-04
-  server: 178.93.212.27
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇨🇦 加拿大-机房-09
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.189
+  type: ss
+- name: 🇨🇦 加拿大-机房-10
+  server: 178.93.212.99
   type: ss
   country: 🇺🇦UA
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
-  delay: 546
+  delay: 542
 - cipher: aes-256-gcm
-  name: 🇨🇦 加拿大-机房-05
+  name: 🇨🇦 加拿大-机房-11
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.93.212.216
+  server: 178.93.212.162
   type: ss
+  udp: true
+  delay: 2342
 - cipher: aes-256-gcm
-  name: 🇨🇦 加拿大-机房-06
+  name: 🇨🇦 加拿大-机房-12
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.93.212.108
+  server: 178.93.212.63
   type: ss
-- cipher: aes-256-gcm
-  name: 🇨🇦 加拿大-机房-07
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大-机房-13
+  server: 178.93.212.234
+  type: ss
+  country: 🇺🇦UA
   port: 19999
-  server: 178.93.212.117
-  type: ss
-- name: 🇨🇦 加拿大-机房-08
-  type: vmess
-  network: tcp
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  tls: false
-  alterId: 0
-  cipher: auto
-- name: 🇨🇦 加拿大-机房-09
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 532
+- name: 🇨🇦 加拿大-机房-14
   server: 178.93.212.45
   type: ss
   country: 🇺🇦UA
@@ -66,59 +104,13 @@ proxies:
   cipher: aes-256-gcm
   delay: 527
 - cipher: aes-256-gcm
-  name: 🇨🇦 加拿大-机房-10
+  name: 🇨🇦 加拿大-机房-15
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.93.212.18
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇨🇦 加拿大-机房-11
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.198
+  server: 178.93.212.72
   type: ss
   udp: true
-- name: 🇨🇦 加拿大-机房-12
-  server: 178.93.212.35
-  type: vmess
-  country: 🇺🇦UA
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  http-opts: {}
-  h2-opts: {}
-  tls: true
-  skip-cert-verify: true
-  delay: 2147
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 加拿大-机房-13
-  network: tcp
-  port: 1270
-  server: 178.93.212.161
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 885
-- alterId: '0'
-  cipher: auto
-  name: 🇨🇦 加拿大-机房-14
-  network: tcp
-  port: 1270
-  server: 178.93.212.89
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- name: 🇨🇦 加拿大-机房-15
+- name: 🇨🇦 加拿大-机房-16
   server: 178.93.212.207
   type: ss
   country: 🇺🇦UA
@@ -126,28 +118,19 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   delay: 1547
-- name: 🇨🇦 加拿大-机房-16
-  server: 178.93.212.99
-  type: ss
-  country: 🇺🇦UA
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 542
-- alterId: 0
-  cipher: auto
+- cipher: aes-256-gcm
   name: 🇨🇦 加拿大-机房-17
-  network: tcp
-  port: 1270
-  server: 178.93.212.233
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 2210
-- name: 🇨🇦 加拿大-机房-18
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.36
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇨🇦 加拿大-机房-18
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.117
+  type: ss
+- name: 🇨🇦 加拿大-机房-19
   server: 178.93.212.225
   type: ss
   country: 🇺🇦UA
@@ -155,55 +138,115 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   delay: 517
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 加拿大-机房-19
-  network: raw
-  port: 1270
-  server: 178.93.212.143
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1135
 - cipher: aes-256-gcm
   name: 🇨🇦 加拿大-机房-20
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.144
+  type: ss
+  udp: true
+  delay: 1315
+- cipher: aes-256-gcm
+  name: 🇨🇦 加拿大-机房-21
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.216
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇨🇦 加拿大-机房-22
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.81
   type: ss
   udp: true
   delay: 526
-- name: 🇨🇦 加拿大-机房-21
-  server: 178.93.212.90
-  type: ss
-  country: 🇺🇦UA
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 2389
+- name: 🇨🇦 加拿大-机房-23
+  type: vmess
+  network: tcp
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  tls: false
+  alterId: 0
+  cipher: auto
 - alterId: 0
   cipher: auto
-  name: 🇨🇦 加拿大-机房-22
+  name: 🇨🇦 加拿大-机房-24
+  port: 1270
+  server: 178.93.212.170
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇨🇦 加拿大-机房-25
+  server: 178.93.212.141
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 加拿大-机房-26
+  port: 1270
+  server: 178.93.212.188
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 加拿大-机房-27
+  port: 1270
+  server: 178.93.212.134
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 加拿大-机房-28
+  port: 11371
+  server: 178.93.212.123
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  x-toolall-mihomo: true
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 加拿大-机房-29
   network: tcp
   port: 11371
-  server: 178.93.212.24
+  server: 178.93.212.69
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1158
-- cipher: aes-256-gcm
-  name: 🇨🇦 加拿大-机房-23
-  password: zDNVedRFPQexG9v
-  port: 445
-  server: 51.222.12.127
-  type: ss
-- name: 🇨🇦 加拿大-机房-24
+  delay: 883
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 加拿大-机房-30
+  network: raw
+  port: 1270
+  server: 178.93.212.80
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  delay: 2163
+- name: 🇨🇦 加拿大-机房-31
   server: 178.93.212.42
   type: vmess
   country: 🇺🇦UA
@@ -217,183 +260,35 @@ proxies:
   tls: true
   skip-cert-verify: true
   delay: 807
-- cipher: aes-256-gcm
-  name: 🇨🇦 加拿大-机房-25
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.126
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇨🇦 加拿大-机房-26
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.171
-  type: ss
-  udp: true
-  delay: 1507
-- cipher: aes-256-gcm
-  name: 🇨🇦 加拿大-机房-27
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.144
-  type: ss
-  udp: true
-  delay: 1315
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 加拿大-机房-28
-  network: raw
-  port: 1270
-  server: 178.93.212.80
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 2163
-- cipher: aes-256-gcm
-  name: 🇨🇦 加拿大-机房-29
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.72
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇨🇦 加拿大-机房-30
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.189
-  type: ss
-- name: 🇨🇦 加拿大-机房-31
-  server: 178.93.212.234
-  type: ss
-  country: 🇺🇦UA
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 532
 - alterId: 0
   cipher: auto
   name: 🇨🇦 加拿大-机房-32
-  port: 1270
-  server: 178.93.212.152
+  network: tcp
+  port: 11371
+  server: 178.93.212.168
   servername: xmfhlpy.com
   skip-cert-verify: false
-  sni: xmfhlpy.com
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
-- cipher: aes-256-gcm
+  delay: 2644
+- alterId: 0
+  cipher: auto
   name: 🇨🇦 加拿大-机房-33
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.63
-  type: ss
+  network: tcp
+  port: 11371
+  server: 178.93.212.51
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
   udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  delay: 898
 - alterId: 0
   cipher: auto
   name: 🇨🇦 加拿大-机房-34
-  port: 11371
-  server: 178.93.212.123
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
-- name: 🇨🇦 加拿大-机房-35
-  server: 178.93.212.215
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 加拿大-机房-36
-  network: tcp
-  port: 11371
-  server: 178.93.212.159
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 2920
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 加拿大-机房-37
-  network: tcp
-  port: 11371
-  server: 178.93.212.231
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 824
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 加拿大-机房-38
-  network: raw
-  port: 11371
-  server: 178.93.212.222
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1478
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 加拿大-机房-39
-  network: raw
-  port: 1270
-  server: 178.93.212.107
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 2101
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 加拿大-机房-40
-  network: tcp
-  port: 1270
-  server: 178.93.212.116
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1828
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 加拿大-机房-41
-  port: 1270
-  server: 178.93.212.71
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 加拿大-机房-42
   network: raw
   port: 11371
   server: 178.93.212.105
@@ -406,55 +301,80 @@ proxies:
   delay: 1117
 - alterId: 0
   cipher: auto
-  name: 🇨🇦 加拿大-机房-43
-  network: tcp
-  port: 1270
-  server: 178.93.212.98
+  name: 🇨🇦 加拿大-机房-35
+  network: raw
+  port: 11371
+  server: 178.93.212.132
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 892
+  delay: 1833
 - alterId: 0
   cipher: auto
-  name: 🇨🇦 加拿大-机房-44
-  port: 1270
-  server: 178.93.212.170
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 加拿大-机房-45
-  port: 11371
-  server: 178.93.212.213
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇨🇦 加拿大-机房-46
-  server: 178.93.212.16
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
+  name: 🇨🇦 加拿大-机房-36
   network: tcp
-- name: 🇨🇦 加拿大-机房-47
-  server: 178.93.212.177
+  port: 11371
+  server: 178.93.212.78
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  delay: 1829
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 加拿大-机房-37
+  network: tcp
+  port: 1270
+  server: 178.93.212.116
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  delay: 1828
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 加拿大-机房-38
+  port: 1270
+  server: 178.93.212.125
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  x-toolall-mihomo: true
+- name: 🇨🇦 加拿大-机房-39
+  server: 178.93.212.215
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大-机房-40
+  server: 178.93.212.8
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: 🇨🇦 加拿大-机房-41
+  server: 178.93.212.35
   type: vmess
   country: 🇺🇦UA
-  port: 11371
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -463,8 +383,8 @@ proxies:
   h2-opts: {}
   tls: true
   skip-cert-verify: true
-  delay: 1840
-- name: 🇨🇦 加拿大-机房-48
+  delay: 2147
+- name: 🇨🇦 加拿大-机房-42
   server: 178.93.212.6
   type: vmess
   country: 🇺🇦UA
@@ -478,94 +398,44 @@ proxies:
   tls: true
   skip-cert-verify: true
   delay: 839
-- name: 🇨🇦 加拿大-机房-49
-  server: 178.93.212.141
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 加拿大-机房-43
   port: 11371
+  server: 178.93.212.213
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
   type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇨🇦 加拿大-机房-44
+  server: 178.93.212.177
+  type: vmess
+  country: 🇺🇦UA
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 加拿大-机房-50
   network: tcp
-  port: 11371
-  server: 178.93.212.195
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  http-opts: {}
+  h2-opts: {}
   tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1492
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 加拿大-机房-51
-  port: 1270
-  server: 178.93.212.188
-  servername: xmfhlpy.com
   skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  delay: 1840
 - alterId: 0
   cipher: auto
-  name: 🇨🇦 加拿大-机房-52
-  port: 1270
-  server: 178.93.212.134
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 加拿大-机房-53
-  network: tcp
-  port: 11371
-  server: 178.93.212.69
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 883
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 加拿大-机房-54
-  port: 11371
-  server: 178.93.212.114
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 加拿大-机房-55
-  port: 11371
-  server: 178.93.212.150
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 加拿大-机房-56
+  name: 🇨🇦 加拿大-机房-45
   network: raw
-  port: 11371
-  server: 178.93.212.96
+  port: 1270
+  server: 178.93.212.143
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1209
-- name: 🇨🇦 加拿大-机房-57
+  delay: 1135
+- name: 🇨🇦 加拿大-机房-46
   server: 178.93.212.7
   port: 52014
   type: vless
@@ -580,42 +450,55 @@ proxies:
   network: tcp
 - alterId: 0
   cipher: auto
-  name: 🇨🇦 加拿大-机房-58
+  name: 🇨🇦 加拿大-机房-47
   network: tcp
   port: 11371
-  server: 178.93.212.51
+  server: 178.93.212.159
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 898
+  delay: 2920
 - alterId: 0
   cipher: auto
-  name: 🇨🇦 加拿大-机房-59
+  name: 🇨🇦 加拿大-机房-48
   network: tcp
   port: 11371
-  server: 178.93.212.78
+  server: 178.93.212.195
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1829
+  delay: 1492
 - alterId: 0
   cipher: auto
-  name: 🇨🇦 加拿大-机房-60
+  name: 🇨🇦 加拿大-机房-49
+  network: raw
+  port: 11371
+  server: 178.93.212.222
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  delay: 1478
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 加拿大-机房-50
   port: 1270
-  server: 178.93.212.125
+  server: 178.93.212.71
   servername: xmfhlpy.com
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   x-toolall-mihomo: true
-- name: 🇨🇦 加拿大-机房-61
+- name: 🇨🇦 加拿大-机房-51
   server: 178.93.212.204
   port: 11371
   type: vmess
@@ -627,44 +510,59 @@ proxies:
   servername: xmfhlpy.com
 - alterId: 0
   cipher: auto
-  name: 🇨🇦 加拿大-机房-62
+  name: 🇨🇦 加拿大-机房-52
   network: raw
   port: 11371
-  server: 178.93.212.132
+  server: 178.93.212.96
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1833
-- name: 🇨🇦 加拿大-机房-63
-  server: 178.93.212.8
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
+  delay: 1209
 - alterId: 0
   cipher: auto
-  name: 🇨🇦 加拿大-机房-64
+  name: 🇨🇦 加拿大-机房-53
+  network: raw
+  port: 1270
+  server: 178.93.212.107
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  delay: 2101
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 加拿大-机房-54
   network: tcp
   port: 11371
-  server: 178.93.212.168
+  server: 178.93.212.231
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 2644
+  delay: 824
 - alterId: 0
   cipher: auto
-  name: 🇨🇦 加拿大-机房-65
+  name: 🇨🇦 加拿大-机房-55
+  network: tcp
+  port: 1270
+  server: 178.93.212.233
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  delay: 2210
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 加拿大-机房-56
   port: 1270
   server: 178.93.212.224
   servername: xmfhlpy.com
@@ -675,6 +573,108 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   x-toolall-mihomo: true
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 加拿大-机房-57
+  port: 1270
+  server: 178.93.212.152
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  x-toolall-mihomo: true
+- alterId: '0'
+  cipher: auto
+  name: 🇨🇦 加拿大-机房-58
+  network: tcp
+  port: 1270
+  server: 178.93.212.89
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 加拿大-机房-59
+  network: tcp
+  port: 11371
+  server: 178.93.212.24
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  delay: 1158
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 加拿大-机房-60
+  port: 11371
+  server: 178.93.212.114
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 加拿大-机房-61
+  network: tcp
+  port: 1270
+  server: 178.93.212.98
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  delay: 892
+- cipher: aes-256-gcm
+  name: 🇨🇦 加拿大-机房-62
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.18
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 加拿大-机房-63
+  port: 11371
+  server: 178.93.212.150
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 加拿大-机房-64
+  network: tcp
+  port: 1270
+  server: 178.93.212.161
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  delay: 885
+- name: 🇨🇦 加拿大-机房-65
+  server: 178.93.212.16
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
 - alpn:
   - http/1.1
   client-fingerprint: android

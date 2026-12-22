@@ -6,12 +6,12 @@ proxies:
   server: 151.242.20.18
   type: ss
   udp: true
-- name: 🇲🇽 墨西哥-家宽-02
-  server: 151.242.20.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
+- cipher: aes-256-gcm
+  name: 🇲🇽 墨西哥-家宽-02
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.20.27
+  type: ss
   udp: true
 - cipher: aes-256-gcm
   name: 🇲🇽 墨西哥-家宽-03
@@ -19,12 +19,12 @@ proxies:
   port: 19999
   server: 151.242.20.36
   type: ss
-- cipher: aes-256-gcm
-  name: 🇲🇽 墨西哥-家宽-04
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇲🇽 墨西哥-家宽-04
+  server: 151.242.20.9
   port: 19999
-  server: 151.242.20.27
   type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - alterId: 0
   cipher: auto
