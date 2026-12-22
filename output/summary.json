@@ -1,95 +1,95 @@
 {
- "updated": "2026-12-21 19:13:24 UTC",
- "total": 498,
- "home": 21,
- "dc": 477,
+ "updated": "2026-12-22 00:04:50 UTC",
+ "total": 500,
+ "home": 36,
+ "dc": 464,
  "stable": 0,
  "stable_home": 0,
- "exit_unknown": 2,
+ "exit_unknown": 7,
  "countries": {
   "US": {
    "name": "美国",
-   "total": 222,
-   "home": 4,
-   "dc": 218
-  },
-  "DE": {
-   "name": "德国",
-   "total": 66,
-   "home": 0,
-   "dc": 66
+   "total": 258,
+   "home": 9,
+   "dc": 249
   },
   "CA": {
    "name": "加拿大",
-   "total": 54,
+   "total": 67,
    "home": 0,
-   "dc": 54
+   "dc": 67
+  },
+  "DE": {
+   "name": "德国",
+   "total": 60,
+   "home": 0,
+   "dc": 60
   },
   "GB": {
    "name": "英国",
-   "total": 26,
-   "home": 4,
-   "dc": 22
-  },
-  "IT": {
-   "name": "意大利",
-   "total": 24,
-   "home": 0,
-   "dc": 24
+   "total": 29,
+   "home": 10,
+   "dc": 19
   },
   "NL": {
    "name": "荷兰",
-   "total": 22,
+   "total": 18,
    "home": 0,
-   "dc": 22
+   "dc": 18
   },
   "CH": {
    "name": "瑞士",
-   "total": 20,
+   "total": 16,
    "home": 0,
-   "dc": 20
+   "dc": 16
   },
   "FR": {
    "name": "法国",
-   "total": 11,
+   "total": 12,
    "home": 0,
-   "dc": 11
+   "dc": 12
   },
-  "ES": {
-   "name": "西班牙",
-   "total": 9,
-   "home": 1,
-   "dc": 8
-  },
-  "SE": {
-   "name": "瑞典",
+  "IT": {
+   "name": "意大利",
    "total": 7,
    "home": 0,
    "dc": 7
-  },
-  "JP": {
-   "name": "日本",
-   "total": 7,
-   "home": 0,
-   "dc": 7
-  },
-  "BE": {
-   "name": "比利时",
-   "total": 6,
-   "home": 0,
-   "dc": 6
-  },
-  "TW": {
-   "name": "台湾",
-   "total": 5,
-   "home": 4,
-   "dc": 1
   },
   "MX": {
    "name": "墨西哥",
+   "total": 6,
+   "home": 6,
+   "dc": 0
+  },
+  "ES": {
+   "name": "西班牙",
+   "total": 4,
+   "home": 1,
+   "dc": 3
+  },
+  "TW": {
+   "name": "台湾",
    "total": 4,
    "home": 4,
    "dc": 0
+  },
+  "BE": {
+   "name": "比利时",
+   "total": 3,
+   "home": 0,
+   "dc": 3
+  },
+  "HK": {
+   "name": "香港",
+   "total": 3,
+   "home": 3,
+   "dc": 0
+  },
+  "SG": {
+   "name": "新加坡",
+   "total": 2,
+   "home": 1,
+   "dc": 1
   },
   "MD": {
    "name": "摩尔多瓦",
@@ -97,17 +97,17 @@
    "home": 0,
    "dc": 2
   },
-  "TJ": {
-   "name": "塔吉克斯坦",
+  "FI": {
+   "name": "芬兰",
    "total": 2,
    "home": 0,
    "dc": 2
   },
-  "HK": {
-   "name": "香港",
-   "total": 2,
-   "home": 2,
-   "dc": 0
+  "EE": {
+   "name": "爱沙尼亚",
+   "total": 1,
+   "home": 0,
+   "dc": 1
   },
   "IE": {
    "name": "爱尔兰",
@@ -127,26 +127,8 @@
    "home": 0,
    "dc": 1
   },
-  "AT": {
-   "name": "奥地利",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "CZ": {
-   "name": "捷克",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "TM": {
-   "name": "土库曼斯坦",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "NO": {
-   "name": "挪威",
+  "CO": {
+   "name": "哥伦比亚",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -164,7 +146,7 @@
    "dc": 0
   }
  },
- "last_daily": "2026-12-20 21:07:15 UTC",
+ "last_daily": "2026-12-22 00:04:49 UTC",
  "last_hourly": "2026-12-21 19:13:23 UTC",
  "stable_rule": {
   "min_hours": 48,

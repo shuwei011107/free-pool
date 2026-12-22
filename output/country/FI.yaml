@@ -1,0 +1,13 @@
+proxies:
+- cipher: aes-256-gcm
+  name: 🇫🇮 芬兰-机房-01
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 107.149.35.18
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇮 芬兰-机房-02
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  port: 40647
+  server: 213.176.92.148
+  type: ss

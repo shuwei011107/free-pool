@@ -1,5 +1,69 @@
 proxies:
-- name: 🇩🇪 德国-机房-01
+- encryption: none
+  name: 🇩🇪 德国-机房-01
+  network: ws
+  port: 80
+  server: 188.114.98.112
+  type: vless
+  udp: true
+  uuid: 0991a0c4-0ee5-4213-af89-7ad589f853f3
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: elenaaaaaaaaaa.cloudns.pro.
+      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; FIG-LX3 Build/HUAWEIFIG-LX3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    max-early-data: 2560
+    path: /ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY
+  xudp: true
+- name: 🇩🇪 德国-机房-02
+  type: vless
+  network: ws
+  server: 172.67.208.235
+  port: 2096
+  uuid: b9ede7a5-5b4b-4aee-ac37-2c307e587e47
+  servername: courses.mftplus.qzz.io
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: courses.mftplus.qzz.io
+    path: /eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-03
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.54
+  type: ss
+  udp: true
+- name: 🇩🇪 德国-机房-04
+  server: 151.242.31.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国-机房-05
+  server: 151.242.31.180
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-06
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.90
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-07
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.18
+  type: ss
+- name: 🇩🇪 德国-机房-08
   server: 64.204.147.45
   type: ss
   country: 🇺🇸US
@@ -8,12 +72,19 @@ proxies:
   cipher: aes-256-gcm
   delay: 558
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-02
+  name: 🇩🇪 德国-机房-09
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: leviko-gb7137.shopingggg.ir
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-10
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.36
   type: ss
-- name: 🇩🇪 德国-机房-03
+- name: 🇩🇪 德国-机房-11
   server: 151.242.31.162
   port: 19999
   type: ss
@@ -21,7 +92,7 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   delay: 578
-- name: 🇩🇪 德国-机房-04
+- name: 🇩🇪 德国-机房-12
   server: 64.204.147.126
   type: ss
   country: 🇺🇸US
@@ -30,63 +101,63 @@ proxies:
   cipher: aes-256-gcm
   delay: 566
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-05
+  name: 🇩🇪 德国-机房-13
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.189
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-06
+  name: 🇩🇪 德国-机房-14
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.72
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-07
+  name: 🇩🇪 德国-机房-15
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.63
   type: ss
-- name: 🇩🇪 德国-机房-08
+- name: 🇩🇪 德国-机房-16
   server: 151.242.31.171
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-09
+  name: 🇩🇪 德国-机房-17
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.243
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-10
+  name: 🇩🇪 德国-机房-18
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.45
   type: ss
-- name: 🇩🇪 德国-机房-11
+- name: 🇩🇪 德国-机房-19
   server: 151.242.31.135
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-12
+  name: 🇩🇪 德国-机房-20
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.117
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-13
+  name: 🇩🇪 德国-机房-21
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.9
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-14
+  name: 🇩🇪 德国-机房-22
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.108
@@ -95,30 +166,30 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-15
+  name: 🇩🇪 德国-机房-23
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.153
   type: ss
-- name: 🇩🇪 德国-机房-16
+- name: 🇩🇪 德国-机房-24
   server: 151.242.31.144
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国-机房-17
+- name: 🇩🇪 德国-机房-25
   server: 82.153.62.117
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-18
+  name: 🇩🇪 德国-机房-26
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.135
   type: ss
-- name: 🇩🇪 德国-机房-19
+- name: 🇩🇪 德国-机房-27
   server: 64.204.147.72
   type: ss
   country: 🇺🇸US
@@ -126,7 +197,7 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   delay: 597
-- name: 🇩🇪 德国-机房-20
+- name: 🇩🇪 德国-机房-28
   server: 64.204.147.144
   type: ss
   country: 🇺🇸US
@@ -134,7 +205,7 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   delay: 1415
-- name: 🇩🇪 德国-机房-21
+- name: 🇩🇪 德国-机房-29
   server: 64.204.147.81
   type: ss
   country: 🇺🇸US
@@ -143,36 +214,36 @@ proxies:
   cipher: aes-256-gcm
   delay: 586
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-22
+  name: 🇩🇪 德国-机房-30
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.63
   type: ss
-- name: 🇩🇪 德国-机房-23
+- name: 🇩🇪 德国-机房-31
   server: 64.204.147.117
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
-  name: 🇩🇪 德意志联邦共和国-机房-24
+  name: 🇩🇪 德意志联邦共和国-机房-32
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.176.204.18
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-25
+  name: 🇩🇪 德国-机房-33
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.153
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-26
+  name: 🇩🇪 德国-机房-34
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.99
   type: ss
-- name: 🇩🇪 德国-机房-27
+- name: 🇩🇪 德国-机房-35
   server: 82.153.62.18
   type: ss
   country: 🇬🇧GB
@@ -181,19 +252,19 @@ proxies:
   cipher: aes-256-gcm
   delay: 2060
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-28
+  name: 🇩🇪 德国-机房-36
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.162
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-29
+  name: 🇩🇪 德国-机房-37
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.140.9
   type: ss
-- name: 🇩🇪 德国-机房-30
+- name: 🇩🇪 德国-机房-38
   server: 64.204.147.207
   type: ss
   country: 🇺🇸US
@@ -201,63 +272,63 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   delay: 2746
-- name: 🇩🇪 德国-机房-31
+- name: 🇩🇪 德国-机房-39
   server: 82.153.62.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-32
+  name: 🇩🇪 德国-机房-40
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.190
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-33
+  name: 🇩🇪 德国-机房-41
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.208.179.9
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-34
+  name: 🇩🇪 德国-机房-42
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.180
   type: ss
-- name: 🇩🇪 德国-机房-35
+- name: 🇩🇪 德国-机房-43
   server: 82.153.62.72
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-36
+  name: 🇩🇪 德国-机房-44
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.54
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-37
+  name: 🇩🇪 德国-机房-45
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.154
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-38
+  name: 🇩🇪 德国-机房-46
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.140.209
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-39
+  name: 🇩🇪 德国-机房-47
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.136
   type: ss
   udp: true
-- name: 🇩🇪 德国-机房-40
+- name: 🇩🇪 德国-机房-48
   server: 82.153.62.27
   type: ss
   country: 🇬🇧GB
@@ -266,25 +337,25 @@ proxies:
   cipher: aes-256-gcm
   delay: 498
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-41
+  name: 🇩🇪 德国-机房-49
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.108
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-42
+  name: 🇩🇪 德国-机房-50
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.234
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-43
+  name: 🇩🇪 德国-机房-51
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.90
   type: ss
   udp: true
-- name: 🇩🇪 德国-机房-44
+- name: 🇩🇪 德国-机房-52
   server: 82.153.62.63
   type: ss
   country: 🇬🇧GB
@@ -292,7 +363,7 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   delay: 469
-- name: 🇩🇪 德国-机房-45
+- name: 🇩🇪 德国-机房-53
   server: 82.153.62.163
   port: 19999
   type: ss
@@ -301,183 +372,45 @@ proxies:
   cipher: aes-256-gcm
   delay: 441
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-46
+  name: 🇩🇪 德国-机房-54
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.198
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-47
+  name: 🇩🇪 德国-机房-55
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.36
   type: ss
-- name: 🇩🇪 德国-机房-48
+- name: 🇩🇪 德国-机房-56
   server: 82.153.62.81
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国-机房-49
+- name: 🇩🇪 德国-机房-57
   port: 49313
   server: 159.195.207.238
   tls: false
   type: vless
   uuid: 855c7aaa-e7d6-463e-971e-d36032744428
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-50
+  name: 🇩🇪 德国-机房-58
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.36
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-51
+  name: 🇩🇪 德国-机房-59
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.225
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇩🇪 德国-机房-52
+  name: 🇩🇪 德国-机房-60
   password: NcAXc0UZI6yQJE1p8QmOv8
   port: 8388
   server: 57.129.113.16
   type: ss
-- name: 🇩🇪 德国-机房-53
-  server: 64.204.147.99
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-54
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 152.233.20.225
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国-机房-55
-  port: 1270
-  server: 64.204.147.44
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇩🇪 德国-机房-56
-  type: vmess
-  network: tcp
-  server: 64.204.147.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国-机房-57
-  port: 1270
-  server: 64.204.147.215
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇩🇪 德国-机房-58
-  type: vmess
-  network: tcp
-  server: 64.204.147.213
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国-机房-59
-  port: 1270
-  server: 64.204.147.26
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国-机房-60
-  port: 11371
-  server: 151.242.31.114
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇩🇪 德国-机房-61
-  type: vmess
-  network: tcp
-  server: 64.204.147.224
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国-机房-62
-  port: 11371
-  server: 64.204.147.123
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国-机房-63
-  port: 11371
-  server: 151.242.31.51
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇩🇪 德国-机房-64
-  server: 64.204.147.252
-  type: ss
-  country: 🇺🇸US
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 564
-- name: 🇩🇪 德国-机房-65
-  server: 64.204.147.7
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-- name: 🇩🇪 德国-机房-66
-  server: 64.204.147.115
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-  udp: true

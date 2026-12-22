@@ -3,16 +3,30 @@ proxies:
   name: 🇲🇽 墨西哥-家宽-01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 151.242.20.27
+  type: ss
+  udp: true
+- name: 🇲🇽 墨西哥-家宽-02
+  server: 151.242.20.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇲🇽 墨西哥-家宽-03
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 151.242.20.18
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇲🇽 墨西哥-家宽-02
+  name: 🇲🇽 墨西哥-家宽-04
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.20.36
   type: ss
-- name: 🇲🇽 墨西哥-家宽-03
+- name: 🇲🇽 墨西哥-家宽-05
   server: 151.242.20.7
   port: 52014
   type: vless
@@ -28,7 +42,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇲🇽 墨西哥-家宽-04
+  name: 🇲🇽 墨西哥-家宽-06
   port: 11371
   server: 151.242.20.15
   servername: xmfhlpy.com
