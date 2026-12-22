@@ -3,101 +3,29 @@ proxies:
   name: 🇨🇭 瑞士-机房-01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.94.213.18
+  server: 23.166.88.147
   type: ss
 - cipher: aes-256-gcm
   name: 🇨🇭 瑞士-机房-02
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.94.213.9
+  server: 23.166.88.65
   type: ss
 - cipher: aes-256-gcm
   name: 🇨🇭 瑞士-机房-03
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.233.27
+  server: 79.127.184.118
   type: ss
 - cipher: aes-256-gcm
   name: 🇨🇭 瑞士-机房-04
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.233.54
-  skip-cert-verify: true
-  tls: false
-  type: ss
-  udp: true
-- name: 🇨🇭 瑞士-机房-05
-  server: 186.190.215.60
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: 🇨🇭 瑞士-机房-06
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.233.36
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇨🇭 瑞士-机房-07
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.233.63
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇨🇭 瑞士-机房-08
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 134.195.199.25
+  server: 186.190.215.25
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇭 瑞士-机房-09
+  name: 🇨🇭 瑞士-机房-05
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.233.45
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇨🇭 瑞士-机房-10
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.233.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇨🇭 瑞士-机房-11
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.233.81
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇨🇭 瑞士-机房-12
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.166.88.63
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇨🇭 瑞士-机房-13
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 186.190.215.171
-  type: ss
-- name: 🇨🇭 瑞士-机房-14
-  server: 186.190.215.177
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: 🇨🇭 瑞士-机房-15
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 186.190.215.207
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇨🇭 瑞士-机房-16
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 186.190.215.124
+  server: 79.127.184.75
   type: ss

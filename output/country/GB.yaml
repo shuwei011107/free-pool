@@ -198,6 +198,17 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
+  name: 🇬🇧 英国-家宽-08
+  port: 1270
+  server: 185.122.130.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: 🇬🇧 英国-机房-12
   network: tcp
   port: 1270
@@ -209,45 +220,67 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   delay: 884
-- cipher: aes-256-gcm
+- alterId: 0
+  cipher: auto
   name: 🇬🇧 英国-机房-13
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.176.206.9
-  type: ss
+  port: 1270
+  server: 176.126.194.35
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
   name: 🇬🇧 英国-机房-14
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.114.120.221
+  server: 149.7.16.30
   type: ss
 - cipher: aes-256-gcm
   name: 🇬🇧 英国-机房-15
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 185.176.206.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇬🇧 英国-机房-16
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.114.120.221
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇬🇧 英国-机房-17
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 198.244.201.129
   type: ss
-- name: 🇬🇧 英国-机房-16
+- name: 🇬🇧 英国-机房-18
   port: 4443
   server: 57.129.131.200
   tls: false
   type: vless
   uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-- cipher: aes-128-gcm
-  name: 🇬🇧 英国-机房-17
-  password: shadowsocks
+- cipher: chacha20-ietf-poly1305
+  name: 🇬🇧 英国-机房-19
+  password: n87cM0Lv7Y3T
   port: 443
-  server: 141.98.101.179
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇬🇧 英国-机房-18
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.134.9
+  server: 66.163.117.245
   type: ss
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 英国-家宽-08
+  name: 🇬🇧 英国-家宽-09
+  port: 11371
+  server: 87.82.61.87
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇬🇧 英国-家宽-10
   port: 1270
   server: 87.82.61.35
   servername: xmfhlpy.com
@@ -258,7 +291,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 英国-家宽-09
+  name: 🇬🇧 英国-家宽-11
   port: 11371
   server: 87.82.61.69
   servername: xmfhlpy.com
@@ -266,15 +299,9 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇬🇧 英国-机房-19
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.190.149
-  type: ss
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 英国-家宽-10
+  name: 🇬🇧 英国-家宽-12
   port: 11371
   server: 87.82.61.78
   servername: xmfhlpy.com
