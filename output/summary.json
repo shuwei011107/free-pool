@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-22 16:56:02 UTC",
- "total": 497,
+ "updated": "2026-12-22 22:07:10 UTC",
+ "total": 487,
  "home": 36,
- "dc": 461,
+ "dc": 451,
  "stable": 0,
  "stable_home": 0,
- "exit_unknown": 5,
+ "exit_unknown": 0,
  "countries": {
   "US": {
    "name": "美国",
-   "total": 257,
+   "total": 251,
    "home": 9,
-   "dc": 248
+   "dc": 242
   },
   "CA": {
    "name": "加拿大",
-   "total": 66,
+   "total": 65,
    "home": 0,
-   "dc": 66
+   "dc": 65
   },
   "DE": {
    "name": "德国",
-   "total": 60,
+   "total": 58,
    "home": 0,
-   "dc": 60
+   "dc": 58
   },
   "GB": {
    "name": "英国",
@@ -85,12 +85,6 @@
    "home": 3,
    "dc": 0
   },
-  "SG": {
-   "name": "新加坡",
-   "total": 2,
-   "home": 1,
-   "dc": 1
-  },
   "MD": {
    "name": "摩尔多瓦",
    "total": 2,
@@ -103,26 +97,26 @@
    "home": 0,
    "dc": 2
   },
-  "EE": {
-   "name": "爱沙尼亚",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
   "IS": {
    "name": "冰岛",
    "total": 1,
    "home": 0,
    "dc": 1
   },
-  "EG": {
-   "name": "埃及",
+  "IE": {
+   "name": "爱尔兰",
    "total": 1,
    "home": 0,
    "dc": 1
   },
-  "IE": {
-   "name": "爱尔兰",
+  "EE": {
+   "name": "爱沙尼亚",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "EG": {
+   "name": "埃及",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -139,6 +133,12 @@
    "home": 1,
    "dc": 0
   },
+  "SG": {
+   "name": "新加坡",
+   "total": 1,
+   "home": 1,
+   "dc": 0
+  },
   "TR": {
    "name": "土耳其",
    "total": 1,
@@ -147,7 +147,7 @@
   }
  },
  "last_daily": "2026-12-22 00:04:49 UTC",
- "last_hourly": "2026-12-22 16:56:02 UTC",
+ "last_hourly": "2026-12-22 22:07:10 UTC",
  "stable_rule": {
   "min_hours": 48,
   "checks": 48,
