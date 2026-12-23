@@ -1,0 +1,50 @@
+name: vpngate-jpkr
+# 每小时用 erick-hj010/vpngate-auto-sub（MIT，固定 commit）生成 VPN Gate 日本+韩国 Mihomo 订阅（type: openvpn，客户端需 Mihomo >= 1.19.34），
+# 写进私密 gist 的 vpngate-jpkr.yaml，供 MiSub 拉取。节点输出不提交进本仓库。
+# 只用官方 VPN Gate API；不开第三方镜像（VPNGATE_USE_MIRROR=0），不开 risk-scoring。
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: vpngate-jpkr
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: fetch generator (pinned)
+        run: |
+          set -euo pipefail
+          git clone -q https://github.com/erick-hj010/vpngate-auto-sub.git gen
+          git -C gen checkout -q d398d6b933b8bc0468097bf8aefc5014ef7e256e
+      - name: build JP+KR subscription
+        env:
+          VPNGATE_USE_MIRROR: "0"
+        run: |
+          set -euo pipefail
+          python3 gen/scripts/build_clash.py --country JP,KR --no-ur --no-state --out vpngate-jpkr.yaml > summary.json 2> build.log || { tail -n 20 build.log; exit 1; }
+          grep -v '^\[{' build.log || true
+          python3 -c "import json;s=json.load(open('summary.json'));print('per_country', s['pool']['per_country'], 'total', s['pool']['total'])"
+          n=$(grep -c 'type: openvpn' vpngate-jpkr.yaml || true)
+          echo "openvpn nodes: $n"
+          [ "$n" -ge 3 ] || { echo "too few nodes, keep previous gist content"; exit 1; }
+      - name: push to gist
+        env:
+          GIST_TOKEN: ${{ secrets.GIST_TOKEN }}
+          GIST_ID: ${{ secrets.DINGDANG_GIST_ID }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json
+          c = open('vpngate-jpkr.yaml', encoding='utf-8').read()
+          json.dump({"files": {"vpngate-jpkr.yaml": {"content": c}}}, open('body.json', 'w'))
+          PY
+          code=$(curl -sS -o resp.json -w '%{http_code}' -X PATCH \
+            -H "Authorization: token $GIST_TOKEN" -H 'Accept: application/vnd.github+json' \
+            "https://api.github.com/gists/$GIST_ID" --data @body.json)
+          echo "gist http $code"
+          [ "$code" = 200 ]
