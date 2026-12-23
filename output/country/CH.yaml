@@ -3,29 +3,29 @@ proxies:
   name: 🇨🇭 瑞士-机房-01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.166.88.65
+  server: 79.127.184.118
   type: ss
 - cipher: aes-256-gcm
   name: 🇨🇭 瑞士-机房-02
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.166.88.147
+  server: 186.190.215.25
   type: ss
 - cipher: aes-256-gcm
   name: 🇨🇭 瑞士-机房-03
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 186.190.215.25
+  server: 23.166.88.65
   type: ss
 - cipher: aes-256-gcm
   name: 🇨🇭 瑞士-机房-04
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 79.127.184.75
+  server: 23.166.88.147
   type: ss
 - cipher: aes-256-gcm
   name: 🇨🇭 瑞士-机房-05
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 79.127.184.118
+  server: 79.127.184.75
   type: ss
