@@ -3,11 +3,23 @@ proxies:
   name: 🇫🇷 法国-机房-01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 178.92.58.36
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷 法国-机房-02
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.22
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷 法国-机房-03
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 38.109.228.210
   type: ss
 - alterId: 0
   cipher: auto
-  name: 🇫🇷 法国-机房-02
+  name: 🇫🇷 法国-机房-04
   port: 1270
   server: 178.92.58.8
   servername: xmfhlpy.com
@@ -16,15 +28,3 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇫🇷 法国-机房-03
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.92.58.36
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷 法国-机房-04
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.22
-  type: ss
