@@ -6,14 +6,3 @@ proxies:
   server: 158.173.197.18
   type: ss
   udp: true
-- name: 🇪🇪 爱沙尼亚-机房-02
-  server: 158.173.197.8
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true

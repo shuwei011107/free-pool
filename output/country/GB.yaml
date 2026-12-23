@@ -27,6 +27,17 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
+  name: 🇬🇧 英国-家宽-04
+  port: 11371
+  server: 185.122.130.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: 🇬🇧 英国-机房-02
   port: 1270
   server: 176.126.194.8
@@ -182,7 +193,13 @@ proxies:
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   x-toolall-mihomo: true
-- name: 🇬🇧 英国-家宽-04
+- cipher: aes-256-gcm
+  name: 🇬🇧 英国-机房-16
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.134.9
+  type: ss
+- name: 🇬🇧 英国-家宽-05
   server: 185.122.130.25
   port: 52014
   type: vless
@@ -197,18 +214,24 @@ proxies:
   network: tcp
   udp: true
 - cipher: aes-256-gcm
-  name: 🇬🇧 英国-机房-16
+  name: 🇬🇧 英国-机房-17
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.7.16.30
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧 英国-机房-17
+  name: 🇬🇧 英国-机房-18
   password: n87cM0Lv7Y3T
   port: 443
   server: 66.163.117.245
   type: ss
-- name: 🇬🇧 英国-家宽-05
+- cipher: aes-256-gcm
+  name: 🇬🇧 英国-机房-19
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.114.120.191
+  type: ss
+- name: 🇬🇧 英国-家宽-06
   server: 185.122.130.15
   port: 11371
   type: vmess
@@ -219,7 +242,7 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: 🇬🇧 英国-家宽-06
+- name: 🇬🇧 英国-家宽-07
   server: 185.122.130.24
   port: 11371
   type: vmess
@@ -232,7 +255,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 英国-家宽-07
+  name: 🇬🇧 英国-家宽-08
   port: 1270
   server: 185.122.130.17
   servername: xmfhlpy.com
@@ -241,7 +264,31 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇬🇧 英国-家宽-08
+- cipher: aes-256-gcm
+  name: 🇬🇧 英国-机房-20
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.190.64
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇬🇧 英国-机房-21
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.7.16.66
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇬🇧 英国-机房-22
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 142.202.51.22
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇬🇧 英国-机房-23
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.190.13
+  type: ss
+- name: 🇬🇧 英国-家宽-09
   server: 185.122.130.16
   port: 52014
   type: vless
@@ -255,9 +302,15 @@ proxies:
   client-fingerprint: random
   network: tcp
   udp: true
+- cipher: aes-256-gcm
+  name: 🇬🇧 英国-机房-24
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.190.149
+  type: ss
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 英国-家宽-09
+  name: 🇬🇧 英国-家宽-10
   port: 11371
   server: 87.82.61.69
   servername: xmfhlpy.com
@@ -267,7 +320,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 英国-家宽-10
+  name: 🇬🇧 英国-家宽-11
   port: 1270
   server: 87.82.61.35
   servername: xmfhlpy.com
@@ -278,7 +331,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 英国-家宽-11
+  name: 🇬🇧 英国-家宽-12
   port: 11371
   server: 87.82.61.87
   servername: xmfhlpy.com
@@ -287,9 +340,19 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇬🇧 英国-家宽-13
+  type: vmess
+  network: tcp
+  server: 87.82.61.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 英国-家宽-12
+  name: 🇬🇧 英国-家宽-14
   port: 11371
   server: 87.82.61.78
   servername: xmfhlpy.com
@@ -298,15 +361,3 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇬🇧 英国-机房-18
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 198.244.201.129
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇬🇧 英国-机房-19
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.114.120.221
-  type: ss
