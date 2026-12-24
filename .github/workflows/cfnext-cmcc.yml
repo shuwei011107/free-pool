@@ -1,0 +1,29 @@
+name: cfnext-cmcc
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "40 */6 * * *"
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build CFNext CMCC copy
+        env:
+          CFNEXT_SUB: ${{ secrets.CFNEXT_SUB }}
+        run: python3 scripts/cfnext_cmcc.py
+      - name: Upload to secret gist
+        env:
+          GIST_TOKEN: ${{ secrets.GIST_TOKEN }}
+          GIST_ID: ${{ secrets.DINGDANG_GIST_ID }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          body=json.dumps({"files":{"cfnext-cmcc.yaml":{"content":open("cfnext-cmcc.yaml").read()}}}).encode()
+          r=urllib.request.Request(f"https://api.github.com/gists/{os.environ['GIST_ID']}",data=body,method="PATCH",
+            headers={"Authorization":"token "+os.environ["GIST_TOKEN"],"Accept":"application/vnd.github+json"})
+          print(urllib.request.urlopen(r).status)
+          PY
