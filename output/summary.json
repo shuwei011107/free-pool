@@ -1,41 +1,41 @@
 {
- "updated": "2026-12-24 18:52:55 UTC",
- "total": 498,
- "home": 48,
- "dc": 450,
+ "updated": "2026-12-24 22:30:24 UTC",
+ "total": 500,
+ "home": 54,
+ "dc": 446,
  "stable": 0,
  "stable_home": 0,
  "exit_unknown": 1,
  "countries": {
   "US": {
    "name": "美国",
-   "total": 276,
+   "total": 292,
    "home": 13,
-   "dc": 263
+   "dc": 279
   },
   "CA": {
    "name": "加拿大",
-   "total": 68,
+   "total": 65,
    "home": 0,
-   "dc": 68
-  },
-  "DE": {
-   "name": "德意志联邦共和国",
-   "total": 41,
-   "home": 1,
-   "dc": 40
+   "dc": 65
   },
   "GB": {
    "name": "英国",
-   "total": 38,
-   "home": 14,
-   "dc": 24
+   "total": 40,
+   "home": 15,
+   "dc": 25
+  },
+  "DE": {
+   "name": "德国",
+   "total": 34,
+   "home": 1,
+   "dc": 33
   },
   "NL": {
    "name": "荷兰",
-   "total": 15,
+   "total": 13,
    "home": 0,
-   "dc": 15
+   "dc": 13
   },
   "MX": {
    "name": "墨西哥",
@@ -43,23 +43,29 @@
    "home": 10,
    "dc": 1
   },
-  "FR": {
-   "name": "法国",
-   "total": 10,
+  "CH": {
+   "name": "瑞士",
+   "total": 9,
    "home": 0,
-   "dc": 10
+   "dc": 9
+  },
+  "JP": {
+   "name": "日本",
+   "total": 5,
+   "home": 0,
+   "dc": 5
+  },
+  "BR": {
+   "name": "巴西",
+   "total": 5,
+   "home": 5,
+   "dc": 0
   },
   "IT": {
    "name": "意大利",
-   "total": 10,
+   "total": 4,
    "home": 0,
-   "dc": 10
-  },
-  "CH": {
-   "name": "瑞士",
-   "total": 6,
-   "home": 0,
-   "dc": 6
+   "dc": 4
   },
   "TW": {
    "name": "台湾",
@@ -67,14 +73,20 @@
    "home": 4,
    "dc": 0
   },
+  "IE": {
+   "name": "爱尔兰",
+   "total": 3,
+   "home": 0,
+   "dc": 3
+  },
   "HK": {
    "name": "香港",
    "total": 3,
    "home": 3,
    "dc": 0
   },
-  "IE": {
-   "name": "爱尔兰",
+  "FR": {
+   "name": "法国",
    "total": 2,
    "home": 0,
    "dc": 2
@@ -85,11 +97,11 @@
    "home": 0,
    "dc": 2
   },
-  "BE": {
-   "name": "比利时",
-   "total": 2,
+  "FI": {
+   "name": "芬兰",
+   "total": 1,
    "home": 0,
-   "dc": 2
+   "dc": 1
   },
   "EE": {
    "name": "爱沙尼亚",
@@ -109,26 +121,8 @@
    "home": 0,
    "dc": 1
   },
-  "CZ": {
-   "name": "捷克",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "SE": {
-   "name": "瑞典",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "AT": {
-   "name": "奥地利",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "PL": {
-   "name": "波兰",
+  "BE": {
+   "name": "比利时",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -152,7 +146,7 @@
    "dc": 0
   }
  },
- "last_daily": "2026-12-23 22:35:56 UTC",
+ "last_daily": "2026-12-24 22:30:24 UTC",
  "last_hourly": "2026-12-24 18:52:55 UTC",
  "stable_rule": {
   "min_hours": 48,

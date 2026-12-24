@@ -134,6 +134,16 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇬🇧 英国-家宽-10
+  type: vmess
+  network: tcp
+  server: 185.122.130.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
 - alterId: 0
   cipher: auto
   name: 🇲🇽 墨西哥-家宽-05
@@ -216,9 +226,23 @@ proxies:
   server: 188.221.171.18
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: 🇧🇷 巴西-家宽-01
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.244.213.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇧🇷 巴西-家宽-02
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.244.213.27
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 英国-家宽-10
+  name: 🇬🇧 英国-家宽-11
   port: 11371
   server: 87.82.61.78
   servername: xmfhlpy.com
@@ -229,7 +253,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 英国-家宽-11
+  name: 🇬🇧 英国-家宽-12
   port: 11371
   server: 87.82.61.69
   servername: xmfhlpy.com
@@ -237,7 +261,7 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇬🇧 英国-家宽-12
+- name: 🇬🇧 英国-家宽-13
   type: vmess
   network: tcp
   server: 87.82.61.125
@@ -249,7 +273,7 @@ proxies:
   cipher: auto
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 英国-家宽-13
+  name: 🇬🇧 英国-家宽-14
   port: 11371
   server: 87.82.61.87
   servername: xmfhlpy.com
@@ -304,9 +328,42 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 英国-家宽-14
+  name: 🇬🇧 英国-家宽-15
   port: 1270
   server: 87.82.61.35
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇧🇷 巴西-家宽-03
+  port: 11371
+  server: 151.244.213.42
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇧🇷 巴西-家宽-04
+  port: 11371
+  server: 151.244.213.51
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇧🇷 巴西-家宽-05
+  port: 11371
+  server: 151.244.213.24
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
