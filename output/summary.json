@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-24 22:30:24 UTC",
- "total": 500,
+ "updated": "2026-12-24 23:33:31 UTC",
+ "total": 498,
  "home": 54,
- "dc": 446,
+ "dc": 444,
  "stable": 0,
  "stable_home": 0,
  "exit_unknown": 1,
  "countries": {
   "US": {
    "name": "美国",
-   "total": 292,
+   "total": 290,
    "home": 13,
-   "dc": 279
+   "dc": 277
   },
   "CA": {
    "name": "加拿大",
@@ -85,32 +85,26 @@
    "home": 3,
    "dc": 0
   },
-  "FR": {
-   "name": "法国",
-   "total": 2,
-   "home": 0,
-   "dc": 2
-  },
   "MD": {
    "name": "摩尔多瓦",
    "total": 2,
    "home": 0,
    "dc": 2
   },
-  "FI": {
-   "name": "芬兰",
+  "FR": {
+   "name": "法国",
+   "total": 2,
+   "home": 0,
+   "dc": 2
+  },
+  "EG": {
+   "name": "埃及",
    "total": 1,
    "home": 0,
    "dc": 1
   },
   "EE": {
    "name": "爱沙尼亚",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "EG": {
-   "name": "埃及",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -127,14 +121,20 @@
    "home": 0,
    "dc": 1
   },
-  "VN": {
-   "name": "越南",
+  "FI": {
+   "name": "芬兰",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "ES": {
+   "name": "西班牙",
    "total": 1,
    "home": 1,
    "dc": 0
   },
-  "ES": {
-   "name": "西班牙",
+  "VN": {
+   "name": "越南",
    "total": 1,
    "home": 1,
    "dc": 0
@@ -147,7 +147,7 @@
   }
  },
  "last_daily": "2026-12-24 22:30:24 UTC",
- "last_hourly": "2026-12-24 18:52:55 UTC",
+ "last_hourly": "2026-12-24 23:33:30 UTC",
  "stable_rule": {
   "min_hours": 48,
   "checks": 48,
