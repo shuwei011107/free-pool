@@ -3,8 +3,9 @@ proxies:
   name: 🇬🇧 英国-家宽-01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 185.122.130.9
+  server: 185.122.130.27
   type: ss
+  udp: true
 - name: 🇬🇧 英国-家宽-02
   server: 185.122.130.18
   port: 19999
@@ -16,9 +17,8 @@ proxies:
   name: 🇬🇧 英国-家宽-03
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 185.122.130.27
+  server: 185.122.130.9
   type: ss
-  udp: true
 - name: 🇬🇧 英国-家宽-04
   server: 185.122.130.15
   port: 11371
@@ -41,17 +41,17 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇬🇧 英国-家宽-06
-  server: 185.122.130.24
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
+- alterId: 0
   cipher: auto
-  tls: true
-  skip-cert-verify: true
+  name: 🇬🇧 英国-家宽-06
+  port: 11371
+  server: 185.122.130.6
   servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
   udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: 🇬🇧 英国-家宽-07
   server: 185.122.130.25
   port: 52014
@@ -67,6 +67,17 @@ proxies:
   network: tcp
   udp: true
 - name: 🇬🇧 英国-家宽-08
+  server: 185.122.130.24
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: 🇬🇧 英国-家宽-09
   server: 185.122.130.16
   port: 52014
   type: vless
@@ -80,33 +91,18 @@ proxies:
   client-fingerprint: random
   network: tcp
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇬🇧 英国-家宽-09
-  port: 11371
-  server: 185.122.130.6
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸 美国-家宽-01
-  port: 11371
-  server: 173.249.164.33
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇲🇽 墨西哥-家宽-01
+  name: 🇺🇸 美国-家宽-01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.242.20.18
+  server: 142.214.215.218
   type: ss
+- name: 🇲🇽 墨西哥-家宽-01
+  server: 151.242.20.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - cipher: aes-256-gcm
   name: 🇲🇽 墨西哥-家宽-02
@@ -118,6 +114,13 @@ proxies:
   name: 🇲🇽 墨西哥-家宽-03
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 151.242.20.18
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇲🇽 墨西哥-家宽-04
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 151.242.20.27
   type: ss
   udp: true
@@ -125,15 +128,18 @@ proxies:
   name: 🇺🇸 美国-家宽-02
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 142.214.215.218
+  server: 23.175.145.172
   type: ss
-- name: 🇲🇽 墨西哥-家宽-04
-  server: 151.242.20.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国-家宽-03
+  port: 11371
+  server: 173.249.164.33
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: 🇲🇽 墨西哥-家宽-05
   server: 151.242.20.17
   port: 1270
@@ -145,17 +151,17 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: 🇲🇽 墨西哥-家宽-06
-  server: 151.242.20.24
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
+- alterId: 0
   cipher: auto
-  tls: true
-  skip-cert-verify: true
+  name: 🇲🇽 墨西哥-家宽-06
+  port: 11371
+  server: 151.242.20.15
   servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
   udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: 🇲🇽 墨西哥-家宽-07
@@ -167,35 +173,18 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇺🇸 美国-家宽-03
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.175.145.172
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇲🇽 墨西哥-家宽-08
+- name: 🇲🇽 墨西哥-家宽-08
+  server: 151.242.20.24
   port: 11371
-  server: 151.242.20.33
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
   type: vmess
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
+  alterId: 0
   cipher: auto
-  name: 🇲🇽 墨西哥-家宽-09
-  port: 11371
-  server: 151.242.20.15
-  servername: xmfhlpy.com
-  skip-cert-verify: true
   tls: true
-  type: vmess
+  skip-cert-verify: true
+  servername: xmfhlpy.com
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇲🇽 墨西哥-家宽-10
+- name: 🇲🇽 墨西哥-家宽-09
   server: 151.242.20.7
   port: 52014
   type: vless
@@ -209,6 +198,17 @@ proxies:
   client-fingerprint: random
   network: tcp
   udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇲🇽 墨西哥-家宽-10
+  port: 11371
+  server: 151.242.20.33
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
   name: 🇺🇸 美国-家宽-04
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -218,7 +218,60 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
+  name: 🇺🇸 美国-家宽-05
+  port: 1270
+  server: 188.221.171.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: 🇬🇧 英国-家宽-10
+  port: 11371
+  server: 87.82.61.69
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇬🇧 英国-家宽-11
+  type: vmess
+  network: tcp
+  server: 87.82.61.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国-家宽-06
+  port: 1270
+  server: 82.110.49.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国-家宽-07
+  port: 11371
+  server: 82.110.49.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇬🇧 英国-家宽-12
   port: 11371
   server: 87.82.61.87
   servername: xmfhlpy.com
@@ -227,29 +280,7 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇺🇸 美国-家宽-05
-  server: 188.221.171.15
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: 🇺🇸 美国-家宽-06
-  server: 188.221.171.17
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: 🇺🇸 美国-家宽-07
+- name: 🇺🇸 美国-家宽-08
   server: 188.221.171.6
   port: 11371
   type: vmess
@@ -262,18 +293,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇺🇸 美国-家宽-08
-  port: 1270
-  server: 188.221.171.8
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇬🇧 英国-家宽-11
+  name: 🇬🇧 英国-家宽-13
   port: 11371
   server: 87.82.61.78
   servername: xmfhlpy.com
@@ -282,28 +302,28 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸 美国-家宽-09
+- name: 🇺🇸 美国-家宽-09
+  server: 188.221.171.17
   port: 1270
-  server: 82.110.49.17
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
   type: vmess
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
+  alterId: 0
   cipher: auto
-  name: 🇺🇸 美国-家宽-10
-  port: 11371
-  server: 82.110.49.15
-  servername: xmfhlpy.com
-  skip-cert-verify: true
   tls: true
-  type: vmess
+  skip-cert-verify: true
+  servername: xmfhlpy.com
   udp: true
+- name: 🇺🇸 美国-家宽-10
+  server: 188.221.171.15
+  port: 11371
+  type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
 - name: 🇩🇪 德国-家宽-01
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
@@ -311,16 +331,49 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: trojan
-- name: 🇬🇧 英国-家宽-12
-  type: vmess
-  network: tcp
-  server: 87.82.61.125
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '100'
+  name: 🇺🇸 美国-家宽-11
+  password: dongtaiwang.com
+  port: 35678
+  server: 204.202.24.20
+  servername: www.bing.com
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: hysteria
+  up: '100'
+  x-toolall-mihomo: true
+- alterId: 0
+  cipher: auto
+  name: 🇬🇧 英国-家宽-14
   port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 87.82.61.35
+  servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
-  alterId: 0
-  cipher: auto
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '20'
+  name: 🇺🇸 美国-家宽-12
+  port: 35678
+  server: 204.202.24.21
+  skip-cert-verify: true
+  type: hysteria
+  up: '20'
+  x-toolall-mihomo: true
+- cipher: aes-256-gcm
+  name: 🇻🇳 越南-家宽-01
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 123.31.38.177
+  type: ss
 - client-fingerprint: chrome
   name: 🇪🇸 西班牙-家宽-01
   network: xhttp
@@ -335,60 +388,36 @@ proxies:
     host: es1.efv.me
     mode: stream-one
     path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
-- alterId: 0
-  cipher: auto
-  name: 🇬🇧 英国-家宽-13
-  port: 11371
-  server: 87.82.61.69
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇻🇳 越南-家宽-01
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 123.31.38.177
-  type: ss
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   down: '20'
-  name: 🇺🇸 美国-家宽-11
+  name: 🇺🇸 美国-家宽-13
   port: 35678
   server: 204.202.24.22
   skip-cert-verify: true
   type: hysteria
   up: '20'
   x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸 美国-家宽-12
-  port: 35678
-  server: 204.202.24.21
+- client-fingerprint: chrome
+  name: 🇹🇼 台湾-家宽-01
+  password: 0324fbc29561
+  port: 443
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
   skip-cert-verify: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '100'
-  name: 🇺🇸 美国-家宽-13
-  password: dongtaiwang.com
-  port: 35678
-  server: 204.202.24.20
-  servername: www.bing.com
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+- client-fingerprint: chrome
+  name: 🇹🇼 台湾-家宽-02
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
   skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: hysteria
-  up: '100'
-  x-toolall-mihomo: true
-- name: 🇹🇼 台湾-家宽-01
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+- name: 🇹🇼 台湾-家宽-03
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
@@ -396,16 +425,6 @@ proxies:
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
-- name: 🇹🇼 台湾-家宽-02
-  password: 2902c46c8493
-  port: 443
-  server: rtifgjdr.df6h451rh.xin
-  servername: docs.microsoft.com
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  tls: true
-  type: anytls
-  x-toolall-mihomo: true
 - client-fingerprint: chrome
   name: 🇭🇰 香港-家宽-01
   password: 2902c46c8493
@@ -417,26 +436,6 @@ proxies:
   udp: true
 - client-fingerprint: chrome
   name: 🇭🇰 香港-家宽-02
-  password: 2902c46c8493
-  port: 443
-  server: 56481.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇬🇧 英国-家宽-14
-  port: 1270
-  server: 87.82.61.35
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  name: 🇭🇰 香港-家宽-03
   password: 0324fbc29561
   port: 443
   server: 5641sdds.df6h451rh.xin
@@ -447,12 +446,12 @@ proxies:
   type: anytls
   x-toolall-mihomo: true
 - client-fingerprint: chrome
-  name: 🇹🇼 台湾-家宽-03
-  password: 0324fbc29561
+  name: 🇭🇰 香港-家宽-03
+  password: 2902c46c8493
   port: 443
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  server: 56481.df6h451rh.xin
   skip-cert-verify: true
-  sni: px.ads.linkedin.com
+  sni: images.ctfassets.net
   type: anytls
   udp: true
 - client-fingerprint: firefox
@@ -469,12 +468,13 @@ proxies:
   udp: true
   uuid: 45e66283-51ea-4184-8104-bef27b73b989
   x-toolall-mihomo: true
-- client-fingerprint: chrome
-  name: 🇹🇼 台湾-家宽-04
-  password: 0324fbc29561
+- name: 🇹🇼 台湾-家宽-04
+  password: 2902c46c8493
   port: 443
-  server: a54ge.df6h451rh.xin
+  server: rtifgjdr.df6h451rh.xin
+  servername: docs.microsoft.com
   skip-cert-verify: true
   sni: docs.microsoft.com
+  tls: true
   type: anytls
-  udp: true
+  x-toolall-mihomo: true

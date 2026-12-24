@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-24 03:25:21 UTC",
- "total": 499,
+ "updated": "2026-12-24 11:39:28 UTC",
+ "total": 498,
  "home": 48,
- "dc": 451,
+ "dc": 450,
  "stable": 0,
  "stable_home": 0,
  "exit_unknown": 1,
  "countries": {
   "US": {
    "name": "美国",
-   "total": 277,
+   "total": 276,
    "home": 13,
-   "dc": 264
+   "dc": 263
   },
   "CA": {
    "name": "加拿大",
@@ -20,7 +20,7 @@
    "dc": 68
   },
   "DE": {
-   "name": "德国",
+   "name": "德意志联邦共和国",
    "total": 41,
    "home": 1,
    "dc": 40
@@ -79,17 +79,23 @@
    "home": 0,
    "dc": 2
   },
+  "BE": {
+   "name": "比利时",
+   "total": 2,
+   "home": 0,
+   "dc": 2
+  },
   "MD": {
    "name": "摩尔多瓦",
    "total": 2,
    "home": 0,
    "dc": 2
   },
-  "BE": {
-   "name": "比利时",
-   "total": 2,
+  "EE": {
+   "name": "爱沙尼亚",
+   "total": 1,
    "home": 0,
-   "dc": 2
+   "dc": 1
   },
   "EG": {
    "name": "埃及",
@@ -103,8 +109,14 @@
    "home": 0,
    "dc": 1
   },
-  "EE": {
-   "name": "爱沙尼亚",
+  "PL": {
+   "name": "波兰",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "AT": {
+   "name": "奥地利",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -121,26 +133,14 @@
    "home": 0,
    "dc": 1
   },
-  "AT": {
-   "name": "奥地利",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "PL": {
-   "name": "波兰",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "ES": {
-   "name": "西班牙",
+  "VN": {
+   "name": "越南",
    "total": 1,
    "home": 1,
    "dc": 0
   },
-  "VN": {
-   "name": "越南",
+  "ES": {
+   "name": "西班牙",
    "total": 1,
    "home": 1,
    "dc": 0
@@ -153,7 +153,7 @@
   }
  },
  "last_daily": "2026-12-23 22:35:56 UTC",
- "last_hourly": "2026-12-24 03:25:21 UTC",
+ "last_hourly": "2026-12-24 11:39:28 UTC",
  "stable_rule": {
   "min_hours": 48,
   "checks": 48,
