@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 14:51:38 UTC",
+ "updated": "2026-12-25 20:37:05 UTC",
  "total": 495,
  "home": 54,
  "dc": 441,
@@ -49,17 +49,17 @@
    "home": 0,
    "dc": 9
   },
-  "JP": {
-   "name": "日本",
-   "total": 5,
-   "home": 0,
-   "dc": 5
-  },
   "BR": {
    "name": "巴西",
    "total": 5,
    "home": 5,
    "dc": 0
+  },
+  "JP": {
+   "name": "日本",
+   "total": 5,
+   "home": 0,
+   "dc": 5
   },
   "IT": {
    "name": "意大利",
@@ -85,23 +85,17 @@
    "home": 3,
    "dc": 0
   },
-  "FR": {
-   "name": "法国",
-   "total": 2,
-   "home": 0,
-   "dc": 2
-  },
   "MD": {
    "name": "摩尔多瓦",
    "total": 2,
    "home": 0,
    "dc": 2
   },
-  "IS": {
-   "name": "冰岛",
-   "total": 1,
+  "FR": {
+   "name": "法国",
+   "total": 2,
    "home": 0,
-   "dc": 1
+   "dc": 2
   },
   "EG": {
    "name": "埃及",
@@ -111,6 +105,12 @@
   },
   "EE": {
    "name": "爱沙尼亚",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "IS": {
+   "name": "冰岛",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -147,7 +147,7 @@
   }
  },
  "last_daily": "2026-12-24 22:30:24 UTC",
- "last_hourly": "2026-12-25 14:51:38 UTC",
+ "last_hourly": "2026-12-25 20:37:04 UTC",
  "stable_rule": {
   "min_hours": 48,
   "checks": 48,
