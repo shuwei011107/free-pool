@@ -3,14 +3,14 @@ proxies:
   name: 🇧🇷 巴西-家宽-01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.244.213.9
+  server: 151.244.213.27
   type: ss
   udp: true
 - cipher: aes-256-gcm
   name: 🇧🇷 巴西-家宽-02
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.244.213.27
+  server: 151.244.213.9
   type: ss
   udp: true
 - alterId: 0

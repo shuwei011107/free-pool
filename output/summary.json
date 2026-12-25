@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25 06:20:19 UTC",
- "total": 497,
+ "updated": "2026-12-25 14:51:38 UTC",
+ "total": 495,
  "home": 54,
- "dc": 443,
+ "dc": 441,
  "stable": 0,
  "stable_home": 0,
- "exit_unknown": 1,
+ "exit_unknown": 0,
  "countries": {
   "US": {
    "name": "美国",
@@ -15,9 +15,9 @@
   },
   "CA": {
    "name": "加拿大",
-   "total": 65,
+   "total": 64,
    "home": 0,
-   "dc": 65
+   "dc": 64
   },
   "GB": {
    "name": "英国",
@@ -26,16 +26,10 @@
    "dc": 25
   },
   "DE": {
-   "name": "德意志联邦共和国",
+   "name": "德国",
    "total": 34,
    "home": 1,
    "dc": 33
-  },
-  "NL": {
-   "name": "荷兰",
-   "total": 12,
-   "home": 0,
-   "dc": 12
   },
   "MX": {
    "name": "墨西哥",
@@ -43,23 +37,29 @@
    "home": 10,
    "dc": 1
   },
+  "NL": {
+   "name": "荷兰",
+   "total": 11,
+   "home": 0,
+   "dc": 11
+  },
   "CH": {
    "name": "瑞士",
    "total": 9,
    "home": 0,
    "dc": 9
   },
-  "BR": {
-   "name": "巴西",
-   "total": 5,
-   "home": 5,
-   "dc": 0
-  },
   "JP": {
    "name": "日本",
    "total": 5,
    "home": 0,
    "dc": 5
+  },
+  "BR": {
+   "name": "巴西",
+   "total": 5,
+   "home": 5,
+   "dc": 0
   },
   "IT": {
    "name": "意大利",
@@ -97,14 +97,14 @@
    "home": 0,
    "dc": 2
   },
-  "EG": {
-   "name": "埃及",
+  "IS": {
+   "name": "冰岛",
    "total": 1,
    "home": 0,
    "dc": 1
   },
-  "IS": {
-   "name": "冰岛",
+  "EG": {
+   "name": "埃及",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -147,7 +147,7 @@
   }
  },
  "last_daily": "2026-12-24 22:30:24 UTC",
- "last_hourly": "2026-12-25 06:20:19 UTC",
+ "last_hourly": "2026-12-25 14:51:38 UTC",
  "stable_rule": {
   "min_hours": 48,
   "checks": 48,

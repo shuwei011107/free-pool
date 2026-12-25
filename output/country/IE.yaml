@@ -1,17 +1,5 @@
 proxies:
 - name: 🇮🇪 爱尔兰-机房-01
-  server: 151.245.149.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: 🇮🇪 爱尔兰-机房-02
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.245.149.18
-  type: ss
-- name: 🇮🇪 爱尔兰-机房-03
   type: vmess
   network: tcp
   server: 185.204.92.17
@@ -21,3 +9,15 @@ proxies:
   tls: true
   alterId: 0
   cipher: auto
+- cipher: aes-256-gcm
+  name: 🇮🇪 爱尔兰-机房-02
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.245.149.18
+  type: ss
+- name: 🇮🇪 爱尔兰-机房-03
+  server: 151.245.149.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=

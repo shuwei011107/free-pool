@@ -1,29 +1,35 @@
 proxies:
-- cipher: chacha20-ietf-poly1305
+- cipher: aes-256-gcm
   name: 🇳🇱 荷兰-机房-01
-  password: CJmTCCx7Ltud
-  port: 443
-  server: 108.181.122.170
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇳🇱 荷兰-机房-02
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 89.222.112.197
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇳🇱 荷兰-机房-03
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 217.217.212.36
   type: ss
-- name: 🇳🇱 荷兰-机房-04
+- name: 🇳🇱 荷兰-机房-02
   server: 95.155.131.72
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱 荷兰-机房-05
+- cipher: aes-256-gcm
+  name: 🇳🇱 荷兰-机房-03
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 89.222.112.197
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱 荷兰-机房-04
+  password: CJmTCCx7Ltud
+  port: 443
+  server: 108.181.122.170
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱 荷兰-机房-05
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.201
+  type: ss
+- name: 🇳🇱 荷兰-机房-06
   server: 82.38.31.156
   port: 8080
   type: ss
@@ -31,16 +37,10 @@ proxies:
   password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🇳🇱 荷兰-机房-06
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.201
-  type: ss
-- cipher: chacha20-ietf-poly1305
   name: 🇳🇱 荷兰-机房-07
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.203
+  server: 82.38.31.207
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: 🇳🇱 荷兰-机房-08
@@ -52,9 +52,15 @@ proxies:
   name: 🇳🇱 荷兰-机房-09
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
+  server: 82.38.31.203
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱 荷兰-机房-10
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
   server: 82.38.31.198
   type: ss
-- name: 🇳🇱 荷兰-机房-10
+- name: 🇳🇱 荷兰-机房-11
   type: vmess
   network: tcp
   server: 95.155.131.33
@@ -64,15 +70,3 @@ proxies:
   tls: true
   alterId: 0
   cipher: auto
-- cipher: aes-256-gcm
-  name: 🇳🇱 荷兰-机房-11?
-  password: iOaIXNsQXVIxwmkY
-  port: 8388
-  server: 140.82.56.38
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱 荷兰-机房-12
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.207
-  type: ss
