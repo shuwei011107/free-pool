@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24 23:33:31 UTC",
- "total": 498,
+ "updated": "2026-12-25 06:20:19 UTC",
+ "total": 497,
  "home": 54,
- "dc": 444,
+ "dc": 443,
  "stable": 0,
  "stable_home": 0,
  "exit_unknown": 1,
@@ -26,16 +26,16 @@
    "dc": 25
   },
   "DE": {
-   "name": "德国",
+   "name": "德意志联邦共和国",
    "total": 34,
    "home": 1,
    "dc": 33
   },
   "NL": {
    "name": "荷兰",
-   "total": 13,
+   "total": 12,
    "home": 0,
-   "dc": 13
+   "dc": 12
   },
   "MX": {
    "name": "墨西哥",
@@ -49,17 +49,17 @@
    "home": 0,
    "dc": 9
   },
-  "JP": {
-   "name": "日本",
-   "total": 5,
-   "home": 0,
-   "dc": 5
-  },
   "BR": {
    "name": "巴西",
    "total": 5,
    "home": 5,
    "dc": 0
+  },
+  "JP": {
+   "name": "日本",
+   "total": 5,
+   "home": 0,
+   "dc": 5
   },
   "IT": {
    "name": "意大利",
@@ -85,14 +85,14 @@
    "home": 3,
    "dc": 0
   },
-  "MD": {
-   "name": "摩尔多瓦",
+  "FR": {
+   "name": "法国",
    "total": 2,
    "home": 0,
    "dc": 2
   },
-  "FR": {
-   "name": "法国",
+  "MD": {
+   "name": "摩尔多瓦",
    "total": 2,
    "home": 0,
    "dc": 2
@@ -103,26 +103,20 @@
    "home": 0,
    "dc": 1
   },
-  "EE": {
-   "name": "爱沙尼亚",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
   "IS": {
    "name": "冰岛",
    "total": 1,
    "home": 0,
    "dc": 1
   },
-  "BE": {
-   "name": "比利时",
+  "EE": {
+   "name": "爱沙尼亚",
    "total": 1,
    "home": 0,
    "dc": 1
   },
-  "FI": {
-   "name": "芬兰",
+  "BE": {
+   "name": "比利时",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -144,10 +138,16 @@
    "total": 1,
    "home": 1,
    "dc": 0
+  },
+  "FI": {
+   "name": "芬兰",
+   "total": 1,
+   "home": 0,
+   "dc": 1
   }
  },
  "last_daily": "2026-12-24 22:30:24 UTC",
- "last_hourly": "2026-12-24 23:33:30 UTC",
+ "last_hourly": "2026-12-25 06:20:19 UTC",
  "stable_rule": {
   "min_hours": 48,
   "checks": 48,

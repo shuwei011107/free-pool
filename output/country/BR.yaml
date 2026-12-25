@@ -17,7 +17,7 @@ proxies:
   cipher: auto
   name: 🇧🇷 巴西-家宽-03
   port: 11371
-  server: 151.244.213.24
+  server: 151.244.213.42
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -28,7 +28,7 @@ proxies:
   cipher: auto
   name: 🇧🇷 巴西-家宽-04
   port: 11371
-  server: 151.244.213.42
+  server: 151.244.213.24
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
