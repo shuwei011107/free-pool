@@ -54,19 +54,23 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
-- name: 🇳🇱 荷兰-机房-10
-  type: vmess
-  network: tcp
-  server: 95.155.131.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
+- name: 🇳🇱 荷兰-家宽-01
+  server: foriran.captain-na.com
+  port: 49448
+  type: vless
+  uuid: 0aee6f21-b9cc-47e4-a447-c83d0976d57c
   tls: true
-  alterId: 0
-  cipher: auto
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱 荷兰-机房-11
-  password: CJmTCCx7Ltud
-  port: 443
-  server: 108.181.122.170
-  type: ss
+  reality-opts:
+    public-key: NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY
+    short-id: 896ca4
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /
+    headers:
+      Host:
+      - www.cloudflare.com
+  udp: true

@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25 20:37:05 UTC",
- "total": 495,
- "home": 54,
- "dc": 441,
+ "updated": "2026-12-25 22:29:59 UTC",
+ "total": 500,
+ "home": 78,
+ "dc": 422,
  "stable": 0,
  "stable_home": 0,
  "exit_unknown": 0,
@@ -10,62 +10,56 @@
   "US": {
    "name": "美国",
    "total": 290,
-   "home": 13,
-   "dc": 277
+   "home": 14,
+   "dc": 276
   },
   "CA": {
    "name": "加拿大",
-   "total": 64,
+   "total": 62,
    "home": 0,
-   "dc": 64
+   "dc": 62
   },
   "GB": {
    "name": "英国",
-   "total": 40,
+   "total": 35,
    "home": 15,
-   "dc": 25
+   "dc": 20
   },
   "DE": {
    "name": "德国",
-   "total": 34,
-   "home": 1,
-   "dc": 33
-  },
-  "MX": {
-   "name": "墨西哥",
-   "total": 11,
-   "home": 10,
-   "dc": 1
-  },
-  "NL": {
-   "name": "荷兰",
-   "total": 11,
-   "home": 0,
-   "dc": 11
-  },
-  "CH": {
-   "name": "瑞士",
-   "total": 9,
-   "home": 0,
-   "dc": 9
+   "total": 33,
+   "home": 2,
+   "dc": 31
   },
   "BR": {
    "name": "巴西",
-   "total": 5,
-   "home": 5,
+   "total": 17,
+   "home": 17,
    "dc": 0
   },
-  "JP": {
-   "name": "日本",
-   "total": 5,
-   "home": 0,
-   "dc": 5
+  "MX": {
+   "name": "墨西哥",
+   "total": 14,
+   "home": 11,
+   "dc": 3
   },
-  "IT": {
-   "name": "意大利",
-   "total": 4,
+  "NL": {
+   "name": "荷兰",
+   "total": 10,
+   "home": 1,
+   "dc": 9
+  },
+  "CH": {
+   "name": "瑞士",
+   "total": 8,
    "home": 0,
-   "dc": 4
+   "dc": 8
+  },
+  "SG": {
+   "name": "新加坡",
+   "total": 7,
+   "home": 7,
+   "dc": 0
   },
   "TW": {
    "name": "台湾",
@@ -73,8 +67,8 @@
    "home": 4,
    "dc": 0
   },
-  "IE": {
-   "name": "爱尔兰",
+  "IT": {
+   "name": "意大利",
    "total": 3,
    "home": 0,
    "dc": 3
@@ -84,6 +78,12 @@
    "total": 3,
    "home": 3,
    "dc": 0
+  },
+  "IE": {
+   "name": "爱尔兰",
+   "total": 2,
+   "home": 0,
+   "dc": 2
   },
   "MD": {
    "name": "摩尔多瓦",
@@ -127,6 +127,12 @@
    "home": 1,
    "dc": 0
   },
+  "TH": {
+   "name": "泰国",
+   "total": 1,
+   "home": 1,
+   "dc": 0
+  },
   "VN": {
    "name": "越南",
    "total": 1,
@@ -138,15 +144,9 @@
    "total": 1,
    "home": 1,
    "dc": 0
-  },
-  "FI": {
-   "name": "芬兰",
-   "total": 1,
-   "home": 0,
-   "dc": 1
   }
  },
- "last_daily": "2026-12-24 22:30:24 UTC",
+ "last_daily": "2026-12-25 22:29:58 UTC",
  "last_hourly": "2026-12-25 20:37:04 UTC",
  "stable_rule": {
   "min_hours": 48,

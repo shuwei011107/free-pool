@@ -619,48 +619,15 @@ proxies:
     path: /
 - cipher: aes-256-gcm
   name: 🇨🇦 加拿大-机房-61
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.12.127
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇨🇦 加拿大-机房-62
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.144
   type: ss
   udp: true
   delay: 1315
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 加拿大-机房-62
-  network: raw
-  port: 11371
-  server: 178.93.212.105
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1117
-- name: 🇨🇦 加拿大-机房-63
-  server: 178.93.212.205
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 加拿大-机房-64
-  network: raw
-  port: 1270
-  server: 178.93.212.107
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 2101

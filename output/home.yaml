@@ -11,9 +11,22 @@ proxies:
   port: 19999
   server: 142.214.215.218
   type: ss
+- client-fingerprint: chrome
+  name: 🇺🇸 美国-家宽-03
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: yDDYTYtkbUzQX8ednwVfTzTr82b4ZyAumHxXO9rHRRI
+    short-id: 203a26ad1f416a64
+  server: 140.174.60.5
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  uuid: 1fc77a9a-def5-4dd1-8700-d588f630190a
+  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
-  name: 🇺🇸 美国-家宽-03
+  name: 🇺🇸 美国-家宽-04
   port: 11371
   server: 173.249.164.33
   servername: xmfhlpy.com
@@ -69,13 +82,24 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸 美国-家宽-04
+  name: 🇺🇸 美国-家宽-05
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 188.221.171.18
   type: ss
   udp: true
 - name: 🇲🇽 墨西哥-家宽-05
+  server: 151.242.20.26
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  servername: xmfhlpy.com
+  udp: true
+- name: 🇲🇽 墨西哥-家宽-06
   server: 151.242.20.7
   port: 52014
   type: vless
@@ -91,7 +115,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇲🇽 墨西哥-家宽-06
+  name: 🇲🇽 墨西哥-家宽-07
   port: 1270
   server: 151.242.20.8
   servername: xmfhlpy.com
@@ -100,7 +124,7 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇲🇽 墨西哥-家宽-07
+- name: 🇲🇽 墨西哥-家宽-08
   server: 151.242.20.24
   port: 11371
   type: vmess
@@ -133,7 +157,7 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇲🇽 墨西哥-家宽-08
+- name: 🇲🇽 墨西哥-家宽-09
   server: 151.242.20.17
   port: 1270
   type: vmess
@@ -146,7 +170,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇲🇽 墨西哥-家宽-09
+  name: 🇲🇽 墨西哥-家宽-10
   port: 11371
   server: 151.242.20.33
   servername: xmfhlpy.com
@@ -157,7 +181,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇲🇽 墨西哥-家宽-10
+  name: 🇲🇽 墨西哥-家宽-11
   port: 11371
   server: 151.242.20.15
   servername: xmfhlpy.com
@@ -281,7 +305,7 @@ proxies:
   cipher: auto
 - alterId: 0
   cipher: auto
-  name: 🇺🇸 美国-家宽-05
+  name: 🇺🇸 美国-家宽-06
   port: 1270
   server: 188.221.171.8
   servername: xmfhlpy.com
@@ -290,7 +314,7 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇺🇸 美国-家宽-06
+- name: 🇺🇸 美国-家宽-07
   server: 188.221.171.6
   port: 11371
   type: vmess
@@ -301,7 +325,7 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: 🇺🇸 美国-家宽-07
+- name: 🇺🇸 美国-家宽-08
   server: 188.221.171.17
   port: 1270
   type: vmess
@@ -312,7 +336,7 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: 🇺🇸 美国-家宽-08
+- name: 🇺🇸 美国-家宽-09
   server: 188.221.171.15
   port: 11371
   type: vmess
@@ -331,15 +355,43 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
+  name: 🇸🇬 新加坡-家宽-01
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 91.124.168.18
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇸🇬 新加坡-家宽-02
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 91.124.168.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
   name: 🇧🇷 巴西-家宽-02
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.244.213.9
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: 🇧🇷 巴西-家宽-03
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.244.213.54
+  type: ss
+  udp: true
+- name: 🇧🇷 巴西-家宽-04
+  server: 151.244.213.45
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - alterId: 0
   cipher: auto
-  name: 🇧🇷 巴西-家宽-03
+  name: 🇧🇷 巴西-家宽-05
   port: 11371
   server: 151.244.213.51
   servername: xmfhlpy.com
@@ -350,7 +402,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇧🇷 巴西-家宽-04
+  name: 🇧🇷 巴西-家宽-06
   port: 11371
   server: 151.244.213.42
   servername: xmfhlpy.com
@@ -361,9 +413,187 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇧🇷 巴西-家宽-05
+  name: 🇧🇷 巴西-家宽-07
   port: 11371
   server: 151.244.213.24
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 新加坡-家宽-03
+  port: 1270
+  server: 91.124.168.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇸🇬 新加坡-家宽-04
+  server: 91.124.168.15
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 新加坡-家宽-05
+  port: 11371
+  server: 91.124.168.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇸🇬 新加坡-家宽-06
+  server: 91.124.168.16
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 新加坡-家宽-07
+  port: 1270
+  server: 91.124.168.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇳🇱 荷兰-家宽-01
+  server: foriran.captain-na.com
+  port: 49448
+  type: vless
+  uuid: 0aee6f21-b9cc-47e4-a447-c83d0976d57c
+  tls: true
+  reality-opts:
+    public-key: NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY
+    short-id: 896ca4
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /
+    headers:
+      Host:
+      - www.cloudflare.com
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇩🇪 德国-家宽-01
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  server: de-tube-03.wl-hub.stre4m.net
+  servername: mother-earth.fyi
+  tls: true
+  type: vless
+  uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
+  x-toolall-mihomo: true
+- name: 🇧🇷 巴西-家宽-08
+  server: 151.244.213.43
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇧🇷 巴西-家宽-09
+  network: tcp
+  packet-encoding: xudp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 151.244.213.61
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  x-toolall-mihomo: true
+- name: 🇧🇷 巴西-家宽-10
+  server: 151.244.213.25
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  udp: true
+- name: 🇧🇷 巴西-家宽-11
+  server: 151.244.213.6
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: 🇧🇷 巴西-家宽-12
+  server: 151.244.213.53
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇧🇷 巴西-家宽-13
+  port: 11371
+  server: 151.244.213.33
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇧🇷 巴西-家宽-14
+  port: 11371
+  server: 151.244.213.60
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -386,7 +616,55 @@ proxies:
     path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
 - alterId: 0
   cipher: auto
-  name: 🇺🇸 美国-家宽-09
+  name: 🇧🇷 巴西-家宽-15
+  port: 1270
+  server: 151.244.213.26
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: '0'
+  cipher: auto
+  name: 🇧🇷 巴西-家宽-16
+  network: tcp
+  port: 1270
+  server: 151.244.213.62
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇹🇭 泰国-家宽-01
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
+    short-id: a6d88500078b6e0e
+  server: 119.59.98.52
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
+  x-toolall-mihomo: true
+- name: 🇧🇷 巴西-家宽-17
+  server: 151.244.213.35
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国-家宽-10
   port: 11371
   server: 82.110.49.15
   servername: xmfhlpy.com
@@ -403,7 +681,7 @@ proxies:
   type: ss
 - alterId: 0
   cipher: auto
-  name: 🇺🇸 美国-家宽-10
+  name: 🇺🇸 美国-家宽-11
   port: 1270
   server: 82.110.49.17
   servername: xmfhlpy.com
@@ -412,7 +690,7 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇩🇪 德国-家宽-01
+- name: 🇩🇪 德国-家宽-02
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
@@ -423,7 +701,7 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: '20'
-  name: 🇺🇸 美国-家宽-11
+  name: 🇺🇸 美国-家宽-12
   port: 35678
   server: 204.202.24.22
   skip-cert-verify: true
@@ -434,7 +712,7 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: '20'
-  name: 🇺🇸 美国-家宽-12
+  name: 🇺🇸 美国-家宽-13
   port: 35678
   server: 204.202.24.21
   skip-cert-verify: true
@@ -453,7 +731,7 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: '100'
-  name: 🇺🇸 美国-家宽-13
+  name: 🇺🇸 美国-家宽-14
   password: dongtaiwang.com
   port: 35678
   server: 204.202.24.20
