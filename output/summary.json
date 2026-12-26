@@ -1,41 +1,41 @@
 {
- "updated": "2026-12-26 20:11:13 UTC",
- "total": 491,
- "home": 71,
- "dc": 420,
+ "updated": "2026-12-26 21:24:29 UTC",
+ "total": 500,
+ "home": 76,
+ "dc": 424,
  "stable": 0,
  "stable_home": 0,
  "exit_unknown": 0,
  "countries": {
   "US": {
    "name": "美国",
-   "total": 288,
-   "home": 14,
-   "dc": 274
+   "total": 301,
+   "home": 15,
+   "dc": 286
   },
   "CA": {
    "name": "加拿大",
-   "total": 62,
+   "total": 61,
    "home": 0,
-   "dc": 62
+   "dc": 61
   },
   "GB": {
    "name": "英国",
-   "total": 35,
+   "total": 39,
    "home": 15,
-   "dc": 20
-  },
-  "DE": {
-   "name": "德意志联邦共和国",
-   "total": 33,
-   "home": 2,
-   "dc": 31
+   "dc": 24
   },
   "BR": {
    "name": "巴西",
-   "total": 17,
-   "home": 17,
+   "total": 19,
+   "home": 19,
    "dc": 0
+  },
+  "DE": {
+   "name": "德国",
+   "total": 17,
+   "home": 3,
+   "dc": 14
   },
   "MX": {
    "name": "墨西哥",
@@ -49,11 +49,11 @@
    "home": 1,
    "dc": 9
   },
-  "CH": {
-   "name": "瑞士",
-   "total": 8,
+  "FR": {
+   "name": "法国",
+   "total": 9,
    "home": 0,
-   "dc": 8
+   "dc": 9
   },
   "SG": {
    "name": "新加坡",
@@ -61,11 +61,29 @@
    "home": 7,
    "dc": 0
   },
+  "CH": {
+   "name": "瑞士",
+   "total": 6,
+   "home": 0,
+   "dc": 6
+  },
   "IT": {
    "name": "意大利",
    "total": 3,
    "home": 0,
    "dc": 3
+  },
+  "SE": {
+   "name": "瑞典",
+   "total": 3,
+   "home": 0,
+   "dc": 3
+  },
+  "PL": {
+   "name": "波兰",
+   "total": 2,
+   "home": 0,
+   "dc": 2
   },
   "MD": {
    "name": "摩尔多瓦",
@@ -73,32 +91,14 @@
    "home": 0,
    "dc": 2
   },
-  "IE": {
-   "name": "爱尔兰",
+  "TR": {
+   "name": "土耳其",
    "total": 2,
-   "home": 0,
-   "dc": 2
+   "home": 2,
+   "dc": 0
   },
-  "FR": {
-   "name": "法国",
-   "total": 2,
-   "home": 0,
-   "dc": 2
-  },
-  "IS": {
-   "name": "冰岛",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "EG": {
-   "name": "埃及",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "EE": {
-   "name": "爱沙尼亚",
+  "JP": {
+   "name": "日本",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -126,15 +126,9 @@
    "total": 1,
    "home": 1,
    "dc": 0
-  },
-  "TR": {
-   "name": "土耳其",
-   "total": 1,
-   "home": 1,
-   "dc": 0
   }
  },
- "last_daily": "2026-12-25 22:29:58 UTC",
+ "last_daily": "2026-12-26 21:24:29 UTC",
  "last_hourly": "2026-12-26 20:11:13 UTC",
  "stable_rule": {
   "min_hours": 48,
