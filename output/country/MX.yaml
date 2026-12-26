@@ -6,11 +6,18 @@ proxies:
   server: 151.242.20.36
   type: ss
 - cipher: aes-256-gcm
-  name: 🇲🇽 墨西哥-家宽-02
+  name: 🇲🇽 墨西哥-机房-01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.242.20.27
+  server: 178.93.231.9
   type: ss
+  udp: true
+- name: 🇲🇽 墨西哥-家宽-02
+  server: 151.242.20.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - cipher: aes-256-gcm
   name: 🇲🇽 墨西哥-家宽-03
@@ -19,58 +26,18 @@ proxies:
   server: 151.242.20.18
   type: ss
   udp: true
-- name: 🇲🇽 墨西哥-家宽-04
-  server: 151.242.20.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - cipher: aes-256-gcm
-  name: 🇲🇽 墨西哥-机房-01
+  name: 🇲🇽 墨西哥-家宽-04
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.93.231.9
+  server: 151.242.20.27
   type: ss
-  udp: true
-- name: 🇲🇽 墨西哥-家宽-05
-  server: 151.242.20.24
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: 🇲🇽 墨西哥-家宽-06
-  server: 151.242.20.17
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: 🇲🇽 墨西哥-家宽-07
-  server: 151.242.20.26
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  servername: xmfhlpy.com
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇲🇽 墨西哥-家宽-08
+  name: 🇲🇽 墨西哥-家宽-05
   port: 11371
-  server: 151.242.20.33
+  server: 151.242.20.15
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -90,27 +57,27 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇲🇽 墨西哥-家宽-09
-  port: 11371
-  server: 151.242.20.15
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇲🇽 墨西哥-机房-03
+  name: 🇲🇽 墨西哥-家宽-06
   port: 1270
-  server: 178.93.231.8
+  server: 151.242.20.8
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇲🇽 墨西哥-家宽-10
+- name: 🇲🇽 墨西哥-家宽-07
+  server: 151.242.20.17
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: 🇲🇽 墨西哥-家宽-08
   server: 151.242.20.7
   port: 52014
   type: vless
@@ -124,14 +91,47 @@ proxies:
   client-fingerprint: random
   network: tcp
   udp: true
+- name: 🇲🇽 墨西哥-家宽-09
+  server: 151.242.20.24
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
 - alterId: 0
   cipher: auto
-  name: 🇲🇽 墨西哥-家宽-11
+  name: 🇲🇽 墨西哥-机房-03
   port: 1270
-  server: 151.242.20.8
+  server: 178.93.231.8
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇲🇽 墨西哥-家宽-10
+  port: 11371
+  server: 151.242.20.33
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇲🇽 墨西哥-家宽-11
+  server: 151.242.20.26
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  servername: xmfhlpy.com
+  udp: true
