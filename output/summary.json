@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25 22:29:59 UTC",
- "total": 500,
- "home": 78,
+ "updated": "2026-12-26 01:17:30 UTC",
+ "total": 493,
+ "home": 71,
  "dc": 422,
  "stable": 0,
  "stable_home": 0,
@@ -61,26 +61,14 @@
    "home": 7,
    "dc": 0
   },
-  "TW": {
-   "name": "台湾",
-   "total": 4,
-   "home": 4,
-   "dc": 0
-  },
   "IT": {
    "name": "意大利",
    "total": 3,
    "home": 0,
    "dc": 3
   },
-  "HK": {
-   "name": "香港",
-   "total": 3,
-   "home": 3,
-   "dc": 0
-  },
-  "IE": {
-   "name": "爱尔兰",
+  "FR": {
+   "name": "法国",
    "total": 2,
    "home": 0,
    "dc": 2
@@ -91,20 +79,20 @@
    "home": 0,
    "dc": 2
   },
-  "FR": {
-   "name": "法国",
+  "IE": {
+   "name": "爱尔兰",
    "total": 2,
    "home": 0,
    "dc": 2
   },
-  "EG": {
-   "name": "埃及",
+  "EE": {
+   "name": "爱沙尼亚",
    "total": 1,
    "home": 0,
    "dc": 1
   },
-  "EE": {
-   "name": "爱沙尼亚",
+  "EG": {
+   "name": "埃及",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -127,14 +115,14 @@
    "home": 1,
    "dc": 0
   },
-  "TH": {
-   "name": "泰国",
+  "VN": {
+   "name": "越南",
    "total": 1,
    "home": 1,
    "dc": 0
   },
-  "VN": {
-   "name": "越南",
+  "TH": {
+   "name": "泰国",
    "total": 1,
    "home": 1,
    "dc": 0
@@ -147,7 +135,7 @@
   }
  },
  "last_daily": "2026-12-25 22:29:58 UTC",
- "last_hourly": "2026-12-25 20:37:04 UTC",
+ "last_hourly": "2026-12-26 01:17:29 UTC",
  "stable_rule": {
   "min_hours": 48,
   "checks": 48,
