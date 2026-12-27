@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-27 18:55:41 UTC",
+ "updated": "2026-12-27 21:54:18 UTC",
  "total": 500,
- "home": 76,
- "dc": 424,
+ "home": 84,
+ "dc": 416,
  "stable": 0,
  "stable_home": 0,
  "exit_unknown": 0,
  "countries": {
   "US": {
    "name": "美国",
-   "total": 301,
+   "total": 318,
    "home": 15,
-   "dc": 286
+   "dc": 303
   },
   "CA": {
    "name": "加拿大",
@@ -21,21 +21,21 @@
   },
   "GB": {
    "name": "英国",
-   "total": 39,
+   "total": 36,
    "home": 15,
-   "dc": 24
+   "dc": 21
   },
   "BR": {
    "name": "巴西",
-   "total": 19,
-   "home": 19,
+   "total": 24,
+   "home": 24,
    "dc": 0
   },
   "DE": {
    "name": "德国",
-   "total": 17,
+   "total": 22,
    "home": 3,
-   "dc": 14
+   "dc": 19
   },
   "MX": {
    "name": "墨西哥",
@@ -43,50 +43,26 @@
    "home": 11,
    "dc": 3
   },
-  "NL": {
-   "name": "荷兰",
-   "total": 10,
-   "home": 1,
-   "dc": 9
-  },
-  "FR": {
-   "name": "法国",
-   "total": 9,
-   "home": 0,
-   "dc": 9
-  },
   "SG": {
    "name": "新加坡",
    "total": 7,
    "home": 7,
    "dc": 0
   },
-  "CH": {
-   "name": "瑞士",
-   "total": 6,
-   "home": 0,
-   "dc": 6
-  },
-  "IT": {
-   "name": "意大利",
-   "total": 3,
-   "home": 0,
+  "NL": {
+   "name": "荷兰",
+   "total": 4,
+   "home": 1,
    "dc": 3
   },
-  "SE": {
-   "name": "瑞典",
+  "HK": {
+   "name": "香港",
    "total": 3,
-   "home": 0,
-   "dc": 3
+   "home": 3,
+   "dc": 0
   },
   "MD": {
    "name": "摩尔多瓦",
-   "total": 2,
-   "home": 0,
-   "dc": 2
-  },
-  "PL": {
-   "name": "波兰",
    "total": 2,
    "home": 0,
    "dc": 2
@@ -97,8 +73,26 @@
    "home": 2,
    "dc": 0
   },
-  "BE": {
-   "name": "比利时",
+  "KZ": {
+   "name": "哈萨克斯坦",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "AU": {
+   "name": "澳大利亚",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "IS": {
+   "name": "冰岛",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "EE": {
+   "name": "爱沙尼亚",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -120,15 +114,9 @@
    "total": 1,
    "home": 1,
    "dc": 0
-  },
-  "JP": {
-   "name": "日本",
-   "total": 1,
-   "home": 0,
-   "dc": 1
   }
  },
- "last_daily": "2026-12-26 21:24:29 UTC",
+ "last_daily": "2026-12-27 21:54:18 UTC",
  "last_hourly": "2026-12-27 18:55:41 UTC",
  "stable_rule": {
   "min_hours": 48,
