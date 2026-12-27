@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 13:31:18 UTC",
+ "updated": "2026-12-27 18:55:41 UTC",
  "total": 500,
  "home": 76,
  "dc": 424,
@@ -109,12 +109,6 @@
    "home": 1,
    "dc": 0
   },
-  "JP": {
-   "name": "日本",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
   "VN": {
    "name": "越南",
    "total": 1,
@@ -126,10 +120,16 @@
    "total": 1,
    "home": 1,
    "dc": 0
+  },
+  "JP": {
+   "name": "日本",
+   "total": 1,
+   "home": 0,
+   "dc": 1
   }
  },
  "last_daily": "2026-12-26 21:24:29 UTC",
- "last_hourly": "2026-12-27 13:31:18 UTC",
+ "last_hourly": "2026-12-27 18:55:41 UTC",
  "stable_rule": {
   "min_hours": 48,
   "checks": 48,
