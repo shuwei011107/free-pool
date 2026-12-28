@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-28 02:54:16 UTC",
- "total": 493,
+ "updated": "2026-12-28 11:46:18 UTC",
+ "total": 492,
  "home": 81,
- "dc": 412,
+ "dc": 411,
  "stable": 46,
  "stable_home": 1,
  "exit_unknown": 0,
  "countries": {
   "US": {
    "name": "美国",
-   "total": 315,
+   "total": 314,
    "home": 15,
-   "dc": 300
+   "dc": 299
   },
   "CA": {
    "name": "加拿大",
@@ -91,8 +91,8 @@
    "home": 0,
    "dc": 1
   },
-  "TH": {
-   "name": "泰国",
+  "VN": {
+   "name": "越南",
    "total": 1,
    "home": 1,
    "dc": 0
@@ -103,15 +103,15 @@
    "home": 0,
    "dc": 1
   },
-  "VN": {
-   "name": "越南",
+  "TH": {
+   "name": "泰国",
    "total": 1,
    "home": 1,
    "dc": 0
   }
  },
  "last_daily": "2026-12-27 21:54:18 UTC",
- "last_hourly": "2026-12-28 02:54:16 UTC",
+ "last_hourly": "2026-12-28 11:46:18 UTC",
  "stable_rule": {
   "min_hours": 48,
   "checks": 48,

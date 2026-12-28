@@ -1,47 +1,47 @@
 proxies:
-- name: 稳定|🇺🇸 美国-机房-36
+- name: 稳定|🇺🇸 美国-机房-95
   server: 38.68.134.29
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 稳定|🇺🇸 美国-机房-95
+- name: 稳定|🇺🇸 美国-机房-72
   server: 216.122.186.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: 稳定|🇺🇸 美国-机房-30
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.88.62.69
-  type: ss
-- name: 稳定|🇺🇸 美国-机房-89
+- name: 稳定|🇺🇸 美国-机房-82
   server: 38.121.43.181
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 稳定|🇺🇸 美国-机房-82
+- cipher: aes-256-gcm
+  name: 稳定|🇺🇸 美国-机房-71
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.88.62.69
+  type: ss
+- name: 稳定|🇺🇸 美国-机房-76
   server: 68.67.199.108
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 稳定|🇺🇸 美国-机房-111
+- name: 稳定|🇺🇸 美国-机房-102
   server: 172.111.36.189
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
-  name: 稳定|🇺🇸 美国-机房-112
+  name: 稳定|🇺🇸 美国-机房-117
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 92.113.194.9
   type: ss
-- name: 稳定|🇺🇸 美国-机房-65
+- name: 稳定|🇺🇸 美国-机房-147
   server: 173.232.182.168
   port: 11371
   type: vmess
@@ -51,7 +51,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 稳定|🇺🇸 美国-机房-54
+- cipher: aes-256-gcm
+  name: 稳定|🇺🇸 美国-家宽-01
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 142.214.215.218
+  type: ss
+- name: 稳定|🇺🇸 美国-机房-138
   server: 173.232.182.123
   port: 11371
   type: vmess
@@ -61,31 +67,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  name: 稳定|🇺🇸 美国-家宽-02
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 稳定|🇺🇸 美国-机房-121
+  server: 199.189.85.67
   port: 19999
-  server: 142.214.215.218
   type: ss
-- name: 稳定|🇺🇸 美国-机房-38
-  server: 185.242.5.218
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
-  name: 稳定|🇺🇸 美国-机房-13
+  name: 稳定|🇺🇸 美国-机房-238
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 176.116.34.18
   type: ss
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 稳定|🇺🇸 美国-机房-32
+  name: 稳定|🇺🇸 美国-机房-270
   network: tcp
   port: 443
   reality-opts:
@@ -97,20 +93,14 @@ proxies:
   type: vless
   uuid: 052ff513-0ecd-42cd-b724-190fb42c67b4
   x-toolall-mihomo: true
-- name: 稳定|🇺🇸 美国-机房-96
-  server: 199.189.85.67
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
-  name: 稳定|🇺🇸 美国-机房-40
+  name: 稳定|🇺🇸 美国-机房-209
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 67.220.70.102
   type: ss
-- name: 稳定|🇺🇸 美国-机房-35
-  server: 45.43.206.35
+- name: 稳定|🇺🇸 美国-机房-221
+  server: 185.242.5.218
   port: 1270
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -120,20 +110,30 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - cipher: aes-256-gcm
-  name: 稳定|🇺🇸 美国-机房-159
+  name: 稳定|🇺🇸 美国-机房-54
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 176.116.32.18
   type: ss
 - cipher: aes-256-gcm
-  name: 稳定|🇺🇸 美国-机房-151
+  name: 稳定|🇺🇸 美国-机房-78
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.108.41.71
   type: ss
+- name: 稳定|🇺🇸 美国-机房-257
+  server: 45.43.206.35
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - alterId: 0
   cipher: auto
-  name: 稳定|🇺🇸 美国-机房-210
+  name: 稳定|🇺🇸 美国-机房-193
   port: 1270
   server: 92.113.194.8
   servername: xmfhlpy.com
@@ -141,7 +141,7 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 稳定|🇺🇸 美国-机房-74
+- name: 稳定|🇺🇸 美国-机房-203
   server: 66.163.114.236
   port: 19999
   type: ss
@@ -149,20 +149,7 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - alterId: 0
   cipher: auto
-  name: 稳定|🇨🇦 加拿大-机房-28
-  network: raw
-  port: 11371
-  server: 178.93.212.96
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1209
-- alterId: 0
-  cipher: auto
-  name: 稳定|🇨🇦 加拿大-机房-31
+  name: 稳定|🇨🇦 加拿大-机房-38
   network: tcp
   port: 11371
   server: 178.93.212.78
@@ -175,7 +162,7 @@ proxies:
   delay: 1829
 - alterId: 0
   cipher: auto
-  name: 稳定|🇨🇦 加拿大-机房-33
+  name: 稳定|🇨🇦 加拿大-机房-56
   network: tcp
   port: 1270
   server: 178.93.212.98
@@ -188,30 +175,33 @@ proxies:
   delay: 892
 - alterId: 0
   cipher: auto
-  name: 稳定|🇨🇦 加拿大-机房-45
-  network: raw
+  name: 稳定|🇨🇦 加拿大-机房-40
+  network: tcp
   port: 11371
-  server: 178.93.212.222
+  server: 178.93.212.159
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1478
-- name: 稳定|🇨🇦 加拿大-机房-39
-  server: 178.93.212.141
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
+  delay: 2920
 - alterId: 0
   cipher: auto
-  name: 稳定|🇨🇦 加拿大-机房-40
+  name: 稳定|🇨🇦 加拿大-机房-52
+  network: raw
+  port: 11371
+  server: 178.93.212.96
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  delay: 1209
+- alterId: 0
+  cipher: auto
+  name: 稳定|🇨🇦 加拿大-机房-59
   network: raw
   port: 1270
   server: 178.93.212.143
@@ -224,17 +214,17 @@ proxies:
   delay: 1135
 - alterId: 0
   cipher: auto
-  name: 稳定|🇨🇦 加拿大-机房-56
-  network: tcp
+  name: 稳定|🇨🇦 加拿大-机房-37
+  network: raw
   port: 11371
-  server: 178.93.212.159
+  server: 178.93.212.222
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 2920
+  delay: 1478
 - alterId: 0
   cipher: auto
   name: 稳定|🇨🇦 加拿大-机房-55
@@ -248,9 +238,45 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   delay: 2210
+- name: 稳定|🇨🇦 加拿大-机房-43
+  server: 178.93.212.141
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - alterId: 0
   cipher: auto
-  name: 稳定|🇨🇦 加拿大-机房-51
+  name: 稳定|🇨🇦 加拿大-机房-31
+  network: tcp
+  port: 11371
+  server: 178.93.212.195
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  delay: 1492
+- alterId: 0
+  cipher: auto
+  name: 稳定|🇨🇦 加拿大-机房-25
+  network: tcp
+  port: 1270
+  server: 178.93.212.116
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  delay: 1828
+- alterId: 0
+  cipher: auto
+  name: 稳定|🇨🇦 加拿大-机房-58
   network: tcp
   port: 11371
   server: 178.93.212.24
@@ -264,55 +290,6 @@ proxies:
 - alterId: 0
   cipher: auto
   name: 稳定|🇨🇦 加拿大-机房-57
-  network: tcp
-  port: 11371
-  server: 178.93.212.195
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1492
-- alterId: 0
-  cipher: auto
-  name: 稳定|🇨🇦 加拿大-机房-44
-  network: tcp
-  port: 1270
-  server: 178.93.212.116
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1828
-- alterId: 0
-  cipher: auto
-  name: 稳定|🇺🇸 美国-机房-200
-  port: 1270
-  server: 157.254.251.17
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 稳定|🇨🇦 加拿大-机房-35
-  network: tcp
-  port: 1270
-  server: 178.93.212.161
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 885
-- alterId: 0
-  cipher: auto
-  name: 稳定|🇨🇦 加拿大-机房-41
   network: raw
   port: 11371
   server: 178.93.212.132
@@ -325,7 +302,43 @@ proxies:
   delay: 1833
 - alterId: 0
   cipher: auto
-  name: 稳定|🇨🇦 加拿大-机房-26
+  name: 稳定|🇺🇸 美国-机房-173
+  port: 1270
+  server: 157.254.251.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 稳定|🇨🇦 加拿大-机房-36
+  network: tcp
+  port: 1270
+  server: 178.93.212.161
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  delay: 885
+- alterId: 0
+  cipher: auto
+  name: 稳定|🇨🇦 加拿大-机房-39
+  network: raw
+  port: 1270
+  server: 178.93.212.80
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  delay: 2163
+- alterId: 0
+  cipher: auto
+  name: 稳定|🇨🇦 加拿大-机房-41
   network: tcp
   port: 11371
   server: 178.93.212.231
@@ -338,7 +351,7 @@ proxies:
   delay: 824
 - alterId: 0
   cipher: auto
-  name: 稳定|🇺🇸 美国-机房-149
+  name: 稳定|🇺🇸 美国-机房-265
   port: 11371
   server: 185.215.133.15
   servername: xmfhlpy.com
@@ -346,7 +359,7 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 稳定|🇺🇸 美国-机房-160
+- name: 稳定|🇺🇸 美国-机房-249
   server: 139.64.165.146
   port: 1270
   type: vmess
@@ -356,47 +369,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  name: 稳定|🇺🇸 美国-机房-239
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.116.172.18
-  type: ss
-- name: 稳定|🇺🇸 美国-机房-238
+- name: 稳定|🇺🇸 美国-机房-67
   server: 152.233.17.98
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- alterId: 0
-  cipher: auto
-  name: 稳定|🇨🇦 加拿大-机房-58
-  network: raw
-  port: 1270
-  server: 178.93.212.80
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 2163
-- name: 稳定|🇺🇸 美国-机房-213
-  server: 152.233.17.88
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
+- cipher: aes-256-gcm
+  name: 稳定|🇺🇸 美国-机房-197
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 稳定|🇺🇸 美国-机房-265
-  server: 178.83.96.15
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
+  port: 19999
+  server: 185.116.172.18
+  type: ss
 - alterId: 0
   cipher: auto
   name: 稳定|🇨🇦 加拿大-机房-32
@@ -410,7 +394,23 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   delay: 2644
-- name: 稳定|🇬🇧 英国-机房-14
+- name: 稳定|🇺🇸 美国-机房-53
+  server: 152.233.17.88
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 稳定|🇺🇸 美国-机房-250
+  server: 178.83.96.15
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 稳定|🇬🇧 英国-机房-12
   port: 4443
   server: 57.129.131.200
   tls: false
@@ -423,7 +423,7 @@ proxies:
   server: 158.173.196.73
   type: ss
 - cipher: aes-256-gcm
-  name: 稳定|🇩🇪 德意志联邦共和国-机房-03
+  name: 稳定|🇩🇪 德意志联邦共和国-机房-07
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.176.204.18
