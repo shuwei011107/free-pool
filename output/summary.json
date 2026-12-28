@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-28 11:46:18 UTC",
+ "updated": "2026-12-28 22:37:35 UTC",
  "total": 492,
  "home": 81,
  "dc": 411,
- "stable": 46,
+ "stable": 64,
  "stable_home": 1,
  "exit_unknown": 0,
  "countries": {
@@ -79,14 +79,14 @@
    "home": 0,
    "dc": 1
   },
-  "KZ": {
-   "name": "哈萨克斯坦",
+  "IS": {
+   "name": "冰岛",
    "total": 1,
    "home": 0,
    "dc": 1
   },
-  "IS": {
-   "name": "冰岛",
+  "KZ": {
+   "name": "哈萨克斯坦",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -97,21 +97,21 @@
    "home": 1,
    "dc": 0
   },
-  "AU": {
-   "name": "澳大利亚",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
   "TH": {
    "name": "泰国",
    "total": 1,
    "home": 1,
    "dc": 0
+  },
+  "AU": {
+   "name": "澳大利亚",
+   "total": 1,
+   "home": 0,
+   "dc": 1
   }
  },
  "last_daily": "2026-12-27 21:54:18 UTC",
- "last_hourly": "2026-12-28 11:46:18 UTC",
+ "last_hourly": "2026-12-28 22:37:34 UTC",
  "stable_rule": {
   "min_hours": 48,
   "checks": 48,

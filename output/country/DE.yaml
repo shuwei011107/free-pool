@@ -3,33 +3,34 @@ proxies:
   name: 🇩🇪 德国-机房-01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.242.31.108
+  server: 64.204.147.90
   type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: 🇩🇪 德国-机房-02
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.117
-  type: ss
-- name: 🇩🇪 德国-机房-03
-  server: 151.242.31.144
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-04
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.54
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-05
+  name: 🇩🇪 德国-机房-03
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.242.31.90
+  server: 151.242.31.117
   type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-04
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.99
+  type: ss
+- name: 🇩🇪 德国-机房-05
+  server: 151.242.31.144
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
   name: 🇩🇪 德国-机房-06
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -40,19 +41,31 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇩🇪 德意志联邦共和国-机房-07
+  name: 🇩🇪 德国-机房-07
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 185.176.204.18
+  server: 64.204.147.216
   type: ss
-- name: 🇩🇪 德国-机房-08
-  server: 151.242.31.180
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 德国-机房-09
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-08
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.189
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-09
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.135
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-10
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.90
+  type: ss
+- name: 🇩🇪 德国-机房-11
   server: 64.204.147.81
   type: ss
   country: 🇺🇸US
@@ -61,60 +74,47 @@ proxies:
   cipher: aes-256-gcm
   delay: 586
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-10
+  name: 🇩🇪 德意志联邦共和国-机房-12
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.62.18
+  server: 185.176.204.18
   type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-11
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国-机房-13
+  server: 151.242.31.180
   port: 19999
-  server: 64.204.147.90
   type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-12
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.189
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-13
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.135
-  type: ss
 - cipher: aes-256-gcm
   name: 🇩🇪 德国-机房-14
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.242.31.99
+  server: 64.204.147.234
   type: ss
 - cipher: aes-256-gcm
   name: 🇩🇪 德国-机房-15
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.62.54
+  server: 151.242.31.108
   type: ss
 - cipher: aes-256-gcm
   name: 🇩🇪 德国-机房-16
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 95.177.109.35
+  server: 82.153.62.54
   type: ss
 - cipher: aes-256-gcm
   name: 🇩🇪 德国-机房-17
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 64.204.147.216
+  server: 82.153.62.18
   type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: 🇩🇪 德国-机房-18
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 64.204.147.234
+  server: 95.177.109.35
   type: ss
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
