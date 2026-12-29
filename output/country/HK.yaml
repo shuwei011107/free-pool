@@ -17,21 +17,7 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  name: 🇭🇰 香港-家宽-03
-  network: ws
-  port: 48826
-  server: 202.85.53.7
-  servername: 202.85.53.7
-  tls: false
-  type: vless
-  udp: true
-  uuid: c190fa36-269d-4de8-9a34-79125242f061
-  ws-opts:
-    headers:
-      Host: 202.85.53.7
-    path: /?ed=2560
-- name: 🇭🇰 香港-家宽-04
+- name: 🇭🇰 香港-家宽-03
   type: vmess
   network: ws
   server: 103.225.22.54
@@ -44,7 +30,35 @@ proxies:
     headers:
       Host: www.bing.com
     path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
-- name: 🇭🇰 香港-家宽-05
+- client-fingerprint: chrome
+  name: 🇭🇰 香港-家宽-04
+  network: ws
+  port: 48826
+  server: 202.85.53.7
+  servername: 202.85.53.7
+  tls: false
+  type: vless
+  udp: true
+  uuid: c190fa36-269d-4de8-9a34-79125242f061
+  ws-opts:
+    headers:
+      Host: 202.85.53.7
+    path: /?ed=2560
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇭🇰 香港-家宽-05
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: zyEPy9K43T5moVytmxh3ecUXkfZ9tEmM6xNEMMPe8XQ
+    short-id: 3f5079f57e81ab41
+  server: 213.110.70.181
+  servername: addons.mozilla.org
+  tls: true
+  type: vless
+  uuid: a43d2226-c682-4bd5-a23b-45af981ee9d4
+  x-toolall-mihomo: true
+- name: 🇭🇰 香港-家宽-06
   server: 103.238.227.211
   port: 21002
   type: vless
@@ -57,17 +71,3 @@ proxies:
   client-fingerprint: random
   network: tcp
   udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇭🇰 香港-家宽-06
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: zyEPy9K43T5moVytmxh3ecUXkfZ9tEmM6xNEMMPe8XQ
-    short-id: 3f5079f57e81ab41
-  server: 213.110.70.181
-  servername: addons.mozilla.org
-  tls: true
-  type: vless
-  uuid: a43d2226-c682-4bd5-a23b-45af981ee9d4
-  x-toolall-mihomo: true
