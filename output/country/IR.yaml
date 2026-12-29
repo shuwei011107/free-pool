@@ -1,0 +1,14 @@
+proxies:
+- client-fingerprint: ios
+  name: 🇮🇷 伊朗-家宽-01
+  network: tcp
+  port: 443
+  server: v5p.sabermusic.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
+  ws-opts:
+    headers:
+      Host: v5p.sabermusic.ir
+    path: /

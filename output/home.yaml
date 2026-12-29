@@ -230,6 +230,16 @@ proxies:
   client-fingerprint: random
   network: tcp
   udp: true
+- name: 🇬🇧 英国-家宽-10
+  type: vmess
+  network: tcp
+  server: 87.82.61.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
 - alterId: 0
   cipher: auto
   name: 🇭🇰 香港-家宽-02
@@ -241,6 +251,16 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇬🇧 英国-家宽-11
+  type: vmess
+  network: tcp
+  server: 87.82.61.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
 - alpn:
   - http/1.1
   client-fingerprint: chrome
@@ -256,6 +276,41 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
     path: /
+- name: 🇫🇷 法国-家宽-01
+  password: eb2c21bf-ac84-442e-8869-c0f208ef9a4c
+  port: 8443
+  server: 135.126.18.11
+  sni: fr.static-s3.org
+  type: hysteria2
+  x-toolall-mihomo: true
+- cipher: aes-256-gcm
+  name: 🇧🇷 巴西-家宽-01
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.244.213.63
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇧🇷 巴西-家宽-02
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.244.213.18
+  type: ss
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇩🇪 德国-家宽-01
+  server: de2.lalibobi.online
+  port: 443
+  type: vless
+  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
+    short-id: 569eb4ca6edbd45f
+  servername: rheinmode.rtxownerez.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
 - cipher: aes-256-gcm
   name: 🇸🇬 新加坡-家宽-01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -277,9 +332,44 @@ proxies:
   server: 188.221.171.18
   type: ss
   udp: true
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇧🇾 白俄罗斯-家宽-01
+  network: xhttp
+  port: 443
+  server: 134.17.14.124
+  servername: byw-2.avito.business
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8d562809-fcba-4612-a8bb-e5e008c36112
+  xhttp-opts:
+    mode: stream-one
+    path: /api/v2/upload/8a3f1c5be24d2854
+    reuse-settings:
+      h-keep-alive-period: 45
+      h-max-request-times: 1200-1800
+      h-max-reusable-secs: 3600-6000
+      max-connections: '2'
+  xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 英国-家宽-10
+  name: 🇧🇷 巴西-家宽-03
+  port: 11371
+  server: 151.244.213.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  x-toolall-mihomo: true
+- alterId: 0
+  cipher: auto
+  name: 🇬🇧 英国-家宽-12
   port: 11371
   server: 87.82.61.78
   servername: xmfhlpy.com
@@ -301,7 +391,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 英国-家宽-11
+  name: 🇬🇧 英国-家宽-13
   port: 11371
   server: 87.82.61.69
   servername: xmfhlpy.com
@@ -322,7 +412,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 英国-家宽-12
+  name: 🇬🇧 英国-家宽-14
   port: 1270
   server: 87.82.61.35
   servername: xmfhlpy.com
@@ -331,14 +421,14 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇧🇷 巴西-家宽-01
+- name: 🇧🇷 巴西-家宽-04
   server: 151.244.213.36
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇷 巴西-家宽-02
+- name: 🇧🇷 巴西-家宽-05
   server: 151.244.213.45
   port: 19999
   type: ss
@@ -347,7 +437,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 英国-家宽-13
+  name: 🇬🇧 英国-家宽-15
   port: 11371
   server: 87.82.61.87
   servername: xmfhlpy.com
@@ -356,7 +446,7 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇬🇧 英国-家宽-14
+- name: 🇬🇧 英国-家宽-16
   type: vmess
   network: tcp
   server: 87.82.61.125
@@ -367,7 +457,7 @@ proxies:
   alterId: 0
   cipher: auto
 - cipher: aes-256-gcm
-  name: 🇧🇷 巴西-家宽-03
+  name: 🇧🇷 巴西-家宽-06
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.244.213.9
@@ -396,7 +486,7 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇧🇷 巴西-家宽-04
+  name: 🇧🇷 巴西-家宽-07
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.244.213.27
@@ -469,15 +559,42 @@ proxies:
   servername: xmfhlpy.com
   udp: true
 - cipher: aes-256-gcm
-  name: 🇧🇷 巴西-家宽-05
+  name: 🇧🇷 巴西-家宽-08
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.244.213.54
   type: ss
   udp: true
+- client-fingerprint: chrome
+  name: 🇭🇰 香港-家宽-03
+  network: ws
+  port: 48826
+  server: 202.85.53.7
+  servername: 202.85.53.7
+  tls: false
+  type: vless
+  udp: true
+  uuid: c190fa36-269d-4de8-9a34-79125242f061
+  ws-opts:
+    headers:
+      Host: 202.85.53.7
+    path: /?ed=2560
+- name: 🇯🇵 日本-家宽-01
+  type: vmess
+  network: ws
+  server: 126.25.69.241
+  port: 2082
+  uuid: 3b819471-cb38-41a8-ad11-81325bc16ee3
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: www.bing.com
+    path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇩🇪 德国-家宽-01
+  name: 🇩🇪 德国-家宽-02
   network: tcp
   port: 443
   reality-opts:
@@ -488,7 +605,7 @@ proxies:
   type: vless
   uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
   x-toolall-mihomo: true
-- name: 🇧🇷 巴西-家宽-06
+- name: 🇧🇷 巴西-家宽-09
   server: 151.244.213.6
   port: 11371
   type: vmess
@@ -501,7 +618,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇧🇷 巴西-家宽-07
+  name: 🇧🇷 巴西-家宽-10
   port: 11371
   server: 151.244.213.42
   servername: xmfhlpy.com
@@ -518,7 +635,7 @@ proxies:
   type: ss
 - alterId: 0
   cipher: auto
-  name: 🇧🇷 巴西-家宽-08
+  name: 🇧🇷 巴西-家宽-11
   port: 11371
   server: 151.244.213.33
   servername: xmfhlpy.com
@@ -527,9 +644,23 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇳🇱 荷兰-家宽-01
+  network: tcp
+  port: 2095
+  reality-opts:
+    public-key: rK1-GO3M7h-87QfV7vTL8RrlyAH9YJbYQgAx-czi-gs
+    short-id: 4cc13b9ea2272f0e
+  server: 201.58.153.66
+  servername: igra.njservice.ru
+  tls: true
+  type: vless
+  uuid: 62042f4d-edda-48f7-9988-6e4e99c2ee2b
+  x-toolall-mihomo: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇧🇷 巴西-家宽-09
+  name: 🇧🇷 巴西-家宽-12
   network: tcp
   packet-encoding: xudp
   port: 52014
@@ -542,7 +673,7 @@ proxies:
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   x-toolall-mihomo: true
-- name: 🇧🇷 巴西-家宽-10
+- name: 🇧🇷 巴西-家宽-13
   server: 151.244.213.53
   port: 1270
   type: vmess
@@ -553,7 +684,7 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: 🇧🇷 巴西-家宽-11
+- name: 🇧🇷 巴西-家宽-14
   server: 151.244.213.8
   port: 1270
   type: vmess
@@ -566,7 +697,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇧🇷 巴西-家宽-12
+  name: 🇧🇷 巴西-家宽-15
   port: 11371
   server: 151.244.213.51
   servername: xmfhlpy.com
@@ -577,7 +708,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇧🇷 巴西-家宽-13
+  name: 🇧🇷 巴西-家宽-16
   port: 11371
   server: 151.244.213.60
   servername: xmfhlpy.com
@@ -586,7 +717,21 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇧🇷 巴西-家宽-14
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇵🇱 波兰-家宽-01-移动
+  network: tcp
+  port: 8080
+  reality-opts:
+    public-key: rK1-GO3M7h-87QfV7vTL8RrlyAH9YJbYQgAx-czi-gs
+    short-id: 4cc13b9ea2272f0e
+  server: 91.108.249.147
+  servername: igra.njservice.ru
+  tls: true
+  type: vless
+  uuid: 62042f4d-edda-48f7-9988-6e4e99c2ee2b
+  x-toolall-mihomo: true
+- name: 🇧🇷 巴西-家宽-17
   server: 151.244.213.17
   port: 1270
   type: vmess
@@ -599,7 +744,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇧🇷 巴西-家宽-15
+  name: 🇧🇷 巴西-家宽-18
   port: 1270
   server: 151.244.213.44
   servername: xmfhlpy.com
@@ -610,7 +755,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇧🇷 巴西-家宽-16
+  name: 🇧🇷 巴西-家宽-19
   port: 1270
   server: 151.244.213.26
   servername: xmfhlpy.com
@@ -619,7 +764,7 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇧🇷 巴西-家宽-17
+- name: 🇧🇷 巴西-家宽-20
   server: 151.244.213.43
   port: 52014
   type: vless
@@ -633,7 +778,7 @@ proxies:
   client-fingerprint: random
   network: tcp
   udp: true
-- name: 🇧🇷 巴西-家宽-18
+- name: 🇧🇷 巴西-家宽-21
   server: 151.244.213.7
   port: 52014
   type: vless
@@ -649,7 +794,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇧🇷 巴西-家宽-19
+  name: 🇧🇷 巴西-家宽-22
   port: 11371
   server: 151.244.213.24
   servername: xmfhlpy.com
@@ -658,7 +803,7 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇧🇷 巴西-家宽-20
+- name: 🇧🇷 巴西-家宽-23
   server: 151.244.213.34
   port: 52014
   type: vless
@@ -672,7 +817,7 @@ proxies:
   client-fingerprint: random
   network: tcp
   udp: true
-- name: 🇧🇷 巴西-家宽-21
+- name: 🇧🇷 巴西-家宽-24
   server: 151.244.213.35
   port: 1270
   type: vmess
@@ -683,7 +828,7 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: 🇧🇷 巴西-家宽-22
+- name: 🇧🇷 巴西-家宽-25
   server: 151.244.213.25
   port: 52014
   type: vless
@@ -736,7 +881,7 @@ proxies:
   type: hysteria
   up: '20'
   x-toolall-mihomo: true
-- name: 🇧🇷 巴西-家宽-23
+- name: 🇧🇷 巴西-家宽-26
   server: 151.244.213.52
   port: 52014
   type: vless
@@ -750,9 +895,22 @@ proxies:
   client-fingerprint: random
   network: tcp
   udp: true
+- name: 🇭🇰 香港-家宽-04
+  type: vmess
+  network: ws
+  server: 103.225.22.54
+  port: 56780
+  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: www.bing.com
+    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
 - alterId: '0'
   cipher: auto
-  name: 🇧🇷 巴西-家宽-24
+  name: 🇧🇷 巴西-家宽-27
   network: tcp
   port: 1270
   server: 151.244.213.62
@@ -763,7 +921,7 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- name: 🇭🇰 香港-家宽-03
+- name: 🇭🇰 香港-家宽-05
   server: 103.238.227.211
   port: 21002
   type: vless
@@ -787,13 +945,87 @@ proxies:
   type: hysteria
   up: '20'
   x-toolall-mihomo: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇷🇺 俄罗斯-家宽-01?
+  network: ws
+  port: 443
+  server: cdn.playremote.stream
+  servername: cdn.playremote.stream
+  tls: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  ws-opts:
+    headers:
+      Host: cdn.playremote.stream
+    path: /session-ws
+  x-toolall-mihomo: true
+- name: 🇫🇮 芬兰-家宽-01-移动
+  server: r9.pythonmakemigreat.wiki
+  port: 8443
+  type: vless
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  tls: true
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+  servername: stream.study.golangwikito.cfd
+  client-fingerprint: safari
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: stream.study.golangwikito.cfd
+    mode: packet-up
+    x-padding-bytes: 100-500
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇰🇿 哈萨克斯坦-家宽-01
+  network: tcp
+  port: 10443
+  reality-opts:
+    public-key: 3iQcZzGuajRuGh2aR9Px1mRUQ7jQ7PU_5e_gZOaK7kY
+    short-id: 34dcdcbf662be8f8
+  server: 5.180.20.205
+  servername: kz1.myspeedytest.org
+  tls: true
+  type: vless
+  uuid: be0b86c7-0784-4f34-8776-10f8410d9220
+  x-toolall-mihomo: true
+- name: 🇰🇿 哈萨克斯坦-家宽-02
+  type: vless
+  network: tcp
+  server: 5.180.52.135
+  port: 443
+  uuid: b7ee2aa5-f439-4de9-8cda-17bf5c01155d
+  servername: kz1.yndx-game.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
 - cipher: aes-256-gcm
   name: 🇺🇸 美国-家宽-15
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.175.145.172
   type: ss
-- name: 🇳🇱 荷兰-家宽-01
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇭🇰 香港-家宽-06
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: zyEPy9K43T5moVytmxh3ecUXkfZ9tEmM6xNEMMPe8XQ
+    short-id: 3f5079f57e81ab41
+  server: 213.110.70.181
+  servername: addons.mozilla.org
+  tls: true
+  type: vless
+  uuid: a43d2226-c682-4bd5-a23b-45af981ee9d4
+  x-toolall-mihomo: true
+- name: 🇳🇱 荷兰-家宽-02
   server: foriran.captain-na.com
   port: 49448
   type: vless
@@ -813,7 +1045,23 @@ proxies:
       Host:
       - www.cloudflare.com
   udp: true
-- name: 🇬🇧 英国-家宽-15
+- name: 🇷🇺 俄罗斯-家宽-02?
+  type: vless
+  network: ws
+  server: cdn.dobrotogether.fun
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  servername: cdn.dobrotogether.fun
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: cdn.dobrotogether.fun
+    path: /session-ws
+- name: 🇬🇧 英国-家宽-17
   server: 185.122.130.25
   port: 52014
   type: vless
@@ -827,6 +1075,19 @@ proxies:
   client-fingerprint: random
   network: tcp
   udp: true
+- client-fingerprint: ios
+  name: 🇮🇷 伊朗-家宽-01
+  network: tcp
+  port: 443
+  server: v5p.sabermusic.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
+  ws-opts:
+    headers:
+      Host: v5p.sabermusic.ir
+    path: /
 - name: 🇹🇷 土耳其-家宽-01-移动
   server: 164.5.225.111
   port: 443
