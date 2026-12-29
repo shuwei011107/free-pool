@@ -110,6 +110,17 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇲🇽 墨西哥-机房-03
+  server: 178.93.231.6
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  servername: xmfhlpy.com
+  udp: true
 - name: 🇲🇽 墨西哥-家宽-11
   server: 151.242.20.7
   port: 52014

@@ -468,6 +468,26 @@ proxies:
   sni: fr.static-s3.org
   type: hysteria2
   x-toolall-mihomo: true
+- name: 🇳🇱 荷兰-家宽-01
+  server: binambinambinam2027.captain-na.com
+  port: 28206
+  type: vless
+  uuid: 5fd8c900-a346-4582-847a-df94dd5ed495
+  tls: true
+  reality-opts:
+    public-key: hcAveolDRjYkLmBcy8Z98JP6j5QkT3hDbE_P_UCQUB4
+    short-id: e4dc6b92cfba9bb9
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /
+    headers:
+      Host:
+      - www.cloudflare.com
+  udp: true
 - alterId: 0
   cipher: auto
   name: 🇧🇷 巴西-家宽-08
@@ -500,6 +520,26 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+  udp: true
+- name: 🇳🇱 荷兰-家宽-02
+  server: 167.17.33.127
+  port: 49448
+  type: vless
+  uuid: 0aee6f21-b9cc-47e4-a447-c83d0976d57c
+  tls: true
+  reality-opts:
+    public-key: NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY
+    short-id: 896ca4
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /
+    headers:
+      Host:
+      - www.cloudflare.com
   udp: true
 - name: 🇧🇷 巴西-家宽-11
   server: 151.244.213.25
@@ -920,7 +960,7 @@ proxies:
   x-toolall-mihomo: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇳🇱 荷兰-家宽-01
+  name: 🇳🇱 荷兰-家宽-03
   network: tcp
   port: 2095
   reality-opts:

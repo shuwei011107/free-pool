@@ -80,12 +80,12 @@ proxies:
   server: 142.214.215.218
   type: ss
 - cipher: aes-256-gcm
-  name: 稳定|🇺🇸 美国-机房-202
+  name: 稳定|🇺🇸 美国-机房-204
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 176.116.34.18
   type: ss
-- name: 稳定|🇺🇸 美国-机房-229
+- name: 稳定|🇺🇸 美国-机房-233
   server: 185.242.5.218
   port: 1270
   type: vmess
@@ -123,7 +123,7 @@ proxies:
   cipher: auto
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 稳定|🇺🇸 美国-机房-223
+  name: 稳定|🇺🇸 美国-机房-227
   network: tcp
   port: 443
   reality-opts:
@@ -136,7 +136,7 @@ proxies:
   uuid: 052ff513-0ecd-42cd-b724-190fb42c67b4
   x-toolall-mihomo: true
 - cipher: aes-256-gcm
-  name: 稳定|🇺🇸 美国-机房-209
+  name: 稳定|🇺🇸 美国-机房-212
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 67.220.70.102
@@ -151,7 +151,7 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 稳定|🇺🇸 美国-机房-217
+- name: 稳定|🇺🇸 美国-机房-221
   server: 45.43.206.35
   port: 1270
   type: vmess
@@ -178,14 +178,14 @@ proxies:
   server: 176.116.32.18
   type: ss
 - cipher: aes-256-gcm
-  name: 稳定|🇺🇸 美国-机房-198
+  name: 稳定|🇺🇸 美国-机房-200
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.108.41.71
   type: ss
 - alterId: 0
   cipher: auto
-  name: 稳定|🇺🇸 美国-机房-154
+  name: 稳定|🇺🇸 美国-机房-156
   port: 1270
   server: 38.22.17.16
   servername: xmfhlpy.com
@@ -201,7 +201,7 @@ proxies:
   type: ss
 - alterId: 0
   cipher: auto
-  name: 稳定|🇺🇸 美国-机房-148
+  name: 稳定|🇺🇸 美国-机房-149
   port: 1270
   server: 92.113.194.8
   servername: xmfhlpy.com
@@ -245,7 +245,7 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - alterId: 0
   cipher: auto
-  name: 稳定|🇺🇸 美国-机房-227
+  name: 稳定|🇺🇸 美国-机房-231
   port: 11371
   server: 172.252.128.42
   servername: xmfhlpy.com
@@ -462,7 +462,7 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   delay: 1833
-- name: 稳定|🇺🇸 美国-机房-199
+- name: 稳定|🇺🇸 美国-机房-201
   type: vmess
   network: tcp
   server: 66.163.125.51
@@ -472,7 +472,7 @@ proxies:
   tls: true
   alterId: 0
   cipher: auto
-- name: 稳定|🇺🇸 美国-机房-187
+- name: 稳定|🇺🇸 美国-机房-189
   server: 139.64.165.146
   port: 1270
   type: vmess
@@ -484,7 +484,7 @@ proxies:
   servername: xmfhlpy.com
 - alterId: 0
   cipher: auto
-  name: 稳定|🇺🇸 美国-机房-189
+  name: 稳定|🇺🇸 美国-机房-191
   port: 11371
   server: 185.215.133.15
   servername: xmfhlpy.com
@@ -494,7 +494,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 稳定|🇺🇸 美国-机房-186
+  name: 稳定|🇺🇸 美国-机房-188
   port: 1270
   server: 66.163.114.233
   servername: xmfhlpy.com
@@ -502,14 +502,14 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 稳定|🇺🇸 美国-机房-168
+- name: 稳定|🇺🇸 美国-机房-170
   server: 152.233.17.98
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
-  name: 稳定|🇺🇸 美国-机房-224
+  name: 稳定|🇺🇸 美国-机房-228
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.116.172.18
@@ -533,7 +533,7 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 稳定|🇺🇸 美国-机房-210
+- name: 稳定|🇺🇸 美国-机房-213
   server: 178.83.96.15
   port: 11371
   type: vmess
@@ -558,7 +558,7 @@ proxies:
   delay: 2644
 - alterId: 0
   cipher: auto
-  name: 稳定|🇺🇸 美国-机房-255
+  name: 稳定|🇺🇸 美国-机房-264
   port: 1270
   server: 95.173.217.122
   servername: xmfhlpy.com
