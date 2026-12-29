@@ -3,19 +3,30 @@ proxies:
   name: 🇸🇬 新加坡-家宽-01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 91.124.168.18
+  server: 91.124.168.9
   type: ss
   udp: true
 - cipher: aes-256-gcm
   name: 🇸🇬 新加坡-家宽-02
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 91.124.168.9
+  server: 91.124.168.18
   type: ss
   udp: true
 - alterId: 0
   cipher: auto
   name: 🇸🇬 新加坡-家宽-03
+  port: 1270
+  server: 91.124.168.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 新加坡-家宽-04
   port: 1270
   server: 91.124.168.8
   servername: xmfhlpy.com
@@ -24,17 +35,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇸🇬 新加坡-家宽-04
-  server: 91.124.168.15
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
 - alterId: 0
   cipher: auto
   name: 🇸🇬 新加坡-家宽-05
@@ -46,17 +46,17 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 新加坡-家宽-06
-  port: 1270
-  server: 91.124.168.17
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
+- name: 🇸🇬 新加坡-家宽-06
+  server: 91.124.168.15
+  port: 11371
   type: vmess
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
 - name: 🇸🇬 新加坡-家宽-07
   server: 91.124.168.16
   port: 52014

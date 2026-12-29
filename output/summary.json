@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-29 13:39:14 UTC",
- "total": 497,
+ "updated": "2026-12-29 21:17:35 UTC",
+ "total": 491,
  "home": 99,
- "dc": 398,
+ "dc": 392,
  "stable": 64,
  "stable_home": 1,
- "exit_unknown": 5,
+ "exit_unknown": 4,
  "countries": {
   "US": {
    "name": "美国",
-   "total": 285,
+   "total": 279,
    "home": 14,
-   "dc": 271
+   "dc": 265
   },
   "CA": {
    "name": "加拿大",
@@ -85,23 +85,17 @@
    "home": 2,
    "dc": 0
   },
-  "KZ": {
-   "name": "哈萨克斯坦",
-   "total": 2,
-   "home": 2,
-   "dc": 0
-  },
   "TR": {
    "name": "土耳其",
    "total": 2,
    "home": 2,
    "dc": 0
   },
-  "BE": {
-   "name": "比利时",
-   "total": 1,
-   "home": 0,
-   "dc": 1
+  "KZ": {
+   "name": "哈萨克斯坦",
+   "total": 2,
+   "home": 2,
+   "dc": 0
   },
   "MD": {
    "name": "摩尔多瓦",
@@ -109,14 +103,20 @@
    "home": 0,
    "dc": 1
   },
-  "JP": {
-   "name": "日本",
+  "BE": {
+   "name": "比利时",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "BY": {
+   "name": "白俄罗斯",
    "total": 1,
    "home": 1,
    "dc": 0
   },
-  "BY": {
-   "name": "白俄罗斯",
+  "JP": {
+   "name": "日本",
    "total": 1,
    "home": 1,
    "dc": 0
@@ -133,14 +133,14 @@
    "home": 1,
    "dc": 0
   },
-  "TH": {
-   "name": "泰国",
+  "PL": {
+   "name": "波兰",
    "total": 1,
    "home": 1,
    "dc": 0
   },
-  "PL": {
-   "name": "波兰",
+  "TH": {
+   "name": "泰国",
    "total": 1,
    "home": 1,
    "dc": 0
@@ -153,7 +153,7 @@
   }
  },
  "last_daily": "2026-12-29 01:30:33 UTC",
- "last_hourly": "2026-12-29 13:39:14 UTC",
+ "last_hourly": "2026-12-29 21:17:35 UTC",
  "stable_rule": {
   "min_hours": 48,
   "checks": 48,
