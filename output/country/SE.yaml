@@ -1,0 +1,15 @@
+proxies:
+- name: 🇸🇪 瑞典-家宽-01
+  server: 82.41.162.192
+  port: 443
+  type: vless
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM
+    short-id: 72970fffa25bc747
+  servername: ad3b88t.se5.h1clayd.shop
+  client-fingerprint: firefox
+  network: tcp
+  udp: true

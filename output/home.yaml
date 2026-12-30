@@ -6,6 +6,13 @@ proxies:
   server: 185.122.130.27
   type: ss
   udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国-家宽-01
+  port: 35123
+  server: 38.246.244.198
+  type: vmess
+  uuid: 03bfb8fd-f09e-48a9-e52e-930577fb1853
 - cipher: aes-256-gcm
   name: 🇬🇧 英国-家宽-02
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -20,7 +27,7 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - client-fingerprint: chrome
-  name: 🇺🇸 美国-家宽-01
+  name: 🇺🇸 美国-家宽-02
   network: tcp
   port: 443
   reality-opts:
@@ -115,13 +122,13 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇺🇸 美国-家宽-02
+  name: 🇺🇸 美国-家宽-03
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 142.214.215.218
   type: ss
 - cipher: aes-256-gcm
-  name: 🇺🇸 美国-家宽-03
+  name: 🇺🇸 美国-家宽-04
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.175.145.172
@@ -162,7 +169,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇺🇸 美国-家宽-04
+  name: 🇺🇸 美国-家宽-05
   port: 11371
   server: 173.249.164.33
   servername: xmfhlpy.com
@@ -261,8 +268,24 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸 美国-家宽-06
+  server: 95.181.173.109
+  port: 443
+  type: vless
+  uuid: 9a0080f8-1ee8-4dac-2cbd-7e9e0441a5bd
+  tls: true
+  reality-opts:
+    public-key: OoZvP3VRjc4o8yxMoFszHNQ9nc5g6cjPmUSDAPcIZn4
+    short-id: 32393ff7e17c071e
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /manifest/app
+    host: cloudflare.com
+  udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸 美国-家宽-05
+  name: 🇺🇸 美国-家宽-07
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 188.221.171.18
@@ -467,7 +490,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇺🇸 美国-家宽-06
+  name: 🇺🇸 美国-家宽-08
   port: 11371
   server: 82.110.49.15
   servername: xmfhlpy.com
@@ -478,7 +501,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇺🇸 美国-家宽-07
+  name: 🇺🇸 美国-家宽-09
   port: 1270
   server: 82.110.49.17
   servername: xmfhlpy.com
@@ -498,7 +521,7 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇺🇸 美国-家宽-08
+- name: 🇺🇸 美国-家宽-10
   server: 188.221.171.17
   port: 1270
   type: vmess
@@ -520,7 +543,7 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇺🇸 美国-家宽-09
+- name: 🇺🇸 美国-家宽-11
   server: 188.221.171.15
   port: 11371
   type: vmess
@@ -547,7 +570,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇺🇸 美国-家宽-10
+  name: 🇺🇸 美国-家宽-12
   port: 1270
   server: 188.221.171.8
   servername: xmfhlpy.com
@@ -578,7 +601,7 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: 🇺🇸 美国-家宽-11
+- name: 🇺🇸 美国-家宽-13
   server: 188.221.171.6
   port: 11371
   type: vmess
@@ -827,6 +850,26 @@ proxies:
   type: vless
   uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
   x-toolall-mihomo: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇪🇸 西班牙-家宽-01
+  network: xhttp
+  port: 443
+  server: es1.efv.me
+  servername: es1.efv.me
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
+  ws-opts:
+    headers:
+      Host: es1.efv.me
+    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
+  xhttp-opts:
+    host: es1.efv.me
+    mode: stream-one
+    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
 - alterId: 0
   cipher: auto
   name: 🇧🇷 巴西-家宽-26
@@ -855,7 +898,7 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: '20'
-  name: 🇺🇸 美国-家宽-12
+  name: 🇺🇸 美国-家宽-14
   port: 35678
   server: 204.202.24.22
   skip-cert-verify: true
@@ -866,7 +909,7 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: '100'
-  name: 🇺🇸 美国-家宽-13
+  name: 🇺🇸 美国-家宽-15
   password: dongtaiwang.com
   port: 35678
   server: 204.202.24.20
@@ -881,13 +924,24 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: '20'
-  name: 🇺🇸 美国-家宽-14
+  name: 🇺🇸 美国-家宽-16
   port: 35678
   server: 204.202.24.21
   skip-cert-verify: true
   type: hysteria
   up: '20'
   x-toolall-mihomo: true
+- client-fingerprint: firefox
+  name: 🇱🇻 拉脱维亚-家宽-01
+  network: ws
+  port: 2083
+  server: 31.76.104.19
+  servername: onecloudstream.com
+  tls: true
+  type: vless
+  uuid: c41d4411-a8d7-4ac4-83ed-4f0398f171ed
+  ws-opts:
+    path: /vless-ws
 - name: 🇭🇰 香港-家宽-05
   server: 103.238.227.211
   port: 21002
@@ -915,6 +969,13 @@ proxies:
   type: vless
   uuid: 62042f4d-edda-48f7-9988-6e4e99c2ee2b
   x-toolall-mihomo: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱 荷兰-家宽-01
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
+  port: 443
+  server: a-3f5364904830.cuivert.ir
+  type: ss
+  udp: true
 - name: 🇹🇷 土耳其-家宽-01-移动
   server: 164.5.225.111
   port: 443
@@ -930,6 +991,35 @@ proxies:
   client-fingerprint: firefox
   network: tcp
   udp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  encryption: none
+  name: 🇪🇪 爱沙尼亚-家宽-01
+  network: xhttp
+  port: 443
+  server: brba.onlinevsegda.com
+  servername: brba.onlinevsegda.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8ab0ed9d-dc6f-44ff-944b-8ae53bbbb8f7
+  xhttp-opts:
+    host: brba.onlinevsegda.com
+    mode: packet-up
+    path: /assets/transport/
+    sc-max-each-post-bytes: 8192
+    seq-key: seq
+    seq-placement: query
+    session-key: session_id
+    session-placement: cookie
+    uplink-chunk-size: 2048
+    uplink-data-key: X-Data
+    uplink-data-placement: header
+    uplink-http-method: GET
+    x-padding-bytes: 100-1000
+  xudp: true
 - name: 🇷🇺 俄罗斯-家宽-01?
   type: vless
   network: ws
@@ -1016,7 +1106,20 @@ proxies:
   udp: true
   uuid: 45e66283-51ea-4184-8104-bef27b73b989
   x-toolall-mihomo: true
-- name: 🇳🇱 荷兰-家宽-01
+- name: 🇩🇪 德国-家宽-03
+  type: vless
+  network: tcp
+  server: 194.77.69.247
+  port: 443
+  uuid: d3ef4b75-1bd6-4e0f-9c85-f30acd846006
+  servername: de11.hagrid-connected.com
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇳🇱 荷兰-家宽-02
   server: 167.17.33.127
   port: 49448
   type: vless
@@ -1066,3 +1169,25 @@ proxies:
   tfo: false
   client-fingerprint: chrome
   flow: xtls-rprx-vision
+- name: 🇸🇪 瑞典-家宽-01
+  server: 82.41.162.192
+  port: 443
+  type: vless
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM
+    short-id: 72970fffa25bc747
+  servername: ad3b88t.se5.h1clayd.shop
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- client-fingerprint: chrome
+  name: 🇮🇷 伊朗-家宽-02?
+  port: 443
+  server: 5.61.28.51
+  servername: v5p.sabermusic.ir
+  tls: true
+  type: vless
+  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7

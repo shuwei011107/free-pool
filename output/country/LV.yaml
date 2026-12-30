@@ -1,0 +1,12 @@
+proxies:
+- client-fingerprint: firefox
+  name: 🇱🇻 拉脱维亚-家宽-01
+  network: ws
+  port: 2083
+  server: 31.76.104.19
+  servername: onecloudstream.com
+  tls: true
+  type: vless
+  uuid: c41d4411-a8d7-4ac4-83ed-4f0398f171ed
+  ws-opts:
+    path: /vless-ws
