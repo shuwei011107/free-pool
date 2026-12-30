@@ -15,8 +15,15 @@ proxies:
     headers:
       Host: worker3.kawad96201.workers.dev
     path: /Nu2VsE5wrioADb0C
+- name: 🇩🇪 德国-机房-02-移动
+  server: 18.199.87.148
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU=
+  udp: true
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-02
+  name: 🇩🇪 德国-机房-03
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.90
@@ -25,38 +32,25 @@ proxies:
   udp: true
   x-toolall-mihomo: true
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-03
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.180
-  type: ss
-- name: 🇩🇪 德国-机房-04-移动
-  server: 18.199.87.148
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU=
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇩🇪 德意志联邦共和国-机房-05
+  name: 🇩🇪 德意志联邦共和国-机房-04
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.176.204.18
   type: ss
 - cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-05
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.180
+  type: ss
+- cipher: aes-256-gcm
   name: 🇩🇪 德国-机房-06
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 95.177.109.35
+  server: 82.153.62.99
   type: ss
 - cipher: aes-256-gcm
   name: 🇩🇪 德国-机房-07
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.18
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-08
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.181
@@ -64,10 +58,16 @@ proxies:
   udp: true
   x-toolall-mihomo: true
 - cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-08
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.18
+  type: ss
+- cipher: aes-256-gcm
   name: 🇩🇪 德国-机房-09
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.62.99
+  server: 95.177.109.35
   type: ss
 - cipher: aes-256-gcm
   name: 🇩🇪 德国-机房-10
@@ -76,20 +76,7 @@ proxies:
   server: 82.153.62.145
   type: ss
   udp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇩🇪 德国-家宽-01
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  server: de-tube-03.wl-hub.stre4m.net
-  servername: mother-earth.fyi
-  tls: true
-  type: vless
-  uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
-  x-toolall-mihomo: true
-- name: 🇩🇪 德国-家宽-02
+- name: 🇩🇪 德国-家宽-01
   server: de2.lalibobi.online
   port: 443
   type: vless
@@ -103,3 +90,16 @@ proxies:
   client-fingerprint: firefox
   network: tcp
   udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇩🇪 德国-家宽-02
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  server: de-tube-03.wl-hub.stre4m.net
+  servername: mother-earth.fyi
+  tls: true
+  type: vless
+  uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
+  x-toolall-mihomo: true
