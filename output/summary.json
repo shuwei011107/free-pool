@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-29 23:07:00 UTC",
- "total": 500,
- "home": 101,
- "dc": 399,
- "stable": 64,
- "stable_home": 1,
+ "updated": "2026-12-30 02:45:36 UTC",
+ "total": 496,
+ "home": 100,
+ "dc": 396,
+ "stable": 110,
+ "stable_home": 2,
  "exit_unknown": 4,
  "countries": {
   "US": {
    "name": "美国",
-   "total": 278,
+   "total": 275,
    "home": 14,
-   "dc": 264
+   "dc": 261
   },
   "CA": {
    "name": "加拿大",
@@ -61,17 +61,17 @@
    "home": 7,
    "dc": 0
   },
-  "HK": {
-   "name": "香港",
-   "total": 6,
-   "home": 6,
-   "dc": 0
-  },
   "CH": {
    "name": "瑞士",
    "total": 6,
    "home": 0,
    "dc": 6
+  },
+  "HK": {
+   "name": "香港",
+   "total": 5,
+   "home": 5,
+   "dc": 0
   },
   "IE": {
    "name": "爱尔兰",
@@ -79,14 +79,14 @@
    "home": 0,
    "dc": 2
   },
-  "RU": {
-   "name": "俄罗斯",
+  "TR": {
+   "name": "土耳其",
    "total": 2,
    "home": 2,
    "dc": 0
   },
-  "TR": {
-   "name": "土耳其",
+  "RU": {
+   "name": "俄罗斯",
    "total": 2,
    "home": 2,
    "dc": 0
@@ -96,6 +96,18 @@
    "total": 2,
    "home": 2,
    "dc": 0
+  },
+  "EE": {
+   "name": "爱沙尼亚",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "IS": {
+   "name": "冰岛",
+   "total": 1,
+   "home": 0,
+   "dc": 1
   },
   "MD": {
    "name": "摩尔多瓦",
@@ -109,26 +121,14 @@
    "home": 0,
    "dc": 1
   },
-  "IS": {
-   "name": "冰岛",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "EE": {
-   "name": "爱沙尼亚",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
-  "BY": {
-   "name": "白俄罗斯",
+  "JP": {
+   "name": "日本",
    "total": 1,
    "home": 1,
    "dc": 0
   },
-  "JP": {
-   "name": "日本",
+  "BY": {
+   "name": "白俄罗斯",
    "total": 1,
    "home": 1,
    "dc": 0
@@ -139,14 +139,14 @@
    "home": 1,
    "dc": 0
   },
-  "FI": {
-   "name": "芬兰",
+  "PL": {
+   "name": "波兰",
    "total": 1,
    "home": 1,
    "dc": 0
   },
-  "PL": {
-   "name": "波兰",
+  "FI": {
+   "name": "芬兰",
    "total": 1,
    "home": 1,
    "dc": 0
@@ -165,7 +165,7 @@
   }
  },
  "last_daily": "2026-12-29 23:07:00 UTC",
- "last_hourly": "2026-12-29 21:17:35 UTC",
+ "last_hourly": "2026-12-30 02:45:35 UTC",
  "stable_rule": {
   "min_hours": 48,
   "checks": 48,

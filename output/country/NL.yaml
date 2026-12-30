@@ -3,25 +3,25 @@ proxies:
   name: 🇳🇱 荷兰-机房-01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 217.217.212.36
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇳🇱 荷兰-机房-02
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 217.217.212.54
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱 荷兰-机房-02
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.216
-  type: ss
-- cipher: chacha20-ietf-poly1305
+- cipher: aes-256-gcm
   name: 🇳🇱 荷兰-机房-03
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 443
-  server: 82.38.31.162
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 89.222.112.197
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: 🇳🇱 荷兰-机房-04
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.181
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 443
+  server: 82.38.31.162
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: 🇳🇱 荷兰-机房-05
@@ -29,41 +29,41 @@ proxies:
   port: 8080
   server: 82.38.31.207
   type: ss
-- cipher: aes-256-gcm
+- cipher: chacha20-ietf-poly1305
   name: 🇳🇱 荷兰-机房-06
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 89.222.112.197
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.216
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: 🇳🇱 荷兰-机房-07
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 193.29.139.198
+  server: 82.38.31.181
   type: ss
-- cipher: aes-256-gcm
+- cipher: chacha20-ietf-poly1305
   name: 🇳🇱 荷兰-机房-08
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 217.217.212.36
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 193.29.139.198
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: 🇳🇱 荷兰-机房-09
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
-  server: 82.38.31.46
+  server: 178.83.185.156
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: 🇳🇱 荷兰-机房-10
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
-  server: 82.38.31.203
+  server: 82.38.31.46
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: 🇳🇱 荷兰-机房-11
-  password: oZIoA69Q8yhcQV8ka3Pa3A
+  password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 178.83.185.156
+  server: 82.38.31.203
   type: ss
 - name: 🇳🇱 荷兰-家宽-01
   server: binambinambinam2027.captain-na.com
@@ -85,7 +85,21 @@ proxies:
       Host:
       - www.cloudflare.com
   udp: true
-- name: 🇳🇱 荷兰-家宽-02
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇳🇱 荷兰-家宽-02
+  network: tcp
+  port: 2095
+  reality-opts:
+    public-key: rK1-GO3M7h-87QfV7vTL8RrlyAH9YJbYQgAx-czi-gs
+    short-id: 4cc13b9ea2272f0e
+  server: 201.58.153.66
+  servername: igra.njservice.ru
+  tls: true
+  type: vless
+  uuid: 62042f4d-edda-48f7-9988-6e4e99c2ee2b
+  x-toolall-mihomo: true
+- name: 🇳🇱 荷兰-家宽-03
   server: 167.17.33.127
   port: 49448
   type: vless
@@ -105,17 +119,3 @@ proxies:
       Host:
       - www.cloudflare.com
   udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇳🇱 荷兰-家宽-03
-  network: tcp
-  port: 2095
-  reality-opts:
-    public-key: rK1-GO3M7h-87QfV7vTL8RrlyAH9YJbYQgAx-czi-gs
-    short-id: 4cc13b9ea2272f0e
-  server: 201.58.153.66
-  servername: igra.njservice.ru
-  tls: true
-  type: vless
-  uuid: 62042f4d-edda-48f7-9988-6e4e99c2ee2b
-  x-toolall-mihomo: true
