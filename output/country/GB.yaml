@@ -364,9 +364,3 @@ proxies:
   tls: true
   alterId: 0
   cipher: auto
-- cipher: aes-256-gcm
-  name: 🇬🇧 英国-机房-23
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.190.13
-  type: ss

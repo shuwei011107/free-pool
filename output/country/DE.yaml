@@ -46,13 +46,6 @@ proxies:
   type: vless
   uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
   x-toolall-mihomo: true
-- name: 🇩🇪 德国-机房-06-移动
-  server: 47.87.181.176
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  udp: true
 - name: 🇩🇪 德国-家宽-02
   type: vless
   network: tcp

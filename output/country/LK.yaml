@@ -1,7 +1,0 @@
-proxies:
-- cipher: aes-256-gcm
-  name: 🇱🇰 斯里兰卡-机房-01
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 95.134.118.18
-  type: ss

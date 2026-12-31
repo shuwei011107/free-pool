@@ -1,12 +1,4 @@
 proxies:
-- name: 🇯🇵 日本-机房-01
-  password: XRFfRVHwDS9knO5G
-  port: 8446
-  server: 178.157.60.192
-  skip-cert-verify: true
-  sni: www.microsoft.com
-  tls: true
-  type: trojan
 - name: 🇯🇵 日本-家宽-01
   type: vmess
   network: ws
