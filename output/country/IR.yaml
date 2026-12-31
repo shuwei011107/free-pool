@@ -1,6 +1,14 @@
 proxies:
+- client-fingerprint: chrome
+  name: 🇮🇷 伊朗-家宽-01?
+  port: 443
+  server: 5.61.28.51
+  servername: v5p.sabermusic.ir
+  tls: true
+  type: vless
+  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
 - client-fingerprint: ios
-  name: 🇮🇷 伊朗-家宽-01
+  name: 🇮🇷 伊朗-家宽-02
   network: tcp
   port: 443
   server: v5p.sabermusic.ir
@@ -12,11 +20,3 @@ proxies:
     headers:
       Host: v5p.sabermusic.ir
     path: /
-- client-fingerprint: chrome
-  name: 🇮🇷 伊朗-家宽-02?
-  port: 443
-  server: 5.61.28.51
-  servername: v5p.sabermusic.ir
-  tls: true
-  type: vless
-  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7

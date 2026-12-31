@@ -1,5 +1,21 @@
 proxies:
-- name: 🇷🇺 俄罗斯-家宽-01?
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇷🇺 俄罗斯-家宽-01?
+  network: ws
+  port: 443
+  server: cdn.playremote.stream
+  servername: cdn.playremote.stream
+  tls: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  ws-opts:
+    headers:
+      Host: cdn.playremote.stream
+    path: /session-ws
+  x-toolall-mihomo: true
+- name: 🇷🇺 俄罗斯-家宽-02?
   type: vless
   network: ws
   server: cdn.dobrotogether.fun
@@ -15,19 +31,3 @@ proxies:
     headers:
       Host: cdn.dobrotogether.fun
     path: /session-ws
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: 🇷🇺 俄罗斯-家宽-02?
-  network: ws
-  port: 443
-  server: cdn.playremote.stream
-  servername: cdn.playremote.stream
-  tls: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  ws-opts:
-    headers:
-      Host: cdn.playremote.stream
-    path: /session-ws
-  x-toolall-mihomo: true

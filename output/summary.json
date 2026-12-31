@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-30 23:17:25 UTC",
- "total": 500,
- "home": 106,
- "dc": 394,
+ "updated": "2026-12-31 00:30:21 UTC",
+ "total": 494,
+ "home": 104,
+ "dc": 390,
  "stable": 110,
  "stable_home": 2,
  "exit_unknown": 5,
  "countries": {
   "US": {
    "name": "美国",
-   "total": 286,
+   "total": 283,
    "home": 16,
-   "dc": 270
+   "dc": 267
   },
   "CA": {
    "name": "加拿大",
@@ -39,14 +39,14 @@
   },
   "DE": {
    "name": "德国",
-   "total": 12,
-   "home": 3,
-   "dc": 9
+   "total": 10,
+   "home": 2,
+   "dc": 8
   },
   "NL": {
    "name": "荷兰",
-   "total": 10,
-   "home": 2,
+   "total": 9,
+   "home": 1,
    "dc": 8
   },
   "SG": {
@@ -85,17 +85,17 @@
    "home": 0,
    "dc": 2
   },
-  "CH": {
-   "name": "瑞士",
-   "total": 2,
-   "home": 0,
-   "dc": 2
-  },
   "EE": {
    "name": "爱沙尼亚",
    "total": 2,
    "home": 1,
    "dc": 1
+  },
+  "CH": {
+   "name": "瑞士",
+   "total": 2,
+   "home": 0,
+   "dc": 2
   },
   "TR": {
    "name": "土耳其",
@@ -109,17 +109,23 @@
    "home": 2,
    "dc": 0
   },
+  "IR": {
+   "name": "伊朗",
+   "total": 2,
+   "home": 2,
+   "dc": 0
+  },
   "KZ": {
    "name": "哈萨克斯坦",
    "total": 2,
    "home": 2,
    "dc": 0
   },
-  "IR": {
-   "name": "伊朗",
-   "total": 2,
-   "home": 2,
-   "dc": 0
+  "IS": {
+   "name": "冰岛",
+   "total": 1,
+   "home": 0,
+   "dc": 1
   },
   "BE": {
    "name": "比利时",
@@ -133,14 +139,26 @@
    "home": 0,
    "dc": 1
   },
-  "IS": {
-   "name": "冰岛",
+  "SE": {
+   "name": "瑞典",
    "total": 1,
-   "home": 0,
-   "dc": 1
+   "home": 1,
+   "dc": 0
+  },
+  "LV": {
+   "name": "拉脱维亚",
+   "total": 1,
+   "home": 1,
+   "dc": 0
   },
   "VN": {
    "name": "越南",
+   "total": 1,
+   "home": 1,
+   "dc": 0
+  },
+  "FI": {
+   "name": "芬兰",
    "total": 1,
    "home": 1,
    "dc": 0
@@ -157,33 +175,15 @@
    "home": 1,
    "dc": 0
   },
-  "LV": {
-   "name": "拉脱维亚",
-   "total": 1,
-   "home": 1,
-   "dc": 0
-  },
   "PL": {
    "name": "波兰",
-   "total": 1,
-   "home": 1,
-   "dc": 0
-  },
-  "FI": {
-   "name": "芬兰",
-   "total": 1,
-   "home": 1,
-   "dc": 0
-  },
-  "SE": {
-   "name": "瑞典",
    "total": 1,
    "home": 1,
    "dc": 0
   }
  },
  "last_daily": "2026-12-30 23:17:24 UTC",
- "last_hourly": "2026-12-30 18:31:16 UTC",
+ "last_hourly": "2026-12-31 00:30:21 UTC",
  "stable_rule": {
   "min_hours": 48,
   "checks": 48,
