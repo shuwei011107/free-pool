@@ -2,7 +2,7 @@ proxies:
 - name: 🇮🇪 爱尔兰-机房-01
   type: vmess
   network: tcp
-  server: 185.204.92.15
+  server: 185.204.92.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   skip-cert-verify: true
@@ -12,7 +12,7 @@ proxies:
 - name: 🇮🇪 爱尔兰-机房-02
   type: vmess
   network: tcp
-  server: 185.204.92.6
+  server: 185.204.92.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   skip-cert-verify: true

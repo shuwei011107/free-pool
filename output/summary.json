@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-31 00:30:21 UTC",
- "total": 494,
- "home": 104,
- "dc": 390,
- "stable": 110,
+ "updated": "2026-12-31 07:59:47 UTC",
+ "total": 487,
+ "home": 103,
+ "dc": 384,
+ "stable": 109,
  "stable_home": 2,
  "exit_unknown": 5,
  "countries": {
   "US": {
    "name": "美国",
-   "total": 283,
+   "total": 281,
    "home": 16,
-   "dc": 267
+   "dc": 265
   },
   "CA": {
    "name": "加拿大",
@@ -21,9 +21,9 @@
   },
   "GB": {
    "name": "英国",
-   "total": 42,
+   "total": 40,
    "home": 17,
-   "dc": 25
+   "dc": 23
   },
   "BR": {
    "name": "巴西",
@@ -73,11 +73,11 @@
    "home": 1,
    "dc": 4
   },
-  "IE": {
-   "name": "爱尔兰",
+  "EE": {
+   "name": "爱沙尼亚",
    "total": 2,
-   "home": 0,
-   "dc": 2
+   "home": 1,
+   "dc": 1
   },
   "MD": {
    "name": "摩尔多瓦",
@@ -85,14 +85,8 @@
    "home": 0,
    "dc": 2
   },
-  "EE": {
-   "name": "爱沙尼亚",
-   "total": 2,
-   "home": 1,
-   "dc": 1
-  },
-  "CH": {
-   "name": "瑞士",
+  "IE": {
+   "name": "爱尔兰",
    "total": 2,
    "home": 0,
    "dc": 2
@@ -109,14 +103,14 @@
    "home": 2,
    "dc": 0
   },
-  "IR": {
-   "name": "伊朗",
+  "KZ": {
+   "name": "哈萨克斯坦",
    "total": 2,
    "home": 2,
    "dc": 0
   },
-  "KZ": {
-   "name": "哈萨克斯坦",
+  "IR": {
+   "name": "伊朗",
    "total": 2,
    "home": 2,
    "dc": 0
@@ -133,12 +127,6 @@
    "home": 0,
    "dc": 1
   },
-  "LK": {
-   "name": "斯里兰卡",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
   "SE": {
    "name": "瑞典",
    "total": 1,
@@ -151,14 +139,26 @@
    "home": 1,
    "dc": 0
   },
-  "VN": {
-   "name": "越南",
+  "ES": {
+   "name": "西班牙",
    "total": 1,
    "home": 1,
    "dc": 0
   },
+  "LK": {
+   "name": "斯里兰卡",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
   "FI": {
    "name": "芬兰",
+   "total": 1,
+   "home": 1,
+   "dc": 0
+  },
+  "VN": {
+   "name": "越南",
    "total": 1,
    "home": 1,
    "dc": 0
@@ -168,22 +168,10 @@
    "total": 1,
    "home": 1,
    "dc": 0
-  },
-  "ES": {
-   "name": "西班牙",
-   "total": 1,
-   "home": 1,
-   "dc": 0
-  },
-  "PL": {
-   "name": "波兰",
-   "total": 1,
-   "home": 1,
-   "dc": 0
   }
  },
  "last_daily": "2026-12-30 23:17:24 UTC",
- "last_hourly": "2026-12-31 00:30:21 UTC",
+ "last_hourly": "2026-12-31 07:59:47 UTC",
  "stable_rule": {
   "min_hours": 48,
   "checks": 48,
