@@ -32,19 +32,6 @@ proxies:
       Host: 202.85.53.7
     path: /?ed=2560
 - name: 🇭🇰 香港-家宽-04
-  type: vmess
-  network: ws
-  server: 103.225.22.54
-  port: 56780
-  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: www.bing.com
-    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
-- name: 🇭🇰 香港-家宽-05
   server: 103.238.227.211
   port: 21002
   type: vless
@@ -57,3 +44,16 @@ proxies:
   client-fingerprint: random
   network: tcp
   udp: true
+- name: 🇭🇰 香港-家宽-05
+  type: vmess
+  network: ws
+  server: 103.225.22.54
+  port: 56780
+  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: www.bing.com
+    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm

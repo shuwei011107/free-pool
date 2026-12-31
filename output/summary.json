@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31 07:59:47 UTC",
- "total": 487,
- "home": 103,
- "dc": 384,
+ "updated": "2026-12-31 16:30:17 UTC",
+ "total": 485,
+ "home": 102,
+ "dc": 383,
  "stable": 109,
  "stable_home": 2,
  "exit_unknown": 5,
@@ -69,24 +69,18 @@
   },
   "JP": {
    "name": "日本",
-   "total": 5,
+   "total": 4,
    "home": 1,
-   "dc": 4
+   "dc": 3
   },
-  "EE": {
-   "name": "爱沙尼亚",
-   "total": 2,
-   "home": 1,
-   "dc": 1
-  },
-  "MD": {
-   "name": "摩尔多瓦",
+  "IE": {
+   "name": "爱尔兰",
    "total": 2,
    "home": 0,
    "dc": 2
   },
-  "IE": {
-   "name": "爱尔兰",
+  "MD": {
+   "name": "摩尔多瓦",
    "total": 2,
    "home": 0,
    "dc": 2
@@ -97,8 +91,8 @@
    "home": 2,
    "dc": 0
   },
-  "RU": {
-   "name": "俄罗斯",
+  "IR": {
+   "name": "伊朗",
    "total": 2,
    "home": 2,
    "dc": 0
@@ -109,14 +103,26 @@
    "home": 2,
    "dc": 0
   },
-  "IR": {
-   "name": "伊朗",
+  "RU": {
+   "name": "俄罗斯",
    "total": 2,
    "home": 2,
    "dc": 0
   },
+  "LK": {
+   "name": "斯里兰卡",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
   "IS": {
    "name": "冰岛",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
+  "EE": {
+   "name": "爱沙尼亚",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -127,14 +133,14 @@
    "home": 0,
    "dc": 1
   },
-  "SE": {
-   "name": "瑞典",
+  "LV": {
+   "name": "拉脱维亚",
    "total": 1,
    "home": 1,
    "dc": 0
   },
-  "LV": {
-   "name": "拉脱维亚",
+  "SE": {
+   "name": "瑞典",
    "total": 1,
    "home": 1,
    "dc": 0
@@ -145,20 +151,8 @@
    "home": 1,
    "dc": 0
   },
-  "LK": {
-   "name": "斯里兰卡",
-   "total": 1,
-   "home": 0,
-   "dc": 1
-  },
   "FI": {
    "name": "芬兰",
-   "total": 1,
-   "home": 1,
-   "dc": 0
-  },
-  "VN": {
-   "name": "越南",
    "total": 1,
    "home": 1,
    "dc": 0
@@ -168,10 +162,16 @@
    "total": 1,
    "home": 1,
    "dc": 0
+  },
+  "VN": {
+   "name": "越南",
+   "total": 1,
+   "home": 1,
+   "dc": 0
   }
  },
  "last_daily": "2026-12-30 23:17:24 UTC",
- "last_hourly": "2026-12-31 07:59:47 UTC",
+ "last_hourly": "2026-12-31 16:30:17 UTC",
  "stable_rule": {
   "min_hours": 48,
   "checks": 48,
