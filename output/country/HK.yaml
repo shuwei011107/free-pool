@@ -32,19 +32,6 @@ proxies:
       Host: 202.85.53.7
     path: /?ed=2560
 - name: 🇭🇰 香港-家宽-04
-  server: 103.238.227.211
-  port: 21002
-  type: vless
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-  tls: true
-  reality-opts:
-    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: f0e6a8bb98db3efd
-  servername: www.cloudflare.com
-  client-fingerprint: random
-  network: tcp
-  udp: true
-- name: 🇭🇰 香港-家宽-05
   type: vmess
   network: ws
   server: 103.225.22.54
@@ -57,3 +44,16 @@ proxies:
     headers:
       Host: www.bing.com
     path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
+- name: 🇭🇰 香港-家宽-05
+  server: 103.238.227.211
+  port: 21002
+  type: vless
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  tls: true
+  reality-opts:
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: f0e6a8bb98db3efd
+  servername: www.cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  udp: true

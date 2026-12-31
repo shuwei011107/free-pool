@@ -1,35 +1,13 @@
 proxies:
-- name: 🇩🇪 德国-机房-01
-  type: vless
-  network: ws
-  server: 8.6.112.0
-  port: 443
-  uuid: 3daa3f9c-9d4b-42bb-8eac-10688e6a1b46
-  servername: worker3.kawad96201.workers.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: worker3.kawad96201.workers.dev
-    path: /Nu2VsE5wrioADb0C
 - cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪 德国-机房-02-移动
+  name: 🇩🇪 德国-机房-01-移动
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
   server: 8.211.49.41
   type: ss
   udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪 德国-机房-03-移动
-  password: baBXuW0Z8T38K2Hk7a8LV5kVNX2Shpgqo5mUFJ3bFa4=
-  port: 443
-  server: 3.252.250.91
-  type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-04
+  name: 🇩🇪 德国-机房-02
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.90
@@ -38,30 +16,23 @@ proxies:
   udp: true
   x-toolall-mihomo: true
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-05
+  name: 🇩🇪 德国-机房-03
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.180
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪 德意志联邦共和国-机房-06
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.176.204.18
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-07
+  name: 🇩🇪 德国-机房-04
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.54
   type: ss
-- name: 🇩🇪 德国-机房-08-移动
-  server: 47.87.181.176
-  port: 443
+- cipher: aes-256-gcm
+  name: 🇩🇪 德意志联邦共和国-机房-05
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.176.204.18
   type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  udp: true
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: 🇩🇪 德国-家宽-01
@@ -75,6 +46,13 @@ proxies:
   type: vless
   uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
   x-toolall-mihomo: true
+- name: 🇩🇪 德国-机房-06-移动
+  server: 47.87.181.176
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  udp: true
 - name: 🇩🇪 德国-家宽-02
   type: vless
   network: tcp
