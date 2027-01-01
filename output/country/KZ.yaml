@@ -1,5 +1,19 @@
 proxies:
-- name: 🇰🇿 哈萨克斯坦-家宽-01
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇰🇿 哈萨克斯坦-家宽-01
+  network: tcp
+  port: 10443
+  reality-opts:
+    public-key: 3iQcZzGuajRuGh2aR9Px1mRUQ7jQ7PU_5e_gZOaK7kY
+    short-id: 34dcdcbf662be8f8
+  server: 5.180.20.205
+  servername: kz1.myspeedytest.org
+  tls: true
+  type: vless
+  uuid: be0b86c7-0784-4f34-8776-10f8410d9220
+  x-toolall-mihomo: true
+- name: 🇰🇿 哈萨克斯坦-家宽-02
   type: vless
   network: tcp
   server: 5.180.52.135
@@ -12,17 +26,3 @@ proxies:
   tfo: false
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇰🇿 哈萨克斯坦-家宽-02
-  network: tcp
-  port: 10443
-  reality-opts:
-    public-key: 3iQcZzGuajRuGh2aR9Px1mRUQ7jQ7PU_5e_gZOaK7kY
-    short-id: 34dcdcbf662be8f8
-  server: 5.180.20.205
-  servername: kz1.myspeedytest.org
-  tls: true
-  type: vless
-  uuid: be0b86c7-0784-4f34-8776-10f8410d9220
-  x-toolall-mihomo: true
