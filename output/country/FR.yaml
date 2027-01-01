@@ -11,9 +11,3 @@ proxies:
   port: 19999
   server: 167.17.64.27
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇫🇷 法国-机房-03
-  password: rvwD6ST56X0IqCVxinkkz7
-  port: 22
-  server: 54.36.209.221
-  type: ss

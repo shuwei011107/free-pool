@@ -33,12 +33,6 @@ proxies:
   type: vless
   uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
   x-toolall-mihomo: true
-- cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-04
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.180
-  type: ss
 - name: 🇩🇪 德国-家宽-02
   type: vless
   network: tcp
