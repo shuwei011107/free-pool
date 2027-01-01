@@ -1,16 +1,16 @@
 {
- "updated": "2027-01-01 12:54:49 UTC",
- "total": 496,
- "home": 98,
- "dc": 398,
+ "updated": "2027-01-01 20:55:06 UTC",
+ "total": 491,
+ "home": 95,
+ "dc": 396,
  "stable": 186,
  "stable_home": 8,
- "exit_unknown": 47,
+ "exit_unknown": 45,
  "countries": {
   "US": {
    "name": "美国",
-   "total": 262,
-   "home": 14,
+   "total": 261,
+   "home": 13,
    "dc": 248
   },
   "CA": {
@@ -21,9 +21,9 @@
   },
   "XX": {
    "name": "未知",
-   "total": 44,
+   "total": 42,
    "home": 0,
-   "dc": 44
+   "dc": 42
   },
   "GB": {
    "name": "英国",
@@ -45,8 +45,8 @@
   },
   "NL": {
    "name": "荷兰",
-   "total": 9,
-   "home": 2,
+   "total": 7,
+   "home": 0,
    "dc": 7
   },
   "SG": {
@@ -56,7 +56,7 @@
    "dc": 0
   },
   "DE": {
-   "name": "德意志联邦共和国",
+   "name": "德国",
    "total": 6,
    "home": 2,
    "dc": 4
@@ -85,20 +85,8 @@
    "home": 0,
    "dc": 2
   },
-  "TR": {
-   "name": "土耳其",
-   "total": 2,
-   "home": 2,
-   "dc": 0
-  },
   "IR": {
    "name": "伊朗",
-   "total": 2,
-   "home": 2,
-   "dc": 0
-  },
-  "RU": {
-   "name": "俄罗斯",
    "total": 2,
    "home": 2,
    "dc": 0
@@ -109,11 +97,17 @@
    "home": 2,
    "dc": 0
   },
-  "BE": {
-   "name": "比利时",
-   "total": 1,
-   "home": 0,
-   "dc": 1
+  "RU": {
+   "name": "俄罗斯",
+   "total": 2,
+   "home": 2,
+   "dc": 0
+  },
+  "TR": {
+   "name": "土耳其",
+   "total": 2,
+   "home": 2,
+   "dc": 0
   },
   "EE": {
    "name": "爱沙尼亚",
@@ -127,14 +121,14 @@
    "home": 0,
    "dc": 1
   },
+  "BE": {
+   "name": "比利时",
+   "total": 1,
+   "home": 0,
+   "dc": 1
+  },
   "SE": {
    "name": "瑞典",
-   "total": 1,
-   "home": 1,
-   "dc": 0
-  },
-  "ES": {
-   "name": "西班牙",
    "total": 1,
    "home": 1,
    "dc": 0
@@ -145,21 +139,27 @@
    "home": 1,
    "dc": 0
   },
-  "FI": {
-   "name": "芬兰",
+  "VN": {
+   "name": "越南",
    "total": 1,
    "home": 1,
    "dc": 0
   },
-  "VN": {
-   "name": "越南",
+  "ES": {
+   "name": "西班牙",
+   "total": 1,
+   "home": 1,
+   "dc": 0
+  },
+  "FI": {
+   "name": "芬兰",
    "total": 1,
    "home": 1,
    "dc": 0
   }
  },
  "last_daily": "2026-12-31 23:17:37 UTC",
- "last_hourly": "2027-01-01 12:54:48 UTC",
+ "last_hourly": "2027-01-01 20:55:05 UTC",
  "stable_rule": {
   "min_hours": 48,
   "checks": 48,
