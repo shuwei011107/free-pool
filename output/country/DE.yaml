@@ -1,12 +1,6 @@
 proxies:
 - cipher: aes-256-gcm
-  name: 🇩🇪 德意志联邦共和国-机房-01
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.176.204.18
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-02
+  name: 🇩🇪 德国-机房-01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.90
@@ -15,25 +9,18 @@ proxies:
   udp: true
   x-toolall-mihomo: true
 - cipher: aes-256-gcm
+  name: 🇩🇪 德意志联邦共和国-机房-02
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.176.204.18
+  type: ss
+- cipher: aes-256-gcm
   name: 🇩🇪 德国-机房-03
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.54
   type: ss
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇩🇪 德国-家宽-01
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  server: de-tube-03.wl-hub.stre4m.net
-  servername: mother-earth.fyi
-  tls: true
-  type: vless
-  uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
-  x-toolall-mihomo: true
-- name: 🇩🇪 德国-家宽-02
+- name: 🇩🇪 德国-家宽-01
   type: vless
   network: tcp
   server: 194.77.69.247
@@ -46,3 +33,16 @@ proxies:
   tfo: false
   client-fingerprint: chrome
   flow: xtls-rprx-vision
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇩🇪 德国-家宽-02
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  server: de-tube-03.wl-hub.stre4m.net
+  servername: mother-earth.fyi
+  tls: true
+  type: vless
+  uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
+  x-toolall-mihomo: true
