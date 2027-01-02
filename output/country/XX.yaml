@@ -1,84 +1,59 @@
 proxies:
 - name: 🏳 未知-机房-01?
-  server: 173.232.201.35
-  type: vmess
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  port: 2443
+  server: 209.50.228.248
+  skip-cert-verify: true
+  sni: ma2.freeguard.org
+  tls: false
+  type: hysteria2
+- name: 🏳 未知-机房-02?
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  port: 2443
+  server: 51.81.87.73
+  sni: rs6.freeguard.org
+  tls: false
+  type: hysteria2
+- name: 🏳 未知-机房-03?
+  server: 38.91.101.118
+  type: ss
   country: 🇺🇸US
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 543
+- name: 🏳 未知-机房-04?
+  type: vmess
+  network: tcp
+  server: 38.91.101.201
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  http-opts: {}
-  h2-opts: {}
-  tls: true
-  skip-cert-verify: true
-  delay: 2618
-- name: 🏳 未知-机房-02?
-  type: vmess
-  network: tcp
-  server: 176.116.34.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
-- auth: 9180a5d0c6d210deafd3
-  name: 🏳 未知-机房-03?
-  obfs: salamander
-  obfs-password: f8ceea3b22c936043d4e
-  password: 9180a5d0c6d210deafd3
-  port: 8444
-  server: 198.44.19.125
-  skip-cert-verify: true
-  sni: 198-44-19-125.sslip.io
-  type: hysteria2
-- name: 🏳 未知-机房-04?
-  server: 23.27.245.207
-  port: 443
-  type: vless
-  uuid: 82f959c3-f99f-4357-ab2b-f779e14e6676
-  tls: true
-  flow: xtls-rprx-vision
-  servername: 23.27.245.207.sslip.io
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
 - name: 🏳 未知-机房-05?
   type: vmess
   network: tcp
-  server: 176.126.192.6
-  port: 11371
+  server: 169.197.141.95
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
-- alterId: 0
-  cipher: auto
-  name: 🏳 未知-机房-06?
-  port: 11371
-  server: 45.43.192.24
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
+- name: 🏳 未知-机房-06?
+  server: 193.151.161.8
+  port: 1270
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🏳 未知-机房-07?
-  server: 38.246.235.82
-  port: 2053
-  type: vless
-  uuid: 8e034402-8c46-486f-97fd-51d90b1e1fdd
+  alterId: 0
+  cipher: auto
   tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: W43MrIotT8mjxafOuCParPf_eScQl4yBhHLo7eYhFVE
-    short-id: f8296be629de3832
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-  network: tcp
+  skip-cert-verify: false
+  servername: xmfhlpy.com
   udp: true
-- name: 🏳 未知-机房-08?
+- name: 🏳 未知-机房-07?
   type: vmess
   network: tcp
   server: 134.195.196.211
@@ -87,14 +62,26 @@ proxies:
   skip-cert-verify: true
   alterId: 0
   cipher: auto
+- alterId: 0
+  cipher: auto
+  name: 🏳 未知-机房-08?
+  port: 11371
+  server: 31.56.102.33
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: 🏳 未知-机房-09?
-  server: 38.91.101.118
-  type: ss
-  country: 🇺🇸US
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 543
+  type: vmess
+  network: tcp
+  server: 38.114.121.145
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
 - name: 🏳 未知-机房-10?
   type: vmess
   network: tcp
@@ -108,7 +95,7 @@ proxies:
 - name: 🏳 未知-机房-11?
   type: vmess
   network: tcp
-  server: 38.114.121.145
+  server: 38.64.138.84
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   skip-cert-verify: true
@@ -127,47 +114,6 @@ proxies:
 - name: 🏳 未知-机房-13?
   type: vmess
   network: tcp
-  server: 38.91.101.201
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: 🏳 未知-机房-14?
-  type: vmess
-  network: tcp
-  server: 38.64.138.84
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: 🏳 未知-机房-15?
-  type: vmess
-  network: tcp
-  server: 169.197.141.95
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: 🏳 未知-机房-16?
-  server: 193.151.161.8
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  servername: xmfhlpy.com
-  udp: true
-- name: 🏳 未知-机房-17?
-  type: vmess
-  network: tcp
   server: 142.202.49.106
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -175,80 +121,94 @@ proxies:
   tls: true
   alterId: 0
   cipher: auto
-- name: 🏳 未知-机房-18?
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  port: 2443
-  server: 51.81.87.73
-  sni: rs6.freeguard.org
-  tls: false
-  type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: 🏳 未知-机房-19?
-  port: 11371
-  server: 31.56.102.33
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🏳 未知-机房-20?
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  port: 2443
-  server: 209.50.228.248
+- cipher: aes-256-gcm
+  name: 🏳 未知-机房-14?
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.92.58.36
+  type: ss
+- auth: 9180a5d0c6d210deafd3
+  name: 🏳 未知-机房-15?
+  obfs: salamander
+  obfs-password: f8ceea3b22c936043d4e
+  password: 9180a5d0c6d210deafd3
+  port: 8444
+  server: 198.44.19.125
   skip-cert-verify: true
-  sni: ma2.freeguard.org
-  tls: false
+  sni: 198-44-19-125.sslip.io
   type: hysteria2
-- cipher: aes-256-gcm
-  name: 🏳 未知-机房-21?
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 89.222.112.197
-  type: ss
-- cipher: aes-256-gcm
-  name: 🏳 未知-机房-22?
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.144
-  type: ss
-- cipher: aes-256-gcm
-  name: 🏳 未知-机房-23?
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.142
-  type: ss
+- name: 🏳 未知-机房-16?
+  server: 23.27.245.207
+  port: 443
+  type: vless
+  uuid: 82f959c3-f99f-4357-ab2b-f779e14e6676
+  tls: true
+  flow: xtls-rprx-vision
+  servername: 23.27.245.207.sslip.io
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🏳 未知-机房-24?
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  port: 8388
-  server: 152.53.1.57
-  type: ss
-- cipher: aes-256-gcm
-  name: 🏳 未知-机房-25?
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.190.13
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🏳 未知-机房-26?
+  name: 🏳 未知-机房-17?
   password: n87cM0Lv7Y3T
   port: 443
   server: 66.163.117.245
   type: ss
 - cipher: aes-256-gcm
-  name: 🏳 未知-机房-27?
+  name: 🏳 未知-机房-18?
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.190.13
+  type: ss
+- name: 🏳 未知-机房-19?
+  server: 173.232.201.35
+  type: vmess
+  country: 🇺🇸US
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  http-opts: {}
+  h2-opts: {}
+  tls: true
+  skip-cert-verify: true
+  delay: 2618
+- cipher: aes-256-gcm
+  name: 🏳 未知-机房-20?
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 217.217.212.36
   type: ss
 - cipher: aes-256-gcm
-  name: 🏳 未知-机房-28?
+  name: 🏳 未知-机房-21?
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.247.44.9
+  server: 82.153.62.99
   type: ss
-- name: 🏳 未知-机房-29?
+- cipher: aes-256-gcm
+  name: 🏳 未知-机房-22?
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.18
+  type: ss
+- cipher: aes-256-gcm
+  name: 🏳 未知-机房-23?
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 95.177.109.35
+  type: ss
+- name: 🏳 未知-机房-24?
+  type: vmess
+  network: tcp
+  server: 176.116.34.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: 🏳 未知-机房-25?
   server: 64.204.147.189
   type: ss
   country: 🇺🇸US
@@ -256,19 +216,130 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   delay: 551
+- name: 🏳 未知-机房-26?
+  type: vmess
+  network: tcp
+  server: 176.126.192.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- alterId: 0
+  cipher: auto
+  name: 🏳 未知-机房-27?
+  port: 11371
+  server: 45.43.192.24
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🏳 未知-机房-28?
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.22
+  type: ss
+- cipher: aes-256-gcm
+  name: 🏳 未知-机房-29?
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.142
+  type: ss
 - cipher: aes-256-gcm
   name: 🏳 未知-机房-30?
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 95.134.118.18
+  server: 38.109.228.99
   type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: 🏳 未知-机房-31?
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.92.58.36
+  server: 38.109.228.110
   type: ss
-- name: 🏳 未知-机房-32?
+- cipher: aes-256-gcm
+  name: 🏳 未知-机房-32?
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.87
+  type: ss
+- cipher: aes-256-gcm
+  name: 🏳 未知-机房-33?
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.233.81
+  type: ss
+- cipher: aes-256-gcm
+  name: 🏳 未知-机房-34?
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.144
+  type: ss
+- cipher: aes-256-gcm
+  name: 🏳 未知-机房-35?
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.94.213.18
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🏳 未知-机房-36?
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.207
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🏳 未知-机房-37?
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  port: 8388
+  server: 152.53.1.57
+  type: ss
+- cipher: aes-256-gcm
+  name: 🏳 未知-机房-38?
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.88.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 🏳 未知-机房-39?
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.159.13.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 🏳 未知-机房-40?
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 93.177.115.99
+  type: ss
+- cipher: aes-256-gcm
+  name: 🏳 未知-机房-41?
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 93.177.115.63
+  type: ss
+- cipher: aes-256-gcm
+  name: 🏳 未知-机房-42?
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.88.63
+  type: ss
+- cipher: aes-256-gcm
+  name: 🏳 未知-机房-43?
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 93.177.115.72
+  type: ss
+- cipher: aes-256-gcm
+  name: 🏳 未知-机房-44?
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.44.9
+  type: ss
+- name: 🏳 未知-机房-45?
   type: vmess
   network: ws
   server: 129.225.236.29
@@ -282,55 +353,12 @@ proxies:
       Host: www.bing.com
     path: /8a2fb1ed-0a9f-4de4-b16e-41c6014db025-vm
 - cipher: aes-256-gcm
-  name: 🏳 未知-机房-33?
+  name: 🏳 未知-机房-46?
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.109.228.99
+  server: 95.134.118.18
   type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🏳 未知-机房-34?
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 95.177.109.35
-  type: ss
-- cipher: aes-256-gcm
-  name: 🏳 未知-机房-35?
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.99
-  type: ss
-- cipher: aes-256-gcm
-  name: 🏳 未知-机房-36?
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.18
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🏳 未知-机房-37?
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.207
-  type: ss
-- cipher: aes-256-gcm
-  name: 🏳 未知-机房-38?
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.22
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🏳 未知-机房-39?
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.216
-  type: ss
-- cipher: aes-256-gcm
-  name: 🏳 未知-机房-40?
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.110
-  type: ss
-- name: 🏳 未知-机房-41?
+- name: 🏳 未知-机房-47?
   type: vmess
   network: tcp
   server: 163.8.44.8
@@ -340,63 +368,29 @@ proxies:
   tls: true
   alterId: 0
   cipher: auto
-- cipher: aes-256-gcm
-  name: 🏳 未知-机房-42?
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 93.177.115.63
-  type: ss
-- cipher: aes-256-gcm
-  name: 🏳 未知-机房-43?
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 93.177.115.72
-  type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🏳 未知-机房-44?
+  name: 🏳 未知-机房-48?
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.216
+  type: ss
+- name: 🏳 未知-机房-49?
+  server: 38.246.235.82
+  port: 2053
+  type: vless
+  uuid: 8e034402-8c46-486f-97fd-51d90b1e1fdd
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: W43MrIotT8mjxafOuCParPf_eScQl4yBhHLo7eYhFVE
+    short-id: f8296be629de3832
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🏳 未知-机房-50?
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.181
-  type: ss
-- cipher: aes-256-gcm
-  name: 🏳 未知-机房-45?
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.87
-  type: ss
-- cipher: aes-256-gcm
-  name: 🏳 未知-机房-46?
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 93.177.115.99
-  type: ss
-- cipher: aes-256-gcm
-  name: 🏳 未知-机房-47?
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.159.13.9
-  type: ss
-- cipher: aes-256-gcm
-  name: 🏳 未知-机房-48?
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.94.213.18
-  type: ss
-- cipher: aes-256-gcm
-  name: 🏳 未知-机房-49?
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.88.63
-  type: ss
-- cipher: aes-256-gcm
-  name: 🏳 未知-机房-50?
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.233.81
-  type: ss
-- cipher: aes-256-gcm
-  name: 🏳 未知-机房-51?
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.88.9
   type: ss

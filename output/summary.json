@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01 23:22:34 UTC",
- "total": 500,
- "home": 95,
- "dc": 405,
+ "updated": "2027-01-02 02:00:32 UTC",
+ "total": 497,
+ "home": 93,
+ "dc": 404,
  "stable": 186,
  "stable_home": 8,
- "exit_unknown": 54,
+ "exit_unknown": 52,
  "countries": {
   "US": {
    "name": "美国",
@@ -21,9 +21,9 @@
   },
   "XX": {
    "name": "未知",
-   "total": 51,
+   "total": 50,
    "home": 0,
-   "dc": 51
+   "dc": 50
   },
   "GB": {
    "name": "英国",
@@ -62,7 +62,7 @@
    "dc": 0
   },
   "DE": {
-   "name": "德国",
+   "name": "德意志联邦共和国",
    "total": 5,
    "home": 2,
    "dc": 3
@@ -85,14 +85,8 @@
    "home": 0,
    "dc": 2
   },
-  "IR": {
-   "name": "伊朗",
-   "total": 2,
-   "home": 2,
-   "dc": 0
-  },
-  "KZ": {
-   "name": "哈萨克斯坦",
+  "TR": {
+   "name": "土耳其",
    "total": 2,
    "home": 2,
    "dc": 0
@@ -103,14 +97,14 @@
    "home": 2,
    "dc": 0
   },
-  "TR": {
-   "name": "土耳其",
+  "KZ": {
+   "name": "哈萨克斯坦",
    "total": 2,
    "home": 2,
    "dc": 0
   },
-  "EE": {
-   "name": "爱沙尼亚",
+  "BE": {
+   "name": "比利时",
    "total": 1,
    "home": 0,
    "dc": 1
@@ -121,14 +115,20 @@
    "home": 0,
    "dc": 1
   },
-  "BE": {
-   "name": "比利时",
+  "EE": {
+   "name": "爱沙尼亚",
    "total": 1,
    "home": 0,
    "dc": 1
   },
   "SE": {
    "name": "瑞典",
+   "total": 1,
+   "home": 1,
+   "dc": 0
+  },
+  "ES": {
+   "name": "西班牙",
    "total": 1,
    "home": 1,
    "dc": 0
@@ -145,12 +145,6 @@
    "home": 1,
    "dc": 0
   },
-  "ES": {
-   "name": "西班牙",
-   "total": 1,
-   "home": 1,
-   "dc": 0
-  },
   "FI": {
    "name": "芬兰",
    "total": 1,
@@ -159,7 +153,7 @@
   }
  },
  "last_daily": "2027-01-01 23:22:34 UTC",
- "last_hourly": "2027-01-01 20:55:05 UTC",
+ "last_hourly": "2027-01-02 02:00:31 UTC",
  "stable_rule": {
   "min_hours": 48,
   "checks": 48,

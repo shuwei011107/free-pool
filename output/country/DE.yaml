@@ -1,6 +1,12 @@
 proxies:
 - cipher: aes-256-gcm
-  name: 🇩🇪 德国-机房-01
+  name: 🇩🇪 德意志联邦共和国-机房-01
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.176.204.18
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪 德国-机房-02
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.90
@@ -8,12 +14,6 @@ proxies:
   type: ss
   udp: true
   x-toolall-mihomo: true
-- cipher: aes-256-gcm
-  name: 🇩🇪 德意志联邦共和国-机房-02
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.176.204.18
-  type: ss
 - cipher: aes-256-gcm
   name: 🇩🇪 德国-机房-03
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
